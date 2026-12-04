@@ -78,8 +78,7 @@ static struct {
 
 dtr_map *dtr_map_add(dtr_map *map, uint32_t v, const char *label, const char *path) {
     dtr_map *it;
-    dtr_map *nmap = g_malloc(sizeof(dtr_map));
-    memset(nmap, 0, sizeof(dtr_map));
+    dtr_map *nmap = g_new0(dtr_map, 1);
     nmap->v = v;
 
     if (label != NULL) nmap->label = g_strdup(label);
@@ -210,32 +209,29 @@ const char *dtr_find_device_tree_root() {
 }
 
 dtr *dtr_new_x(const char *base_path, int fast) {
-    dtr *dt = g_malloc(sizeof(dtr));
-    if (dt != NULL) {
-        memset(dt, 0, sizeof(dtr));
-        dt->log = g_strdup("");
+    dtr *dt = g_new0(dtr, 1);
+    dt->log = g_strdup("");
 
-        if (base_path == NULL)
-            base_path = DTR_ROOT;
+    if (base_path == NULL)
+        base_path = DTR_ROOT;
 
-        if (base_path != NULL)
-            dt->base_path = g_strdup(base_path);
-        else {
-            dtr_msg(dt, "%s", "Device Tree not found.");
-            return dt;
-        }
+    if (base_path != NULL)
+        dt->base_path = g_strdup(base_path);
+    else {
+        dtr_msg(dt, "%s", "Device Tree not found.");
+        return dt;
+    }
 
-        /* build alias and phandle lists */
-        dt->aliases = NULL;
-        dt->symbols = NULL;
-        dt->phandles = NULL;
-        dt->irqs = NULL;
-        if (!fast) {
-            _dtr_read_aliases(dt);
-            _dtr_read_symbols(dt);
-            _dtr_map_it(dt, "","interrupts");
-            _dtr_map_it(dt, "","phandle");
-        }
+    /* build alias and phandle lists */
+    dt->aliases = NULL;
+    dt->symbols = NULL;
+    dt->phandles = NULL;
+    dt->irqs = NULL;
+    if (!fast) {
+        _dtr_read_aliases(dt);
+        _dtr_read_symbols(dt);
+        _dtr_map_it(dt, "","interrupts");
+        _dtr_map_it(dt, "","phandle");
     }
     return dt;
 }
@@ -298,60 +294,55 @@ dtr_obj *dtr_obj_read(dtr *s, const char *dtp) {
     if (dtp == NULL)
         return NULL;
 
-    obj = g_malloc(sizeof(dtr_obj));
-    if (obj != NULL) {
-        memset(obj, 0, sizeof(dtr_obj));
-
-        obj->dt = s;
-        if (*dtp != '/') {
-            /* doesn't start with slash, use alias */
-            obj->path = (char*)dtr_alias_lookup(s, dtp);
-            if (obj->path != NULL)
-                obj->path = g_strdup(obj->path);
-            else {
-                dtr_obj_free(obj);
-                return NULL;
-            }
-        } else
-            obj->path = g_strdup(dtp);
-
-        /* find name after last slash, or start */
-        slash = strrchr(obj->path, '/');
-        if (slash != NULL)
-            obj->name = g_strdup(slash + 1);
-        else
-            obj->name = g_strdup(obj->path);
-
-        /* find manufacturer prefix */
-        obj->prefix = g_strdup(obj->name);
-        coma = strchr(obj->prefix, ',');
-        if (coma != NULL) {
-            /* coma -> null; .np_name starts after */
-            *coma = 0;
-            obj->np_name = coma + 1;
-        } else {
-            obj->np_name = obj->name;
-            g_free(obj->prefix);
-            obj->prefix = NULL;
+    obj = g_new0(dtr_obj, 1);
+    obj->dt = s;
+    if (*dtp != '/') {
+        /* doesn't start with slash, use alias */
+        obj->path = (char*)dtr_alias_lookup(s, dtp);
+        if (obj->path != NULL)
+            obj->path = g_strdup(obj->path);
+        else {
+            dtr_obj_free(obj);
+            return NULL;
         }
+    } else
+        obj->path = g_strdup(dtp);
 
-        /* read data */
-        full_path = g_strdup_printf("%s%s", s->base_path, obj->path);
-        if ( g_file_test(full_path, G_FILE_TEST_IS_DIR) ) {
-            obj->type = DT_NODE;
-        } else {
-            if (!g_file_get_contents(full_path, (gchar**)&obj->data, (gsize*)&obj->length, NULL)) {
-                dtr_obj_free(obj);
-                g_free(full_path);
-                return NULL;
-            }
-            obj->type = dtr_guess_type(obj);
-        }
-        g_free(full_path);
+    /* find name after last slash, or start */
+    slash = strrchr(obj->path, '/');
+    if (slash != NULL)
+        obj->name = g_strdup(slash + 1);
+    else
+        obj->name = g_strdup(obj->path);
 
-        return obj;
+    /* find manufacturer prefix */
+    obj->prefix = g_strdup(obj->name);
+    coma = strchr(obj->prefix, ',');
+    if (coma != NULL) {
+        /* coma -> null; .np_name starts after */
+        *coma = 0;
+        obj->np_name = coma + 1;
+    } else {
+        obj->np_name = obj->name;
+        g_free(obj->prefix);
+        obj->prefix = NULL;
     }
-    return NULL;
+
+    /* read data */
+    full_path = g_strdup_printf("%s%s", s->base_path, obj->path);
+    if ( g_file_test(full_path, G_FILE_TEST_IS_DIR) ) {
+        obj->type = DT_NODE;
+    } else {
+        if (!g_file_get_contents(full_path, (gchar**)&obj->data, (gsize*)&obj->length, NULL)) {
+            dtr_obj_free(obj);
+            g_free(full_path);
+            return NULL;
+        }
+        obj->type = dtr_guess_type(obj);
+    }
+    g_free(full_path);
+
+    return obj;
 }
 
 void dtr_obj_free(dtr_obj *s) {

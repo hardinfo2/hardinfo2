@@ -26,8 +26,7 @@
 /* wayland stuff lives here for now */
 
 wl_info *get_walyand_info() {
-    wl_info *s = g_malloc(sizeof(wl_info));
-    memset(s, 0, sizeof(wl_info));
+    wl_info *s = g_new0(wl_info, 1);
     s->xdg_session_type = g_strdup( getenv("XDG_SESSION_TYPE") );
     if (s->xdg_session_type == NULL)
         s->xdg_session_type = g_strdup("x11");
@@ -122,10 +121,7 @@ gboolean fill_vk_info(vk_info *vk) {
 }
 
 vk_info *vk_create() {
-    vk_info *s = g_malloc(sizeof(vk_info));
-    if(!s) return NULL;
-    memset(s, 0, sizeof(vk_info));
-    return s;
+    return g_new0(vk_info, 1);
 }
 void vk_free(vk_info *s) {
     if (s) {
@@ -189,10 +185,7 @@ gboolean fill_glx_info(glx_info *glx) {
 }
 
 glx_info *glx_create() {
-    glx_info *s = g_malloc(sizeof(glx_info));
-    if(!s) return NULL;
-    memset(s, 0, sizeof(glx_info));
-    return s;
+    return g_new0(glx_info, 1);
 }
 
 void glx_free(glx_info *s) {
@@ -369,15 +362,12 @@ gboolean fill_basic_xlib(xinfo *xi) {
             ts.px_height = h;
 
 	    if(!xi->xrr) {
-	      xi->xrr=g_malloc(sizeof(xrr_info));
-	      if(xi->xrr) memset(xi->xrr,0,sizeof(xrr_info));
+	      xi->xrr = g_new0(xrr_info, 1);
 	    }
-            if(xi->xrr) {
-                xi->xrr->screen_count++;
-                xi->xrr->screens = g_renew(x_screen, xi->xrr->screens, xi->xrr->screen_count);
-                if (xi->xrr->screens)
-                    memcpy(&xi->xrr->screens[xi->xrr->screen_count-1], &ts, sizeof(x_screen));
-	    }
+            xi->xrr->screen_count++;
+            xi->xrr->screens = g_renew(x_screen, xi->xrr->screens, xi->xrr->screen_count);
+            if (xi->xrr->screens)
+                memcpy(&xi->xrr->screens[xi->xrr->screen_count-1], &ts, sizeof(x_screen));
         }
 	XCloseDisplay(display);
         return TRUE;
@@ -386,10 +376,7 @@ gboolean fill_basic_xlib(xinfo *xi) {
 }
 
 xrr_info *xrr_create() {
-    xrr_info *xrr = g_malloc(sizeof(xrr_info));
-    if(!xrr) return NULL;
-    memset(xrr, 0, sizeof(xrr_info));
-    return xrr;
+    return g_new0(xrr_info, 1);
 }
 
 void xrr_free(xrr_info *xrr) {
@@ -404,9 +391,7 @@ void xrr_free(xrr_info *xrr) {
 
 xinfo *xinfo_get_info() {
     int fail=0;
-    xinfo *xi = g_malloc(sizeof(xinfo));
-    if(!xi) return NULL;
-    memset(xi, 0, sizeof(xinfo));
+    xinfo *xi = g_new0(xinfo, 1);
 
     xi->glx = glx_create();
     if(!xi->glx) {g_free(xi);return NULL;}

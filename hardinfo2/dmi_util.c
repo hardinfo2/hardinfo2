@@ -397,11 +397,10 @@ dmi_handle_list *dmi_handle_list_add(dmi_handle_list *hl, dmi_handle_ext new_han
     if (new_handle_ext.type < G_N_ELEMENTS(dmi_type_strings) )
         new_handle_ext.type_str = dmi_type_strings[new_handle_ext.type];
     if (!hl) {
-        hl = g_malloc(sizeof(dmi_handle_list));
-	if(!hl) return NULL;
+        hl = g_new0(dmi_handle_list, 1);
         hl->count = 1;
-        hl->handles = g_malloc(sizeof(dmi_handle) * hl->count);
-        hl->handles_ext = g_malloc(sizeof(dmi_handle_ext) * hl->count);
+        hl->handles = g_new0(dmi_handle, hl->count);
+        hl->handles_ext = g_new0(dmi_handle_ext, hl->count);
     } else {
         hl->count++;
         hl->handles = g_renew(dmi_handle, hl->handles, hl->count);

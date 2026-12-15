@@ -32,6 +32,7 @@ void scan_env_var(gboolean reload)
     GList *list=NULL, *a;
 
     g_free(_env);
+    _env = NULL;
 
     //read environment to GList
     for (i = 0, envlist = g_listenv(); envlist[i]; i++) {

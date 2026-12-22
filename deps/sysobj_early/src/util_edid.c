@@ -1244,8 +1244,8 @@ char *edid_cea_speaker_allocation_describe(int bitfield, int short_version) {
     appspk(2, "FC", _("Front center"));
     appspk(3, "RL+RR", _("Rear left and right"));
     appspk(4, "RC", _("Rear center"));
-    appspk(5, "???", _(""));
-    appspk(6, "???", _(""));
+    appspk(5, "???", "");
+    appspk(6, "???", "");
 
     return spk_list;
 }

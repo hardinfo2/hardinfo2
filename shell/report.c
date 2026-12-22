@@ -26,9 +26,6 @@
 #include <config.h>
 #include "uri_handler.h"
 
-gint columns=0;//set by subtitle and propagates down
-gint cols=0;//set by details and propagates down
-
 static ReportDialog *report_dialog_new(GtkTreeModel * model,
 				       GtkWidget * parent);
 static void set_all_active(ReportDialog * rd, gboolean setting);
@@ -203,7 +200,7 @@ void report_context_configure(ReportContext * ctx, GKeyFile * keyfile)
 }
 
 static void report_html_details_start(ReportContext *ctx, gchar *key, gchar *value, gsize longest_key) {
-    cols = 2;//always 2 cols in details
+    gint columns = report_get_visible_columns(ctx);
     report_key_value(ctx, key, value, longest_key);
     ctx->parent_columns = ctx->columns;
     ctx->columns = REPORT_COL_VALUE;
@@ -335,6 +332,7 @@ void report_table(ReportContext * ctx, gchar * text)
     gint i;
 
     if (ctx->format == REPORT_FORMAT_SHELL) {
+        report_subtitle(ctx, ctx->entry->name);
         report_table_shell_dump(ctx, text, 0);
         g_free(text);
         return;
@@ -356,6 +354,9 @@ void report_table(ReportContext * ctx, gchar * text)
             break;
         }
     }
+
+    /* The HTML subtitle spans the columns configured by this table. */
+    report_subtitle(ctx, ctx->entry->name);
 
     for (i = 0; groups[i]; i++) {
         gchar *group, *tmpgroup;
@@ -501,7 +502,7 @@ static void report_html_title(ReportContext * ctx, gchar * text)
 
 static void report_html_subtitle(ReportContext * ctx, gchar * text)
 {
-    columns = strstr(text,"GPUs")?2:strstr(text,"Memory Device List")?4:(strstr(text,"Processor")?4:report_get_visible_columns(ctx));
+    gint columns = report_get_visible_columns(ctx);
 
     if (!ctx->first_sub_table) {
       ctx->output = h_strdup_cprintf("</table>", ctx->output);
@@ -530,20 +531,13 @@ static void report_html_subsubtitle(ReportContext * ctx, gchar * text)
 {
     ctx->output = h_strdup_cprintf("<tr><td colspan=\"%d\" class=\"sstitle\">%s</td></tr>\n",
 				  ctx->output,
-				  columns+1,
-				  text);
-}
-
-static void report_html_details_subsubtitle(ReportContext * ctx, gchar * text)
-{
-    ctx->output = h_strdup_cprintf("<tr><td colspan=\"%d\" class=\"sstitle\">%s</td></tr>\n",
-				  ctx->output,
-				  cols+1,
+				  report_get_visible_columns(ctx)+1,
 				  text);
 }
 
 static void report_html_key_value(ReportContext * ctx, gchar *key, gchar *value, gsize longest_key)
 {
+    gint columns = report_get_visible_columns(ctx);
     gchar **values;
     gint i, mc;
 
@@ -571,7 +565,7 @@ static void report_html_key_value(ReportContext * ctx, gchar *key, gchar *value,
 				     highlight ? "hilight" : "value",
 				     value);
     } else {
-      values = g_strsplit(value, "|", columns);
+      values = g_strsplit(value, "|", columns - 1);
       mc = g_strv_length(values) - 1;
 
       ctx->output = h_strdup_cprintf("\n<tr>\n<td class=\"icon\">%s</td><td class=\"%s\">%s</td>", ctx->output, icon, highlight ? "hilight" : "field", name);
@@ -591,9 +585,6 @@ static void report_html_key_value(ReportContext * ctx, gchar *key, gchar *value,
 
 static void report_html_details_key_value(ReportContext * ctx, gchar *key, gchar *value, gsize longest_key)
 {
-    gchar **values;
-    gint i, mc;
-
     gboolean highlight = key_is_highlighted(key);
     gchar *tag = key_mi_tag(key);
     gchar *icon = tag ? (gchar*)g_hash_table_lookup(ctx->icon_refs, tag) : NULL;
@@ -608,28 +599,11 @@ static void report_html_details_key_value(ReportContext * ctx, gchar *key, gchar
 
     gchar *name = (gchar*)key_get_name(key);
 
-    if (columns == 2) {
-      ctx->output = h_strdup_cprintf("<tr%s><td class=\"icon\">%s</td><td class=\"field\">%s</td>"
-                                    "<td class=\"value\">%s</td></tr>\n",
-                                    ctx->output,
-                                    highlight ? " class=\"hilight\"" : "",
-                                    icon, name, value);
-    } else {
-      values = g_strsplit(value, "|", cols);
-      mc = g_strv_length(values) - 1;
-
-      ctx->output = h_strdup_cprintf("\n<tr%s>\n<td class=\"icon\">%s</td><td class=\"field\">%s</td>", ctx->output, highlight ? " class=\"hilight\"" : "", icon, name);
-
-      for (i = cols-2; i >= 0; i--) {
-        ctx->output = h_strdup_cprintf("<td class=\"value\">%s</td>",
-                                       ctx->output,
-                                       (i<=mc)?values[i]:"");
-      }
-
-      ctx->output = h_strdup_cprintf("</tr>\n", ctx->output);
-
-      g_strfreev(values);
-    }
+    ctx->output = h_strdup_cprintf("<tr%s><td class=\"icon\">%s</td><td class=\"field\">%s</td>"
+                                   "<td class=\"value\">%s</td></tr>\n",
+                                   ctx->output,
+                                   highlight ? " class=\"hilight\"" : "",
+                                   icon, name, value);
     g_free(icon);
 }
 
@@ -818,7 +792,6 @@ report_create_inner_from_module_list(ReportContext * ctx, GSList * modules)
 	    }
 
 	    ctx->entry = entry;
-	    report_subtitle(ctx, entry->name);
 	    //Rescan Boots - filter for reports
             if (strstr(entry->icon_file,"boot")) {
 		entry->scan_func(TRUE);
@@ -903,7 +876,7 @@ ReportContext *report_context_html_new()
     ctx->keyvalue = report_html_key_value;
 
     ctx->details_start = report_html_details_start;
-    ctx->details_section = report_html_details_subsubtitle;
+    ctx->details_section = report_html_subsubtitle;
     ctx->details_keyvalue = report_html_details_key_value;
     ctx->details_end = report_html_details_end;
 

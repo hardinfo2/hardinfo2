@@ -300,7 +300,7 @@ static void got_msg(const guint8 *buf,int len, gpointer user_data)
     gchar buffer[101];
     gsize datawritten;
 
-    if (sna->entry->file_name != NULL) {
+    if (sna->entry->file_name != NULL && buf != NULL && len > 0) {
         //check for missing config dirs
         g_mkdir(g_get_user_config_dir(), 0755);
         gchar *hardinfo2_dir = g_build_filename(g_get_user_config_dir(), "hardinfo2", NULL);
@@ -314,15 +314,23 @@ static void got_msg(const guint8 *buf,int len, gpointer user_data)
         GFile *file = g_file_new_for_path(path);
         GFileOutputStream *output = g_file_replace(file, NULL, FALSE, G_FILE_CREATE_REPLACE_DESTINATION,
                                                    NULL, &sna->error);
+        gboolean write_ok = FALSE;
 
-        if(buf){
+        if (output != NULL) {
             DEBUG("got file with len: %u", (unsigned int)len);
-            if(len>0){
-                g_output_stream_write_all(G_OUTPUT_STREAM(output),buf,len,&datawritten,NULL,&sna->error);
+            write_ok = g_output_stream_write_all(G_OUTPUT_STREAM(output), buf, len, &datawritten, NULL, &sna->error);
+            if (write_ok) {
+                write_ok = g_output_stream_close(G_OUTPUT_STREAM(output), NULL, &sna->error);
+            } else {
+                GCancellable *cancel = g_cancellable_new();
+                g_cancellable_cancel(cancel);
+                g_output_stream_close(G_OUTPUT_STREAM(output), cancel, NULL);
+                g_object_unref(cancel);
             }
+            g_object_unref(output);
         }
 
-	if(updateversion){
+	if (write_ok && updateversion) {
             fd = open(path,O_RDONLY);
             if(fd >= 0){
 	        int n = read(fd,buffer,sizeof(buffer)-1);
@@ -384,26 +392,36 @@ static void got_response(SoupSession *source, SoupMessage *res, gpointer user_da
         GFile *file = g_file_new_for_path(path);
         GFileOutputStream *output = g_file_replace(file, NULL, FALSE, G_FILE_CREATE_REPLACE_DESTINATION,
                                                    NULL, &sna->error);
+        gboolean write_ok = FALSE;
 
         if (output != NULL) {
 #if SOUP_CHECK_VERSION(2,42,0)
-            g_output_stream_splice(G_OUTPUT_STREAM(output), is,
-                                   G_OUTPUT_STREAM_SPLICE_CLOSE_TARGET, NULL,
-                                   &sna->error);
+            write_ok = g_output_stream_splice(G_OUTPUT_STREAM(output), is,
+                                              G_OUTPUT_STREAM_SPLICE_NONE, NULL,
+                                              &sna->error) > 0;
 #else
             soupmsg=soup_message_body_flatten(res->response_body);
             if(soupmsg){
                 soup_buffer_get_data(soupmsg,&buf,&len);
                 DEBUG("got file with len: %u", (unsigned int)len);
-                if(len>0){
-                    g_output_stream_write_all(G_OUTPUT_STREAM(output),buf,len,&datawritten,NULL,&sna->error);
+                if(buf && len>0){
+                    write_ok = g_output_stream_write_all(G_OUTPUT_STREAM(output),buf,len,&datawritten,NULL,&sna->error);
 	        }
                 soup_buffer_free(soupmsg);
 	    }
 #endif
+            if (write_ok) {
+                write_ok = g_output_stream_close(G_OUTPUT_STREAM(output), NULL, &sna->error);
+            } else {
+                GCancellable *cancel = g_cancellable_new();
+                g_cancellable_cancel(cancel);
+                g_output_stream_close(G_OUTPUT_STREAM(output), cancel, NULL);
+                g_object_unref(cancel);
+            }
+            g_object_unref(output);
         }
 
-	if(updateversion){
+	if (write_ok && updateversion) {
             fd = open(path,O_RDONLY);
             if(fd >= 0){
 	        int n = read(fd,buffer,sizeof(buffer)-1);
@@ -425,7 +443,8 @@ out:
 #endif
     g_main_loop_quit(loop);
 #if SOUP_CHECK_VERSION(2,42,0)
-    g_object_unref(is);
+    if (is != NULL)
+        g_object_unref(is);
 #endif
 }
 
@@ -501,16 +520,23 @@ static gboolean send_request_for_net_action(SyncNetAction *sna)
 #if SOUP_CHECK_VERSION(3, 0, 0)
     GBytes *bytes = soup_session_send_and_read(session, msg, NULL, NULL);
     if (bytes) {
-        buf=g_bytes_unref_to_data(bytes, &len);
-        got_msg(buf,len,sna);
+        guint status = soup_message_get_status(msg);
+        if (status >= 200 && status < 300) {
+            buf = g_bytes_get_data(bytes, &len);
+            got_msg(buf, len, sna);
+        }
+        g_bytes_unref(bytes);
     }
 #else
-        soup_session_send_message(session, msg);
-        soupmsg=soup_message_body_flatten(msg->response_body);
-        if(soupmsg){
-            soup_buffer_get_data(soupmsg,&buf,&len);
-            got_msg(buf,len,sna);
-	}
+        guint status = soup_session_send_message(session, msg);
+        if (status >= 200 && status < 300) {
+            soupmsg=soup_message_body_flatten(msg->response_body);
+            if(soupmsg){
+                soup_buffer_get_data(soupmsg,&buf,&len);
+                got_msg(buf,len,sna);
+                soup_buffer_free(soupmsg);
+            }
+        }
 #endif
     }
     if(params.gui_running)

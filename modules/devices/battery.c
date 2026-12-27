@@ -321,8 +321,8 @@ __scan_battery_sysfs_add_battery(const gchar *name)
 	if((power_now!=0) && (current_now==0) && (voltage_now>0)) current_now=power_now/voltage_now;//Fix for missing current on asus rog strix G18 (G814JV)++
       }
     }
-    if(!strcmp(status,"Discharging") && (current_now>0)) {current_now*=-1;}
-    if(!strcmp(status,"Full") && (current_now==0)) {current_now=0.0001;}
+    if(status && !strcmp(status,"Discharging") && (current_now>0)) {current_now*=-1;}
+    if(status && !strcmp(status,"Full") && (current_now==0)) {current_now=0.0001;}
     if(voltage_min_design) if(sscanf(voltage_min_design, "%lu", &l)==1) voltage=(float)l/1000000.0;//uV->V
     //full_design
     if(!charge_full_design && energy_full_design) if(sscanf(energy_full_design, "%lu", &l)==1) full_design=(float)l/(voltage>0?voltage*1000000.0:-1.0);//uWh->Ah
@@ -351,12 +351,12 @@ __scan_battery_sysfs_add_battery(const gchar *name)
         status,
         capacity, capacity_level,
 	voltage_now*current_now!=0?voltage_now*current_now:0,
-	current_now<0?
-	    current_now?(int)(full_current*atof(capacity)/100/-current_now):0 :
-	    current_now?(int)(full_current*(100-atof(capacity))/100/current_now):0,
-	current_now<0?
-	    current_now?(int)(full_current*atof(capacity)*60/100/-current_now)%60:0 :
-	    current_now?(int)(full_current*(100-atof(capacity))*60/100/current_now)%60:0,
+	(capacity && current_now<0)?
+	    (int)(full_current*atof(capacity)/100/-current_now):
+	    (capacity && current_now>0)?(int)(full_current*(100-atof(capacity))/100/current_now):0,
+	(capacity && current_now<0)?
+	    (int)(full_current*atof(capacity)*60/100/-current_now)%60:
+	    (capacity && current_now>0)?(int)(full_current*(100-atof(capacity))*60/100/current_now)%60:0,
 	full_design>0?(full_current*100.0)/full_design:-1,
 	voltage>0?full_design*voltage:-1,
         voltage>0?full_current*voltage:-1,
@@ -368,12 +368,10 @@ __scan_battery_sysfs_add_battery(const gchar *name)
         model_name,
         serial_number);
 
-    if(!strcmp(status,"Discharging")) {
+    if(status && !strcmp(status,"Discharging")) {
         g_free(powerstate);powerstate=g_strdup("BAT");
     }
 
-    g_free(chg_voltage_now_txt);
-    g_free(chg_voltage_max_txt);
     g_free(voltage_now_txt);
     g_free(current_now_txt);
     g_free(power_now_txt);
@@ -390,6 +388,10 @@ __scan_battery_sysfs_add_battery(const gchar *name)
     g_free(model_name);
     g_free(serial_number);
     }
+
+    g_free(chg_voltage_now_txt);
+    g_free(chg_voltage_max_txt);
+    g_free(path);
 }
 
 static void

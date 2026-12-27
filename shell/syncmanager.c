@@ -26,6 +26,7 @@
 
 #include <glib.h>
 #include <glib/gstdio.h>
+#include <gio/gio.h>
 
 #include <stdarg.h>
 #include <string.h>
@@ -48,6 +49,7 @@ struct _SyncNetArea {
 struct _SyncNetAction {
     SyncEntry *entry;
     GError *error;
+    SoupMessage *msg;
 };
 
 struct _SyncDialog {
@@ -72,6 +74,12 @@ static GMainLoop *loop;
 static GQuark err_quark;
 static guint server_blobs_update_version = 0;
 static guint our_blobs_update_version = 0;
+static gboolean sync_failed = FALSE;
+static guint sync_pending_actions = 0;
+static gboolean sync_version_backup_valid = FALSE;
+static gboolean sync_version_backup_exists = FALSE;
+static gchar *sync_version_backup_data = NULL;
+static gsize sync_version_backup_len = 0;
 
 //Note there are no personal information involved
 //Very old linux systems does not work with HTTPS
@@ -150,6 +158,126 @@ void sync_manager_show(GtkWidget *parent)
     sync_dialog_destroy(sd);
 }
 
+static gchar *sync_version_path(void)
+{
+    return g_build_filename(g_get_user_config_dir(), "hardinfo2",
+                            "blobs-update-version.json", NULL);
+}
+
+static void sync_version_backup_clear(void)
+{
+    g_free(sync_version_backup_data);
+    sync_version_backup_data = NULL;
+    sync_version_backup_len = 0;
+    sync_version_backup_exists = FALSE;
+    sync_version_backup_valid = FALSE;
+}
+
+static gboolean sync_version_restore(void)
+{
+    gchar *path;
+    GError *error = NULL;
+    gboolean ok = TRUE;
+
+    if (!sync_version_backup_valid)
+        return TRUE;
+
+    path = sync_version_path();
+    if (sync_version_backup_exists) {
+        if (!g_file_set_contents(path, sync_version_backup_data,
+                                 sync_version_backup_len, &error)) {
+            g_warning("Cannot restore blobs update version: %s",
+                      error ? error->message : "unknown error");
+            ok = FALSE;
+        }
+    } else if (g_file_test(path, G_FILE_TEST_EXISTS) && g_remove(path) != 0) {
+        g_warning("Cannot remove new blobs update version");
+        ok = FALSE;
+    }
+    g_clear_error(&error);
+    g_free(path);
+
+    if (ok)
+        sync_version_backup_clear();
+    return ok;
+}
+
+static void sync_set_error(SyncNetAction *sna, const gchar *message)
+{
+    if (!sna->error)
+        sna->error = g_error_new(G_IO_ERROR, G_IO_ERROR_FAILED, "%s", message);
+}
+
+static void sync_set_http_error(SyncNetAction *sna, guint status)
+{
+    if (!sna->error)
+        sna->error = g_error_new(G_IO_ERROR, G_IO_ERROR_FAILED,
+                                 "HTTP status %u", status);
+}
+
+static gboolean sync_backup_version(SyncNetAction *sna)
+{
+    gchar *path;
+    GError *error = NULL;
+    gboolean exists = FALSE;
+
+    if (sync_version_backup_valid)
+        return TRUE;
+
+    path = sync_version_path();
+    if (g_file_get_contents(path, &sync_version_backup_data,
+                            &sync_version_backup_len, &error)) {
+        exists = TRUE;
+    } else if (!error || !g_error_matches(error, G_FILE_ERROR, G_FILE_ERROR_NOENT)) {
+        if (!sna->error)
+            sna->error = g_error_new(G_IO_ERROR, G_IO_ERROR_FAILED,
+                                     "Cannot back up version file: %s",
+                                     error ? error->message : "unknown error");
+        g_clear_error(&error);
+        g_free(path);
+        return FALSE;
+    }
+    g_clear_error(&error);
+    g_free(path);
+    sync_version_backup_exists = exists;
+    sync_version_backup_valid = TRUE;
+    return TRUE;
+}
+
+static void sync_fail(void)
+{
+    sync_failed = TRUE;
+}
+
+static void sync_start(void)
+{
+    if (sync_failed && !sync_version_restore()) {
+        sync_pending_actions = 0;
+        return;
+    }
+    sync_version_backup_clear();
+    sync_failed = FALSE;
+    sync_pending_actions = 0;
+}
+
+static void sync_finish(void)
+{
+    if (sync_failed && !sync_version_restore())
+        return;
+    sync_version_backup_clear();
+    sync_failed = FALSE;
+    sync_pending_actions = 0;
+}
+
+static guint sync_message_status(SyncNetAction *sna)
+{
+#if SOUP_CHECK_VERSION(3,0,0)
+    return soup_message_get_status(sna->msg);
+#else
+    return sna->msg->status_code;
+#endif
+}
+
 static gboolean _cancel_sync(GtkWidget *widget, gpointer data)
 {
     SyncDialog *sd = (SyncDialog *)data;
@@ -159,6 +287,7 @@ static gboolean _cancel_sync(GtkWidget *widget, gpointer data)
     }
 
     sd->flag_cancel = TRUE;
+    sync_fail();
     g_main_loop_quit(loop);
 
     gtk_widget_set_sensitive(widget, FALSE);
@@ -245,6 +374,8 @@ static void sync_dialog_start_sync(SyncDialog *sd)
     int fd=-1;
     gchar buf[101];
 
+    sync_start();
+
     path = g_build_filename(g_get_user_config_dir(), "hardinfo2",
                            "blobs-update-version.json", NULL);
     fd = open(path,O_RDONLY);
@@ -300,6 +431,18 @@ static void got_msg(const guint8 *buf,int len, gpointer user_data)
     gchar buffer[101];
     gsize datawritten;
 
+    if (sna->entry->file_name != NULL && sync_failed &&
+        strncmp(sna->entry->file_name, "blobs-update-version.json", 25) == 0) {
+        sync_set_error(sna, "Skipping version update after an earlier sync failure");
+        return;
+    }
+    if (sna->entry->file_name != NULL &&
+        sna->entry->generate_contents_for_upload == NULL &&
+        (buf == NULL || len <= 0)) {
+        sync_set_error(sna, "Empty download response");
+        return;
+    }
+
     if (sna->entry->file_name != NULL && buf != NULL && len > 0) {
         //check for missing config dirs
         g_mkdir(g_get_user_config_dir(), 0755);
@@ -309,6 +452,8 @@ static void got_msg(const guint8 *buf,int len, gpointer user_data)
 	if(strncmp(sna->entry->file_name,"blobs-update-version.json",25)==0){
 	    updateversion=1;
 	}
+        if (updateversion && !sync_backup_version(sna))
+            return;
         path = g_build_filename(g_get_user_config_dir(), "hardinfo2",
                                        sna->entry->file_name, NULL);
         GFile *file = g_file_new_for_path(path);
@@ -330,16 +475,27 @@ static void got_msg(const guint8 *buf,int len, gpointer user_data)
             g_object_unref(output);
         }
 
+        if (sna->entry->generate_contents_for_upload == NULL &&
+            !write_ok && !sna->error)
+            sync_set_error(sna, "Failed to write download");
+
 	if (write_ok && updateversion) {
             fd = open(path,O_RDONLY);
             if(fd >= 0){
 	        int n = read(fd,buffer,sizeof(buffer)-1);
 	        if(n>0) {
                    buffer[n]=0;
-                   sscanf(buffer,"{\"update-version\":\"%u\",",&server_blobs_update_version);
-		   DEBUG("SERVER_BLOBS_UPDATE_VERSION=%u",server_blobs_update_version);
-	        }
+                   if (sscanf(buffer,"{\"update-version\":\"%u\",",&server_blobs_update_version) != 1)
+                       sync_set_error(sna, "Invalid version response");
+                   else {
+                       DEBUG("SERVER_BLOBS_UPDATE_VERSION=%u",server_blobs_update_version);
+		   }
+	        } else {
+                   sync_set_error(sna, "Empty version response");
+                }
                 close(fd);
+            } else {
+                sync_set_error(sna, "Cannot read written version response");
             }
 	}
 
@@ -378,6 +534,23 @@ static void got_response(SoupSession *source, SoupMessage *res, gpointer user_da
         goto out;
 #endif
 
+    if (!sna->msg) {
+        sync_set_error(sna, "Missing HTTP message");
+        goto out;
+    }
+    {
+        guint status = sync_message_status(sna);
+        if (status < 200 || status >= 300) {
+            sync_set_http_error(sna, status);
+            goto out;
+        }
+    }
+    if (sync_failed && sna->entry->file_name != NULL &&
+        strncmp(sna->entry->file_name, "blobs-update-version.json", 25) == 0) {
+        sync_set_error(sna, "Skipping version update after an earlier sync failure");
+        goto out;
+    }
+
     if (sna->entry->file_name != NULL) {
         //check for missing config dirs
         g_mkdir(g_get_user_config_dir(), 0755);
@@ -387,6 +560,8 @@ static void got_response(SoupSession *source, SoupMessage *res, gpointer user_da
 	if(strncmp(sna->entry->file_name,"blobs-update-version.json",25)==0){
 	    updateversion=1;
 	}
+        if (updateversion && !sync_backup_version(sna))
+            goto out;
         path = g_build_filename(g_get_user_config_dir(), "hardinfo2",
                                        sna->entry->file_name, NULL);
         GFile *file = g_file_new_for_path(path);
@@ -421,26 +596,35 @@ static void got_response(SoupSession *source, SoupMessage *res, gpointer user_da
             g_object_unref(output);
         }
 
+        if (sna->entry->generate_contents_for_upload == NULL &&
+            !write_ok && !sna->error)
+            sync_set_error(sna, "Empty or failed download");
+
 	if (write_ok && updateversion) {
             fd = open(path,O_RDONLY);
             if(fd >= 0){
 	        int n = read(fd,buffer,sizeof(buffer)-1);
 	        if(n>0) {
                     buffer[n]=0;
-                    sscanf(buffer,"{\"update-version\":\"%u\",",&server_blobs_update_version);
+                    if (sscanf(buffer,"{\"update-version\":\"%u\",",&server_blobs_update_version) != 1)
+                        sync_set_error(sna, "Invalid version response");
+                    else {
+                        DEBUG("SERVER_BLOBS_UPDATE_VERSION=%u",server_blobs_update_version);
+		    }
+                } else {
+                    sync_set_error(sna, "Empty version response");
                 }
-		DEBUG("SERVER_BLOBS_UPDATE_VERSION=%u",server_blobs_update_version);
                 close(fd);
+            } else {
+                sync_set_error(sna, "Cannot read written version response");
             }
 	}
 
         g_free(path);
         g_object_unref(file);
     }
-    
-#if SOUP_CHECK_VERSION(2,42,0)
+
 out:
-#endif
     g_main_loop_quit(loop);
 #if SOUP_CHECK_VERSION(2,42,0)
     if (is != NULL)
@@ -459,6 +643,12 @@ static gboolean send_request_for_net_action(SyncNetAction *sna)
 #if !SOUP_CHECK_VERSION(3, 0, 0)
     SoupBuffer *soupmsg=NULL;
 #endif
+
+    if (sync_failed && sna->entry->file_name != NULL &&
+        strncmp(sna->entry->file_name, "blobs-update-version.json", 25) == 0) {
+        sync_set_error(sna, "Skipping version update after an earlier failure");
+        return FALSE;
+    }
 
     if(!sna->entry->optional || (our_blobs_update_version<server_blobs_update_version)){
         if(strncmp(sna->entry->file_name,"blobs-update-version.json",25)==0){
@@ -504,6 +694,7 @@ static gboolean send_request_for_net_action(SyncNetAction *sna)
                                  SOUP_MEMORY_TAKE, contents, size);
 #endif
     }
+    sna->msg = msg;
     if(params.gui_running){
 #if SOUP_CHECK_VERSION(3, 0, 0)
       soup_session_send_async(session, msg, G_PRIORITY_DEFAULT, NULL, got_response, sna);
@@ -518,14 +709,18 @@ static gboolean send_request_for_net_action(SyncNetAction *sna)
     } else {//Blocking/Sync sending when no gui
 
 #if SOUP_CHECK_VERSION(3, 0, 0)
-    GBytes *bytes = soup_session_send_and_read(session, msg, NULL, NULL);
+    GBytes *bytes = soup_session_send_and_read(session, msg, NULL, &sna->error);
     if (bytes) {
-        guint status = soup_message_get_status(msg);
+        guint status = sync_message_status(sna);
         if (status >= 200 && status < 300) {
             buf = g_bytes_get_data(bytes, &len);
             got_msg(buf, len, sna);
+        } else {
+            sync_set_http_error(sna, status);
         }
         g_bytes_unref(bytes);
+    } else if (!sna->error) {
+        sync_set_error(sna, "Download failed");
     }
 #else
         guint status = soup_session_send_message(session, msg);
@@ -535,7 +730,11 @@ static gboolean send_request_for_net_action(SyncNetAction *sna)
                 soup_buffer_get_data(soupmsg,&buf,&len);
                 got_msg(buf,len,sna);
                 soup_buffer_free(soupmsg);
+            } else if (sna->entry->generate_contents_for_upload == NULL) {
+                sync_set_error(sna, "Empty download response");
             }
+        } else {
+            sync_set_http_error(sna, status);
         }
 #endif
     }
@@ -543,12 +742,14 @@ static gboolean send_request_for_net_action(SyncNetAction *sna)
         g_main_loop_run(loop);
 
     g_object_unref(msg);
+    sna->msg = NULL;
     g_free(uri);
 
     if (sna->error != NULL) {
         DEBUG("Error while sending request: %s", sna->error->message);
         g_error_free(sna->error);
         sna->error = NULL;
+        sync_fail();
         return FALSE;
     }
     }
@@ -651,6 +852,10 @@ sync_dialog_netarea_start_actions(SyncDialog *sd, SyncNetAction sna[], gint n)
         gtk_label_set_markup(GTK_LABEL(status_labels[i]), done_str);
         gtk_label_set_markup(GTK_LABEL(labels[i]), _(sna[i].entry->name));
     }
+
+    if (sd->flag_cancel)
+        sync_fail();
+    sync_finish();
 
     g_free(labels);
     g_free(status_labels);
@@ -997,6 +1202,11 @@ static gboolean sync_one(gpointer data)
     send_request_for_net_action(sna);
 
 out:
+    if (sync_pending_actions > 0) {
+        sync_pending_actions--;
+        if (sync_pending_actions == 0)
+            sync_finish();
+    }
     g_main_loop_unref(loop);
     g_free(sna);
     return FALSE;
@@ -1008,6 +1218,9 @@ void sync_manager_update_on_startup(int send_benchmark)//0:normal only get, 1:se
     gchar *path;
     int fd=-1;
     gchar buf[101];
+
+    sync_start();
+
     path = g_build_filename(g_get_user_config_dir(), "hardinfo2",
                            "blobs-update-version.json", NULL);
     fd = open(path,O_RDONLY);
@@ -1038,6 +1251,7 @@ void sync_manager_update_on_startup(int send_benchmark)//0:normal only get, 1:se
         action->entry = entry->data;
 	if(params.gui_running){
             loop = g_main_loop_ref(loop);
+            sync_pending_actions++;
             g_idle_add(sync_one, action);
 	} else {
 	  //if send benchmark - only send benchmark
@@ -1052,4 +1266,6 @@ void sync_manager_update_on_startup(int send_benchmark)//0:normal only get, 1:se
 	}
     }
     if(!params.gui_running) entries=g_slist_reverse(entries);//wrong direction for sync sending
+    if (!params.gui_running || sync_pending_actions == 0)
+        sync_finish();
 }

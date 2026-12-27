@@ -6,6 +6,12 @@ needs to be updated
  - cd po            (Always be in the po folder)
  - ./updatepo.sh    (Updates po from source code and shows status)
 
+Updating the catalog requires GNU gettext and Python 3. The script also
+extracts display information from `deps/sysobj_early` and x86 CPU flag
+descriptions from `data/cpuflags.json`. To regenerate only `hardinfo2.pot`
+without updating the translations, run `./updatepo.sh --pot-only` or
+build the CMake `pot` target.
+
 When done the .po files are ready to be changed, thanx for helping with translation.
 
 

@@ -1001,9 +1001,6 @@ static gboolean report_generate(ReportDialog * rd)
     gchar *file;
     FILE *stream;
 
-    int old_fmt_opts = params.fmt_opts;
-    params.fmt_opts = FMT_OPT_NONE;
-
     if (!(file = report_get_filename()))
 	return FALSE;
 
@@ -1018,14 +1015,17 @@ static gboolean report_generate(ReportDialog * rd)
 	g_warning(_("Cannot create ReportContext. Programming bug?"));
 	g_free(file);
 	fclose(stream);
-    params.fmt_opts = old_fmt_opts;
 	return FALSE;
     }
 
     ctx = create_context();
     modules = report_create_module_list_from_dialog(rd);
 
+    int old_fmt_opts = params.fmt_opts;
+    params.fmt_opts = FMT_OPT_NONE;
     report_create_from_module_list(ctx, modules);
+    params.fmt_opts = old_fmt_opts;
+
     fputs(ctx->output, stream);
     fclose(stream);
 
@@ -1060,7 +1060,6 @@ static gboolean report_generate(ReportDialog * rd)
     report_context_free(ctx);
     g_free(file);
 
-    params.fmt_opts = old_fmt_opts;
     return TRUE;
 }
 

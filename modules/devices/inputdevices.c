@@ -101,8 +101,6 @@ __scan_input_devices(void)
             if (strstr(tmp, "sysrq"))
 		d = 8;      //INPUT_SYSTEM;
             else if (strstr(tmp, "js"))
-		d = 1;      //INPUT_KEYBOARD;
-            else if (strstr(tmp, "js"))
 		d = 2;      //INPUT_JOYSTICK;
             else if (strstr(tmp, "mouse"))
 		d = 3;      //INPUT_MOUSE;
@@ -181,13 +179,13 @@ __scan_input_devices(void)
 		}
 		moreinfo_add_with_prefix("DEV", t, strhash);
 		g_free(t);
-		g_free(phys); phys=NULL;
-		g_free(name); name=NULL;
-		g_free(vendor_str); vendor_str = NULL;
-		g_free(vendor_tags); vendor_tags = NULL;
-		g_free(product_str); product_str = NULL;
-		bus_str = NULL;
 	    }
+	    g_free(phys); phys=NULL;
+	    g_free(name); name=NULL;
+	    g_free(vendor_str); vendor_str = NULL;
+	    g_free(vendor_tags); vendor_tags = NULL;
+	    g_free(product_str); product_str = NULL;
+	    bus_str = NULL;
 	    break;
         }
     }

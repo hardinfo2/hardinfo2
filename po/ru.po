@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: hardinfo2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-19 16:15+0200\n"
+"POT-Creation-Date: 2026-12-27 10:59+0100\n"
 "PO-Revision-Date: 2022-03-05 23:00+0300\n"
 "Last-Translator: Sergey Rodin <rodin.s@rambler.ru>, ViktorOn, tutralex\n"
 "Language-Team: \n"
@@ -770,99 +770,48 @@ msgstr "_Синхронизировать"
 msgid "Synchronizing: %s"
 msgstr "Синхронизация: %s"
 
-msgid "CPU Blowfish (Single-thread)"
-msgstr "CPU Blowfish (однопоточный)"
+msgid "This Machine"
+msgstr "Этот компьютер"
 
-msgid "CPU Blowfish (Multi-thread)"
-msgstr "CPU Blowfish (многопоточный)"
+msgid "Results"
+msgstr "Результаты"
 
-msgid "CPU Blowfish (Multi-core)"
-msgstr "CPU Blowfish (многоядерный)"
+msgid "GPU"
+msgstr "Графический процессор"
 
-msgid "CPU Zlib"
-msgstr "CPU Zlib"
+msgid "Storage"
+msgstr "Устройства хранения"
 
-msgid "CPU CryptoHash"
-msgstr "CPU криптохеш"
+msgid "CPU Config"
+msgstr "Конфигурация процессора"
 
-msgid "CPU Fibonacci"
-msgstr "CPU Фибоначчи"
+msgid "CPU"
+msgstr "Процессор"
 
-msgid "CPU N-Queens"
-msgstr "CPU N-Queens"
+#, c-format
+msgid "Benchmarking: <b>%s</b>."
+msgstr "Тестирование: <b>%s</b>."
 
-msgid "FPU FFT"
-msgstr "FPU быстрое преобразование Фурье"
+#, c-format
+msgid "Benchmarking: %s"
+msgstr "Тестирование: %s"
 
-msgid "FPU Raytracing (Single-thread)"
-msgstr "FPU трассировка лучей"
-
-msgid "Internal Network Speed"
-msgstr "Скорость внутренней сети"
-
-msgid "SysBench CPU (Single-thread)"
-msgstr "SysBench CPU (однопоточный)"
-
-msgid "SysBench CPU (Multi-thread)"
-msgstr "SysBench CPU (многопоточный)"
-
-msgid "SysBench CPU (Four threads)"
-msgstr "SysBench CPU (четыре потока)"
-
-msgid "SysBench Memory (Single-thread)"
-msgstr "SysBench Memory (однопоточный)"
-
-msgid "SysBench Memory (Two threads)"
-msgstr "SysBench Memory (два потока)"
-
-msgid "SysBench Memory (Quad threads)"
-msgstr "SysBench Memory (четыре потока)"
-
-msgid "SysBench Memory (Multi-thread)"
-msgstr "SysBench Memory (многопоточный)"
-
-msgid "GPU Drawing"
-msgstr "GPU Drawing"
-
-msgid "GPU OpenGL Drawing"
-msgstr "GPU OpenGL Drawing"
-
-msgid "GPU OpenGL Drawing2"
-msgstr "GPU OpenGL Drawing 2"
-
-msgid "GPU Vulkan Drawing"
-msgstr "GPU Vulkan Drawing"
-
-msgid "Storage R/W Speed"
-msgstr "Скорость хранилища"
-
-msgid "Cache/Memory"
-msgstr "Кэш/Память"
-
-msgid "Results in events/second. Higher is better."
-msgstr "Результаты в событиях в секунду. Чем выше, тем лучше."
-
-msgid "Results in MiB/second. Higher is better."
-msgstr "Результаты в МиБ/с. Чем выше, тем лучше."
-
-msgid "Results in Gbits/s. Higher is better."
-msgstr "Результаты в Гбит/с. Чем выше, тем лучше."
-
-msgid "Results in HIMarks. Higher is better."
-msgstr "Результаты в HIMarks. Чем выше, тем лучше."
+msgid "Stop"
+msgstr "Стоп"
 
 msgid ""
-"Results in HIMarks. Higher is better.\n"
-"Many Desktop Environments only uses software."
-msgstr ""
-"Результаты в HIMarks. Чем выше, тем лучше.\n"
-"Многие среды рабочего стола используют только программное обеспечение."
+"Please do not move your mouse\n"
+"or press any keys."
+msgstr "Пожалуйста, не двигайте мышью и не нажимайте клавиши."
 
-msgid "Results in MB/s. Higher is better."
-msgstr "Результаты в МБ/с. Чем выше, тем лучше."
+msgid "Benchmarks"
+msgstr "Тесты"
 
-msgid "Results in FPS. Higher is better."
-msgstr "Результаты в FPS. Чем выше, тем лучше."
+msgid "Perform tasks and compare with other systems"
+msgstr "Выполняет задания и сравнивает с другими системами"
+
+msgid "Receive benchmark results"
+msgstr "Принять результаты тестирования"
 
 #. !/ Used for an unknown value. Having it in only one place cleans up the .po
 #. * line references
@@ -963,20 +912,11 @@ msgstr "Название процессора"
 msgid "CPU Description"
 msgstr "Описание процессора"
 
-msgid "CPU Config"
-msgstr "Конфигурация процессора"
-
 msgid "Threads Available"
 msgstr "Доступно потоков"
 
-msgid "GPU"
-msgstr "Графический процессор"
-
 msgid "OpenGL Renderer"
 msgstr "Рендер OpenGL"
-
-msgid "Storage"
-msgstr "Устройства хранения"
 
 msgid "Memory"
 msgstr "Память"
@@ -1005,45 +945,99 @@ msgstr "средний"
 msgid "cfg_val"
 msgstr "cfg_val"
 
-msgid "This Machine"
-msgstr "Этот компьютер"
+msgid "CPU Blowfish (Single-thread)"
+msgstr "CPU Blowfish (однопоточный)"
 
-msgid "Results"
-msgstr "Результаты"
+msgid "CPU Blowfish (Multi-thread)"
+msgstr "CPU Blowfish (многопоточный)"
 
-msgid "CPU"
-msgstr "Процессор"
+msgid "CPU Blowfish (Multi-core)"
+msgstr "CPU Blowfish (многоядерный)"
 
-#, c-format
-msgid "Benchmarking: <b>%s</b>."
-msgstr "Тестирование: <b>%s</b>."
+msgid "CPU Zlib"
+msgstr "CPU Zlib"
 
-#, c-format
-msgid "Benchmarking: %s"
-msgstr "Тестирование: %s"
+msgid "CPU CryptoHash"
+msgstr "CPU криптохеш"
 
-msgid "Stop"
-msgstr "Стоп"
+msgid "CPU Fibonacci"
+msgstr "CPU Фибоначчи"
+
+msgid "CPU N-Queens"
+msgstr "CPU N-Queens"
+
+msgid "FPU FFT"
+msgstr "FPU быстрое преобразование Фурье"
+
+msgid "FPU Raytracing (Single-thread)"
+msgstr "FPU трассировка лучей"
+
+msgid "Internal Network Speed"
+msgstr "Скорость внутренней сети"
+
+msgid "SysBench CPU (Single-thread)"
+msgstr "SysBench CPU (однопоточный)"
+
+msgid "SysBench CPU (Multi-thread)"
+msgstr "SysBench CPU (многопоточный)"
+
+msgid "SysBench CPU (Four threads)"
+msgstr "SysBench CPU (четыре потока)"
+
+msgid "SysBench Memory (Single-thread)"
+msgstr "SysBench Memory (однопоточный)"
+
+msgid "SysBench Memory (Two threads)"
+msgstr "SysBench Memory (два потока)"
+
+msgid "SysBench Memory (Quad threads)"
+msgstr "SysBench Memory (четыре потока)"
+
+msgid "SysBench Memory (Multi-thread)"
+msgstr "SysBench Memory (многопоточный)"
+
+msgid "GPU Drawing"
+msgstr "GPU Drawing"
+
+msgid "GPU OpenGL Drawing"
+msgstr "GPU OpenGL Drawing"
+
+msgid "GPU OpenGL Drawing2"
+msgstr "GPU OpenGL Drawing 2"
+
+msgid "GPU Vulkan Drawing"
+msgstr "GPU Vulkan Drawing"
+
+msgid "Storage R/W Speed"
+msgstr "Скорость хранилища"
+
+msgid "Cache/Memory"
+msgstr "Кэш/Память"
+
+msgid "Results in events/second. Higher is better."
+msgstr "Результаты в событиях в секунду. Чем выше, тем лучше."
+
+msgid "Results in MiB/second. Higher is better."
+msgstr "Результаты в МиБ/с. Чем выше, тем лучше."
+
+msgid "Results in Gbits/s. Higher is better."
+msgstr "Результаты в Гбит/с. Чем выше, тем лучше."
+
+msgid "Results in HIMarks. Higher is better."
+msgstr "Результаты в HIMarks. Чем выше, тем лучше."
 
 msgid ""
-"Please do not move your mouse\n"
-"or press any keys."
-msgstr "Пожалуйста, не двигайте мышью и не нажимайте клавиши."
+"Results in HIMarks. Higher is better.\n"
+"Many Desktop Environments only uses software."
+msgstr ""
+"Результаты в HIMarks. Чем выше, тем лучше.\n"
+"Многие среды рабочего стола используют только программное обеспечение."
 
-msgid "Benchmarks"
-msgstr "Тесты"
+msgid "Results in MB/s. Higher is better."
+msgstr "Результаты в МБ/с. Чем выше, тем лучше."
 
-msgid "Perform tasks and compare with other systems"
-msgstr "Выполняет задания и сравнивает с другими системами"
-
-msgid "Receive benchmark results"
-msgstr "Принять результаты тестирования"
-
-msgid "Audio Devices"
-msgstr "Аудио устройства"
-
-msgid "Audio Adapter"
-msgstr "Звуковая карта"
+msgid "Results in FPS. Higher is better."
+msgstr "Результаты в FPS. Чем выше, тем лучше."
 
 msgid "Summary"
 msgstr "Общая информация"
@@ -1270,6 +1264,9 @@ msgstr "Графический адаптер"
 
 msgid "Session Display Server"
 msgstr "Дисплейный драйвер сессии"
+
+msgid "Audio Devices"
+msgstr "Аудио устройства"
 
 msgid "Input Devices"
 msgstr "Устройства ввода"
@@ -1610,6 +1607,9 @@ msgid ""
 msgstr ""
 "Для получения информации Vulkan необходима утилита Vulkan's "
 "<i><b>vulkaninfo</b></i>."
+
+msgid "Audio Adapter"
+msgstr "Звуковая карта"
 
 msgid "Variable"
 msgstr "Переменная"
@@ -2001,8 +2001,115 @@ msgstr "Информация о пользователе"
 msgid "Default Shell"
 msgstr "Оболочка по умолчанию"
 
+msgid "Graphics Processors"
+msgstr "Графические процессоры"
+
+msgid "Monitors"
+msgstr "Мониторы"
+
+msgid "PCI Devices"
+msgstr "Устройства PCI"
+
+msgid "USB Devices"
+msgstr "Устройства USB"
+
+msgid "Firmware"
+msgstr "Прошивка"
+
+msgid "Battery"
+msgstr "Батарея"
+
+msgid "Sensors"
+msgstr "Сенсоры"
+
+msgid "System DMI"
+msgstr "DMI системы"
+
+msgid "Memory Devices"
+msgstr "Устройства памяти"
+
+msgid "Device Tree"
+msgstr "Дерево устройств"
+
+msgid "Resources"
+msgstr "Ресурсы"
+
+msgid "Released"
+msgstr "Выпущенный"
+
+msgid "Release Date"
+msgstr "Дата выпуска"
+
+msgid "Distro and CPU Supported Profiles"
+msgstr "Поддерживаемые профили дистрибутива и процессора"
+
+msgid "WSL2"
+msgstr "WSL2"
+
+msgid "Sensor"
+msgstr "Сенсор"
+
+msgid "Serial Number"
+msgstr "Серийный номер"
+
 msgid "Model"
 msgstr "Модель"
+
+msgid "Devices"
+msgstr "Устройства"
+
+msgid "Update CPU database"
+msgstr "Обновить базу данных ЦП"
+
+msgid "Update PCI ID listing"
+msgstr "Обновить список PCI ID"
+
+msgid "Update USB ID listing"
+msgstr "Обновить список USB ID"
+
+msgid "Update EDID vendor codes"
+msgstr "Обновить коды поставщиков EDID"
+
+msgid "Update IEEE OUI vendor codes"
+msgstr "Обновить коды поставщиков IEEE OUI"
+
+msgid "Update SD card manufacturer information"
+msgstr "Обновите информацию о производителе SD-карты"
+
+msgid "Update CPU flags database"
+msgstr "Обновление базы данных флагов ЦП"
+
+msgid "Gathers information about hardware devices"
+msgstr "Собирает информацию об устройствах"
+
+msgid "A copy of <i><b>pci.ids</b></i> is not available on the system."
+msgstr "Копия <i><b>pci.ids</b></i> недоступна в системе."
+
+msgid "A full <i><b>pci.ids</b></i> is not available on the system."
+msgstr "Полный <i><b>pci.ids</b></i> недоступен в системе."
+
+msgid ""
+"Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2 "
+"--now (systemd distro)"
+msgstr ""
+"Убедитесь, что служба hardinfo2 включена и запущена: sudo systemctl enable "
+"hardinfo2 --now (systemd distro)"
+
+msgid ""
+"Add yourself to hardinfo2 group:\n"
+"sudo usermod -a -G hardinfo2 $USER\n"
+"Logout/Reboot for groups to be updated..."
+msgstr ""
+"Добавьте себя в группу hardinfo2:\n"
+"sudo usermod -a -G hardinfo2 $USER\n"
+"Затем перезагрузитесь..."
+
+msgid ""
+"Any NVMe storage devices present are not listed.\n"
+"<b><i>udisks2</i></b> is required for NVMe devices."
+msgstr ""
+"Ни одно устройство хранения данных NVMe не найдено.\n"
+"Для устройств NVMe требуется <b><i>udisks2</i></b>."
 
 msgid "Platform String"
 msgstr "Строка платформы"
@@ -2428,113 +2535,6 @@ msgid ""
 msgstr ""
 "[Батареи отсутствуют]\n"
 "Батареи не найдены на этой системе=\n"
-
-msgid "Graphics Processors"
-msgstr "Графические процессоры"
-
-msgid "Monitors"
-msgstr "Мониторы"
-
-msgid "PCI Devices"
-msgstr "Устройства PCI"
-
-msgid "USB Devices"
-msgstr "Устройства USB"
-
-msgid "Firmware"
-msgstr "Прошивка"
-
-msgid "Battery"
-msgstr "Батарея"
-
-msgid "Sensors"
-msgstr "Сенсоры"
-
-msgid "System DMI"
-msgstr "DMI системы"
-
-msgid "Memory Devices"
-msgstr "Устройства памяти"
-
-msgid "Device Tree"
-msgstr "Дерево устройств"
-
-msgid "Resources"
-msgstr "Ресурсы"
-
-msgid "Released"
-msgstr "Выпущенный"
-
-msgid "Release Date"
-msgstr "Дата выпуска"
-
-msgid "Distro and CPU Supported Profiles"
-msgstr "Поддерживаемые профили дистрибутива и процессора"
-
-msgid "WSL2"
-msgstr "WSL2"
-
-msgid "Sensor"
-msgstr "Сенсор"
-
-msgid "Serial Number"
-msgstr "Серийный номер"
-
-msgid "Devices"
-msgstr "Устройства"
-
-msgid "Update CPU database"
-msgstr "Обновить базу данных ЦП"
-
-msgid "Update PCI ID listing"
-msgstr "Обновить список PCI ID"
-
-msgid "Update USB ID listing"
-msgstr "Обновить список USB ID"
-
-msgid "Update EDID vendor codes"
-msgstr "Обновить коды поставщиков EDID"
-
-msgid "Update IEEE OUI vendor codes"
-msgstr "Обновить коды поставщиков IEEE OUI"
-
-msgid "Update SD card manufacturer information"
-msgstr "Обновите информацию о производителе SD-карты"
-
-msgid "Update CPU flags database"
-msgstr "Обновление базы данных флагов ЦП"
-
-msgid "Gathers information about hardware devices"
-msgstr "Собирает информацию об устройствах"
-
-msgid "A copy of <i><b>pci.ids</b></i> is not available on the system."
-msgstr "Копия <i><b>pci.ids</b></i> недоступна в системе."
-
-msgid "A full <i><b>pci.ids</b></i> is not available on the system."
-msgstr "Полный <i><b>pci.ids</b></i> недоступен в системе."
-
-msgid ""
-"Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2 "
-"--now (systemd distro)"
-msgstr ""
-"Убедитесь, что служба hardinfo2 включена и запущена: sudo systemctl enable "
-"hardinfo2 --now (systemd distro)"
-
-msgid ""
-"Add yourself to hardinfo2 group:\n"
-"sudo usermod -a -G hardinfo2 $USER\n"
-"Logout/Reboot for groups to be updated..."
-msgstr ""
-"Добавьте себя в группу hardinfo2:\n"
-"sudo usermod -a -G hardinfo2 $USER\n"
-"Затем перезагрузитесь..."
-
-msgid ""
-"Any NVMe storage devices present are not listed.\n"
-"<b><i>udisks2</i></b> is required for NVMe devices."
-msgstr ""
-"Ни одно устройство хранения данных NVMe не найдено.\n"
-"Для устройств NVMe требуется <b><i>udisks2</i></b>."
 
 msgid "Compatible"
 msgstr "Совместимый"
@@ -5495,3 +5495,406 @@ msgstr "Широковещательный адрес"
 
 msgid "RAM"
 msgstr "ОЗУ"
+
+msgid "VESA EDID"
+msgstr "VESA EDID"
+
+msgid "VESA E-EDID"
+msgstr "VESA E-EDID"
+
+msgid "EIA/CEA-861"
+msgstr "EIA/CEA-861"
+
+msgid "VESA DisplayID"
+msgstr "VESA DisplayID"
+
+msgid "VESA DisplayID 2.0"
+msgstr "VESA DisplayID 2.0"
+
+msgid "unknown"
+msgstr "неизвестно"
+
+msgid "VESA EDID ETB"
+msgstr "VESA EDID ETB"
+
+msgid "VESA EDID STD"
+msgstr "VESA EDID Стандарт"
+
+msgid "VESA EDID DTD"
+msgstr "VESA EDID DTD"
+
+msgid "EIA/CEA-861 DTD"
+msgstr "EIA/CEA-861, определение типа документа (DTD)"
+
+msgid "EIA/CEA-861 SVD"
+msgstr "EIA/CEA-861 SVD"
+
+msgid "DisplayID Type I"
+msgstr "Тип идентификатора дисплея I"
+
+msgid "DisplayID Type VI"
+msgstr "Тип DisplayID VI"
+
+msgid "DisplayID Type VII"
+msgstr "Тип DisplayID VII"
+
+msgid "undefined"
+msgstr "не определено"
+
+msgid "DVI"
+msgstr "DVI"
+
+msgid "HDMIa"
+msgstr "HDMIa"
+
+msgid "HDMIb"
+msgstr "HDMIb"
+
+msgid "MDDI"
+msgstr "MDDI"
+
+msgid "DisplayPort"
+msgstr "DisplayPort"
+
+msgid "DVI - Single Link"
+msgstr "DVI — одноканальное соединение"
+
+msgid "DVI - Dual Link (Hi-Resolution)"
+msgstr "DVI — двухканальный интерфейс (для высокой чёткости)"
+
+msgid "DVI - Dual Link (Hi-Color)"
+msgstr "DVI — двухканальный интерфейс (Hi-Color)"
+
+msgid "DVI for Consumer Electronics"
+msgstr "DVI для бытовой электроники"
+
+msgid "PnD"
+msgstr "PnD"
+
+msgid "DFP"
+msgstr "DFP"
+
+msgid "OpenLDI - Single Link"
+msgstr "OpenLDI — единая ссылка"
+
+msgid "OpenLDI - Dual Link"
+msgstr "OpenLDI — двухканальная связь"
+
+msgid "OpenLDI for Consumer Electronics"
+msgstr "OpenLDI для потребительской электроники"
+
+msgid "reserved"
+msgstr "зарезервировано"
+
+msgid "LPCM"
+msgstr "LPCM"
+
+msgid "AC-3"
+msgstr "AC-3"
+
+msgid "MPEG1 (layers 1 and 2)"
+msgstr "MPEG1 (слои 1 и 2)"
+
+msgid "MPEG1 layer 3"
+msgstr "MPEG1, уровень 3"
+
+msgid "MPEG2"
+msgstr "MPEG2"
+
+msgid "AAC"
+msgstr "AAC"
+
+msgid "DTS"
+msgstr "DTS"
+
+msgid "ATRAC"
+msgstr "ATRAC"
+
+msgid "DSD"
+msgstr "DSD"
+
+msgid "DD+"
+msgstr "DD+"
+
+msgid "DTS-HD"
+msgstr "DTS-HD"
+
+msgid "MLP/Dolby TrueHD"
+msgstr "MLP/Dolby TrueHD"
+
+msgid "DST Audio"
+msgstr "DST Audio"
+
+msgid "WMA Pro"
+msgstr "WMA Pro"
+
+msgid "unknown type"
+msgstr "неизвестный тип"
+
+msgid "audio"
+msgstr "аудио"
+
+msgid "video"
+msgstr "видео"
+
+msgid "vendor specific"
+msgstr "специфичный для конкретного поставщика"
+
+msgid "speaker allocation"
+msgstr "распределение докладчиков"
+
+msgid "Product Identification (1.x)"
+msgstr "Идентификация продукта (1.x)"
+
+msgid "Display Parameters (1.x)"
+msgstr "Параметры отображения (1.x)"
+
+msgid "Color Characteristics (1.x)"
+msgstr "Характеристики цвета (1.x)"
+
+msgid "Type I Timing - Detailed (1.x)"
+msgstr "Тип I: Подробный анализ временных характеристик (версия 1.x)"
+
+msgid "Type II Timing - Detailed (1.x)"
+msgstr "Тип II: Подробная настройка времени (версия 1.x)"
+
+msgid "Type III Timing - Short (1.x)"
+msgstr "Тип III, короткий (1.x)"
+
+msgid "Type IV Timing - DMT ID Code (1.x)"
+msgstr "Тип IV, временная шкала — идентификационный код DMT (1.x)"
+
+msgid "VESA Timing Standard (1.x)"
+msgstr "Стандарт синхронизации VESA (1.x)"
+
+msgid "CEA Timing Standard (1.x)"
+msgstr "Стандарт синхронизации CEA (версия 1.x)"
+
+msgid "Video Timing Range (1.x)"
+msgstr "Диапазон синхронизации видео (1.x)"
+
+msgid "Product Serial Number (1.x)"
+msgstr "Серийный номер продукта (1.x)"
+
+msgid "General Purpose ASCII String (1.x)"
+msgstr "Универсальная ASCII-строка (1.x)"
+
+msgid "Display Device Data (1.x)"
+msgstr "Отображение данных устройства (версия 1.x)"
+
+msgid "Interface Power Sequencing (1.x)"
+msgstr "Последовательность включения интерфейсных цепей питания (версия 1.x)"
+
+msgid "Transfer Characteristics (1.x)"
+msgstr "Передаточные характеристики (1.x)"
+
+msgid "Display Interface Data (1.x)"
+msgstr "Отображение данных интерфейса (версия 1.x)"
+
+msgid "Stereo Display Interface (1.x)"
+msgstr "Интерфейс стереодисплея (версия 1.x)"
+
+msgid "Type V Timing - Short (1.x)"
+msgstr "Тип V, короткий интервал (1.x)"
+
+msgid "Tiled Display Topology (1.x)"
+msgstr "Топология дисплея с использованием мозаичной компоновки (1.x)"
+
+msgid "Type VI Timing - Detailed (1.x)"
+msgstr "Тип VI, точное определение времени (версия 1.x)"
+
+msgid "Vendor specific (1.x)"
+msgstr "Специфично для конкретного поставщика (версия 1.x)"
+
+msgid "Product Identification"
+msgstr "Идентификация продукта"
+
+msgid "Display Parameters"
+msgstr "Параметры отображения"
+
+msgid "Type VII - Detailed Timing"
+msgstr "Тип VII — Подробная информация о времени"
+
+msgid "Type VIII - Enumerated Timing Code"
+msgstr "Тип VIII — кодированный временной сигнал"
+
+msgid "Type IX - Formula-based Timing"
+msgstr "Тип IX — временные характеристики, основанные на формуле"
+
+msgid "Dynamic Video Timing Range Limits"
+msgstr "Динамические ограничения диапазона времени видео"
+
+msgid "Display Interface Features"
+msgstr "Характеристики интерфейса отображения"
+
+msgid "Stereo Display Interface"
+msgstr "Интерфейс стереоскопического дисплея"
+
+msgid "Tiled Display Topology"
+msgstr ""
+"Топология дисплея, состоящего из нескольких соединенных между собой экранов"
+
+msgid "ContainerID"
+msgstr "Идентификатор контейнера"
+
+msgid "Vendor specific"
+msgstr "Специфично для конкретного поставщика"
+
+msgid "CTA DisplayID"
+msgstr "Идентификатор отображения CTA"
+
+msgid "timing extension"
+msgstr "продление времени"
+
+msgid "EIA/CEA-861 extension (CEA-EXT)"
+msgstr "Расширение EIA/CEA-861 (CEA-EXT)"
+
+msgid "Video Timing Block extension (VTB-EXT)"
+msgstr "Расширение блока синхронизации видео (VTB-EXT)"
+
+msgid "EDID 2.0 extension"
+msgstr "Расширение EDID 2.0"
+
+msgid "Display Information extension (DI-EXT)"
+msgstr "Расширение для отображения информации (DI-EXT)"
+
+msgid "Localized String extension (LS-EXT)"
+msgstr "Расширение для локализованных строк (LS-EXT)"
+
+msgid "Digital Packet Video Link extension (DPVL-EXT)"
+msgstr "Расширение для цифровой пакетной передачи видеосигнала (DPVL-EXT)"
+
+msgid "DisplayID"
+msgstr "Идентификатор дисплея"
+
+msgid "display transfer characteristics data block"
+msgstr "отобразить блок данных, содержащий характеристики передачи"
+
+msgid "extension block map"
+msgstr "расширение, блок-схема"
+
+msgid "manufacturer-defined extension/display device data block"
+msgstr ""
+"блок данных расширения/устройства отображения, определенный производителем"
+
+msgid "unknown block type"
+msgstr "неизвестный тип блока"
+
+msgid "display serial number"
+msgstr "отобразить серийный номер"
+
+msgid "unspecified text"
+msgstr "неуказанный текст"
+
+msgid "display range limits"
+msgstr "отображать пределы диапазона"
+
+msgid "display name"
+msgstr "отображаемое имя"
+
+msgid "additional white point"
+msgstr "дополнительная белая точка"
+
+msgid "additional standard timing identifiers"
+msgstr "дополнительные стандартные идентификаторы временных параметров"
+
+msgid "Display Color Management"
+msgstr "Управление цветопередачей дисплея"
+
+msgid "CVT 3-byte timing codes"
+msgstr "Трехбайтовые коды синхронизации для CVT"
+
+msgid "additional standard timing"
+msgstr "дополнительные стандартные временные параметры"
+
+msgid "dummy"
+msgstr "фиктивный"
+
+msgid "manufacturer reserved descriptor"
+msgstr "производитель оставляет за собой право на изменение описания"
+
+msgid "detailed timing descriptor"
+msgstr "подробное описание временных характеристик"
+
+msgid "-bit"
+msgstr "-битный"
+
+msgid "kbps"
+msgstr "кбит/с"
+
+msgid "Front left and right"
+msgstr "Передний левый и правый"
+
+msgid "Low-frequency effects"
+msgstr "Низкочастотные эффекты"
+
+msgid "Front center"
+msgstr "Передняя центральная часть"
+
+msgid "Rear left and right"
+msgstr "Задний левый и правый"
+
+msgid "Rear center"
+msgstr "Задний центральный"
+
+msgid "Hz"
+msgstr "Гц"
+
+msgid "cm"
+msgstr "см"
+
+#, c-format
+msgid "model year %d"
+msgstr "год выпуска %d"
+
+#, c-format
+msgid "week %d of %d"
+msgstr "неделя %d из %d"
+
+msgctxt "x86-flag"
+msgid "SSE-3 (Prescott New Instructions)"
+msgstr "SSE-3 (Новые инструкции для процессора Prescott)"
+
+msgctxt "x86-flag"
+msgid "Secure virtual machine: AMD-V"
+msgstr "Безопасная виртуальная машина: AMD-V"
+
+msgctxt "x86-flag"
+msgid ""
+"indicates if a general-protection exception (#GP) is generated when some "
+"legacy SSE instructions operate on unaligned data. Also depends on CR0 and "
+"Alignment Checking bit"
+msgstr ""
+"Указывает, возникает ли исключение общей защиты (#GP), когда некоторые "
+"устаревшие инструкции SSE работают с невыровненными данными. Также зависит "
+"от регистра CR0 и бита проверки выравнивания"
+
+msgctxt "x86-flag"
+msgid "CPUID instruction"
+msgstr "Инструкция CPUID"
+
+msgctxt "x86-flag"
+msgid "AES instructions"
+msgstr "Инструкции AES"
+
+msgctxt "x86-flag"
+msgid "Indirect Branch Predictor Barrier"
+msgstr "Барьер для косвенного предсказателя переходов"
+
+msgctxt "x86-flag"
+msgid "Single Thread Indirect Branch Predictor"
+msgstr "Однопоточный косвенный предсказатель переходов"
+
+msgctxt "x86-flag"
+msgid "Enhanced Indirect Branch Restructed Speculation"
+msgstr "Усовершенствованная косвенная ветвь, реструктурированное предсказание"
+
+msgctxt "x86-flag"
+msgid "Microarchitectural Data Sampling mitigation"
+msgstr ""
+"Метод смягчения последствий, основанный на выборке данных на уровне "
+"микроархитектуры"
+
+msgctxt "x86-flag"
+msgid "Unconditional L1D flushing"
+msgstr "Безусловная очистка кэша L1D"

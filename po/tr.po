@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: hardinfo2 master\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-19 16:15+0200\n"
+"POT-Creation-Date: 2026-12-27 10:59+0100\n"
 "PO-Revision-Date: 2026-03-31 13:54+0300\n"
 "Last-Translator: Serkan ÖNDER <serkanonder@outlook.com>\n"
 "Language-Team: Türkçe <takim@gnome.org.tr>\n"
@@ -766,101 +766,50 @@ msgstr "_Eşzamanla"
 msgid "Synchronizing: %s"
 msgstr "Eşitleniyor: %s"
 
-msgid "CPU Blowfish (Single-thread)"
-msgstr "CPU Balon balığı (Tek iş parçacıklı)"
+msgid "This Machine"
+msgstr "Bu Makine"
 
-msgid "CPU Blowfish (Multi-thread)"
-msgstr "CPU Balon balığı (Çok iş parçacıklı)"
+msgid "Results"
+msgstr "Sonuç"
 
-msgid "CPU Blowfish (Multi-core)"
-msgstr "CPU Balon balığı (Çok-çekirdekli)"
+msgid "GPU"
+msgstr "GPU"
 
-msgid "CPU Zlib"
-msgstr "CPU Zlib Sıkıştırma gücü"
+msgid "Storage"
+msgstr "Depolama"
 
-msgid "CPU CryptoHash"
-msgstr "CPU CryptoHash Güvenliği"
+msgid "CPU Config"
+msgstr "CPU Yapılandırması"
 
-msgid "CPU Fibonacci"
-msgstr "CPU Fibonacci Hesaplama Gücü"
+msgid "CPU"
+msgstr "İşlemci"
 
-msgid "CPU N-Queens"
-msgstr "CPU N-Queens İşleme Gücü"
+#, c-format
+msgid "Benchmarking: <b>%s</b>."
+msgstr "Karşılaştırılıyor: <b>%s</b>."
 
-msgid "FPU FFT"
-msgstr "FPU FFT"
+#, c-format
+msgid "Benchmarking: %s"
+msgstr "Karşılaştırma: %s"
 
-msgid "FPU Raytracing (Single-thread)"
-msgstr "FPU Işın İzleme (Tek iş parçacığı)"
-
-msgid "Internal Network Speed"
-msgstr "Dahili Ağ Hızı"
-
-msgid "SysBench CPU (Single-thread)"
-msgstr "SisKıyaslama CPU (Tek iş parçacığı)"
-
-msgid "SysBench CPU (Multi-thread)"
-msgstr "SisKıyaslama CPU (Çoklu iş parçacığı)"
-
-msgid "SysBench CPU (Four threads)"
-msgstr "SisKıyaslama CPU (Dörtlü iş parçacığı)"
-
-msgid "SysBench Memory (Single-thread)"
-msgstr "SisKıyaslama Bellek (Tek iş parcacıklı)"
-
-msgid "SysBench Memory (Two threads)"
-msgstr "SisKıyaslama Bellek (Çift iş parcacıklı)"
-
-msgid "SysBench Memory (Quad threads)"
-msgstr "SysBench Bellek (Dörtlü iş parçacıkları)"
-
-msgid "SysBench Memory (Multi-thread)"
-msgstr "SysBench Belleği (Çoklu iş parçacığı)"
-
-msgid "GPU Drawing"
-msgstr "GPU Çizimi"
-
-msgid "GPU OpenGL Drawing"
-msgstr "GPU OpenGL Çizimi"
-
-msgid "GPU OpenGL Drawing2"
-msgstr "GPU OpenGL Çizimi2"
-
-msgid "GPU Vulkan Drawing"
-msgstr "GPU Vulkan Çizimi"
-
-msgid "Storage R/W Speed"
-msgstr "Depolama Okuma/Yazma Hızı"
-
-msgid "Cache/Memory"
-msgstr "Önbellek/Bellek"
-
-msgid "Results in events/second. Higher is better."
-msgstr ""
-"Sonuçlar saniyede meydana gelen olay sayısı olarak verilmiştir. Daha yüksek "
-"değer daha iyidir."
-
-msgid "Results in MiB/second. Higher is better."
-msgstr "MB/saniye cinsinden sonuçlar. Daha yüksek, daha iyidir."
-
-msgid "Results in Gbits/s. Higher is better."
-msgstr "Sonuçlar Gbit/s cinsindendir. Daha yüksek değer daha iyidir."
-
-msgid "Results in HIMarks. Higher is better."
-msgstr "HIMark'larda sonuçlar. Daha yüksek, daha iyidir."
+msgid "Stop"
+msgstr "Durdur"
 
 msgid ""
-"Results in HIMarks. Higher is better.\n"
-"Many Desktop Environments only uses software."
+"Please do not move your mouse\n"
+"or press any keys."
 msgstr ""
-"HIMarks'taki sonuçlar. Daha yüksek daha iyidir.\n"
-"Birçok Masaüstü Ortamı yalnızca yazılım kullanır."
+"Lütfen farenizi hareket ettirmeyin\n"
+"veya herhangi bir tuşa basmayın."
 
-msgid "Results in MB/s. Higher is better."
-msgstr "MB/s cinsinden sonuçlar. Daha yüksek daha iyidir."
+msgid "Benchmarks"
+msgstr "Kıyaslamalar"
 
-msgid "Results in FPS. Higher is better."
-msgstr "FPS olarak sonuçlar. Daha yüksek daha iyidir."
+msgid "Perform tasks and compare with other systems"
+msgstr "Görevleri yerine getir ve diğer sistemler ile karşılaştır"
+
+msgid "Receive benchmark results"
+msgstr "Karşılaştırma sonuçlarını al"
 
 #. !/ Used for an unknown value. Having it in only one place cleans up the .po
 #. * line references
@@ -957,20 +906,11 @@ msgstr "CPU Adı"
 msgid "CPU Description"
 msgstr "CPU Açıklaması"
 
-msgid "CPU Config"
-msgstr "CPU Yapılandırması"
-
 msgid "Threads Available"
 msgstr "Mevcut İş Parçacığı"
 
-msgid "GPU"
-msgstr "GPU"
-
 msgid "OpenGL Renderer"
 msgstr "OpenGL İşleyici"
-
-msgid "Storage"
-msgstr "Depolama"
 
 msgid "Memory"
 msgstr "Bellek"
@@ -999,47 +939,101 @@ msgstr "orta"
 msgid "cfg_val"
 msgstr "cfg_val"
 
-msgid "This Machine"
-msgstr "Bu Makine"
+msgid "CPU Blowfish (Single-thread)"
+msgstr "CPU Balon balığı (Tek iş parçacıklı)"
 
-msgid "Results"
-msgstr "Sonuç"
+msgid "CPU Blowfish (Multi-thread)"
+msgstr "CPU Balon balığı (Çok iş parçacıklı)"
 
-msgid "CPU"
-msgstr "İşlemci"
+msgid "CPU Blowfish (Multi-core)"
+msgstr "CPU Balon balığı (Çok-çekirdekli)"
 
-#, c-format
-msgid "Benchmarking: <b>%s</b>."
-msgstr "Karşılaştırılıyor: <b>%s</b>."
+msgid "CPU Zlib"
+msgstr "CPU Zlib Sıkıştırma gücü"
 
-#, c-format
-msgid "Benchmarking: %s"
-msgstr "Karşılaştırma: %s"
+msgid "CPU CryptoHash"
+msgstr "CPU CryptoHash Güvenliği"
 
-msgid "Stop"
-msgstr "Durdur"
+msgid "CPU Fibonacci"
+msgstr "CPU Fibonacci Hesaplama Gücü"
+
+msgid "CPU N-Queens"
+msgstr "CPU N-Queens İşleme Gücü"
+
+msgid "FPU FFT"
+msgstr "FPU FFT"
+
+msgid "FPU Raytracing (Single-thread)"
+msgstr "FPU Işın İzleme (Tek iş parçacığı)"
+
+msgid "Internal Network Speed"
+msgstr "Dahili Ağ Hızı"
+
+msgid "SysBench CPU (Single-thread)"
+msgstr "SisKıyaslama CPU (Tek iş parçacığı)"
+
+msgid "SysBench CPU (Multi-thread)"
+msgstr "SisKıyaslama CPU (Çoklu iş parçacığı)"
+
+msgid "SysBench CPU (Four threads)"
+msgstr "SisKıyaslama CPU (Dörtlü iş parçacığı)"
+
+msgid "SysBench Memory (Single-thread)"
+msgstr "SisKıyaslama Bellek (Tek iş parcacıklı)"
+
+msgid "SysBench Memory (Two threads)"
+msgstr "SisKıyaslama Bellek (Çift iş parcacıklı)"
+
+msgid "SysBench Memory (Quad threads)"
+msgstr "SysBench Bellek (Dörtlü iş parçacıkları)"
+
+msgid "SysBench Memory (Multi-thread)"
+msgstr "SysBench Belleği (Çoklu iş parçacığı)"
+
+msgid "GPU Drawing"
+msgstr "GPU Çizimi"
+
+msgid "GPU OpenGL Drawing"
+msgstr "GPU OpenGL Çizimi"
+
+msgid "GPU OpenGL Drawing2"
+msgstr "GPU OpenGL Çizimi2"
+
+msgid "GPU Vulkan Drawing"
+msgstr "GPU Vulkan Çizimi"
+
+msgid "Storage R/W Speed"
+msgstr "Depolama Okuma/Yazma Hızı"
+
+msgid "Cache/Memory"
+msgstr "Önbellek/Bellek"
+
+msgid "Results in events/second. Higher is better."
+msgstr ""
+"Sonuçlar saniyede meydana gelen olay sayısı olarak verilmiştir. Daha yüksek "
+"değer daha iyidir."
+
+msgid "Results in MiB/second. Higher is better."
+msgstr "MB/saniye cinsinden sonuçlar. Daha yüksek, daha iyidir."
+
+msgid "Results in Gbits/s. Higher is better."
+msgstr "Sonuçlar Gbit/s cinsindendir. Daha yüksek değer daha iyidir."
+
+msgid "Results in HIMarks. Higher is better."
+msgstr "HIMark'larda sonuçlar. Daha yüksek, daha iyidir."
 
 msgid ""
-"Please do not move your mouse\n"
-"or press any keys."
+"Results in HIMarks. Higher is better.\n"
+"Many Desktop Environments only uses software."
 msgstr ""
-"Lütfen farenizi hareket ettirmeyin\n"
-"veya herhangi bir tuşa basmayın."
+"HIMarks'taki sonuçlar. Daha yüksek daha iyidir.\n"
+"Birçok Masaüstü Ortamı yalnızca yazılım kullanır."
 
-msgid "Benchmarks"
-msgstr "Kıyaslamalar"
+msgid "Results in MB/s. Higher is better."
+msgstr "MB/s cinsinden sonuçlar. Daha yüksek daha iyidir."
 
-msgid "Perform tasks and compare with other systems"
-msgstr "Görevleri yerine getir ve diğer sistemler ile karşılaştır"
-
-msgid "Receive benchmark results"
-msgstr "Karşılaştırma sonuçlarını al"
-
-msgid "Audio Devices"
-msgstr "Ses Aygıtları"
-
-msgid "Audio Adapter"
-msgstr "Ses Adaptörü"
+msgid "Results in FPS. Higher is better."
+msgstr "FPS olarak sonuçlar. Daha yüksek daha iyidir."
 
 msgid "Summary"
 msgstr "Özet"
@@ -1265,6 +1259,9 @@ msgstr "Görüntü Bağdaştırıcısı"
 
 msgid "Session Display Server"
 msgstr "Oturum Görüntüleme Sunucusu"
+
+msgid "Audio Devices"
+msgstr "Ses Aygıtları"
 
 msgid "Input Devices"
 msgstr "Giriş Aygıtları"
@@ -1602,6 +1599,9 @@ msgid ""
 msgstr ""
 "Vulkan bilgileri için Vulkan'ın <i><b>vulkaninfo</b></i> yardımcı programı "
 "gereklidir."
+
+msgid "Audio Adapter"
+msgstr "Ses Adaptörü"
 
 msgid "Variable"
 msgstr "Değişken"
@@ -1992,8 +1992,115 @@ msgstr "Kullanıcı Bilgisi"
 msgid "Default Shell"
 msgstr "Varsayılan Shell"
 
+msgid "Graphics Processors"
+msgstr "Ekran Kartı İşlemcisi"
+
+msgid "Monitors"
+msgstr "Ekranlar"
+
+msgid "PCI Devices"
+msgstr "PCI Aygıtlar"
+
+msgid "USB Devices"
+msgstr "USB Aygıtlar"
+
+msgid "Firmware"
+msgstr "Aygıt Yazılımı"
+
+msgid "Battery"
+msgstr "Batarya"
+
+msgid "Sensors"
+msgstr "Sensörler"
+
+msgid "System DMI"
+msgstr "Sistem DMI"
+
+msgid "Memory Devices"
+msgstr "Hafıza Aygıtları"
+
+msgid "Device Tree"
+msgstr "Aygıt Ağacı"
+
+msgid "Resources"
+msgstr "Kaynaklar"
+
+msgid "Released"
+msgstr "Yayınlandı"
+
+msgid "Release Date"
+msgstr "Yayın Tarihi"
+
+msgid "Distro and CPU Supported Profiles"
+msgstr "Dağıtım ve İşlemci Destekli Profiller"
+
+msgid "WSL2"
+msgstr "WSL2"
+
+msgid "Sensor"
+msgstr "Sensör"
+
+msgid "Serial Number"
+msgstr "Seri Numarası"
+
 msgid "Model"
 msgstr "Model"
+
+msgid "Devices"
+msgstr "Aygıtlar"
+
+msgid "Update CPU database"
+msgstr "CPU veri tabanını güncelleyin"
+
+msgid "Update PCI ID listing"
+msgstr "PCI kimlik listesini güncelle"
+
+msgid "Update USB ID listing"
+msgstr "USB ID listeleme güncelle"
+
+msgid "Update EDID vendor codes"
+msgstr "EDID üretici kodlarını güncelle"
+
+msgid "Update IEEE OUI vendor codes"
+msgstr "IEEE OUI üretici kodlarını güncelle"
+
+msgid "Update SD card manufacturer information"
+msgstr "SD kart üretici bilgisini güncelle"
+
+msgid "Update CPU flags database"
+msgstr "İşlemci bayrakları veri tabanını güncelle"
+
+msgid "Gathers information about hardware devices"
+msgstr "Donanım aygıtları hakkında bilgi toplar"
+
+msgid "A copy of <i><b>pci.ids</b></i> is not available on the system."
+msgstr "Sistemde bir <i><b>pci.ids</b></i> kopyası yok."
+
+msgid "A full <i><b>pci.ids</b></i> is not available on the system."
+msgstr "Sistemde eksiksiz bir <i><b>pci.ids</b></i> yok."
+
+msgid ""
+"Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2 "
+"--now (systemd distro)"
+msgstr ""
+"hardinfo2 servisinin etkinleştirildiğinden ve başlatıldığından emin olun: "
+"sudo systemctl enable hardinfo2 --now (systemd distro)"
+
+msgid ""
+"Add yourself to hardinfo2 group:\n"
+"sudo usermod -a -G hardinfo2 $USER\n"
+"Logout/Reboot for groups to be updated..."
+msgstr ""
+"Kendinizi hardinfo2 grubuna ekleyin:\n"
+"sudo usermod -a -G hardinfo2 $USER\n"
+"Ve grupların güncellenmesi için Çıkış yapın/Yeniden başlatın..."
+
+msgid ""
+"Any NVMe storage devices present are not listed.\n"
+"<b><i>udisks2</i></b> is required for NVMe devices."
+msgstr ""
+"Mevcut herhangi bir NVMe depolama aygıtı listelenmemiştir.\n"
+"NVMe aygıtları için <b><i>udisks2</i></b> gereklidir."
 
 msgid "Platform String"
 msgstr "Platform Stringi"
@@ -2357,7 +2464,23 @@ msgid ""
 "Manufacturer=%s\n"
 "Model Number=%s\n"
 "Serial Number=%s\n"
-msgstr "\n[Pil: %s]\nDurum=%s\nKapasite=%s%% / %s\nPil Gücü=%.0f W\nKalan Süre=%02ds %02dd\nPil Sağlığı=%.0f%%\nTasarım Tam Enerjisi=%.3f Wh\nMevcut Tam Enerjisi=%.3f Wh\nTasarım Tam Kapasitesi=%.3f Ah\nMevcut Tam Kapasitesi=%.3f Ah\nVoltaj Tasarımı=%.3f V\nPil Teknolojisi=%s\nÜretici=%s\nModel Numarası=%s\nSeri Numarası=%s\n"
+msgstr ""
+"\n"
+"[Pil: %s]\n"
+"Durum=%s\n"
+"Kapasite=%s%% / %s\n"
+"Pil Gücü=%.0f W\n"
+"Kalan Süre=%02ds %02dd\n"
+"Pil Sağlığı=%.0f%%\n"
+"Tasarım Tam Enerjisi=%.3f Wh\n"
+"Mevcut Tam Enerjisi=%.3f Wh\n"
+"Tasarım Tam Kapasitesi=%.3f Ah\n"
+"Mevcut Tam Kapasitesi=%.3f Ah\n"
+"Voltaj Tasarımı=%.3f V\n"
+"Pil Teknolojisi=%s\n"
+"Üretici=%s\n"
+"Model Numarası=%s\n"
+"Seri Numarası=%s\n"
 
 #, c-format
 msgid ""
@@ -2399,113 +2522,6 @@ msgid ""
 msgstr ""
 "[Pil yok]\n"
 "Bu sistemde pil bulunamadı =\n"
-
-msgid "Graphics Processors"
-msgstr "Ekran Kartı İşlemcisi"
-
-msgid "Monitors"
-msgstr "Ekranlar"
-
-msgid "PCI Devices"
-msgstr "PCI Aygıtlar"
-
-msgid "USB Devices"
-msgstr "USB Aygıtlar"
-
-msgid "Firmware"
-msgstr "Aygıt Yazılımı"
-
-msgid "Battery"
-msgstr "Batarya"
-
-msgid "Sensors"
-msgstr "Sensörler"
-
-msgid "System DMI"
-msgstr "Sistem DMI"
-
-msgid "Memory Devices"
-msgstr "Hafıza Aygıtları"
-
-msgid "Device Tree"
-msgstr "Aygıt Ağacı"
-
-msgid "Resources"
-msgstr "Kaynaklar"
-
-msgid "Released"
-msgstr "Yayınlandı"
-
-msgid "Release Date"
-msgstr "Yayın Tarihi"
-
-msgid "Distro and CPU Supported Profiles"
-msgstr "Dağıtım ve İşlemci Destekli Profiller"
-
-msgid "WSL2"
-msgstr "WSL2"
-
-msgid "Sensor"
-msgstr "Sensör"
-
-msgid "Serial Number"
-msgstr "Seri Numarası"
-
-msgid "Devices"
-msgstr "Aygıtlar"
-
-msgid "Update CPU database"
-msgstr "CPU veri tabanını güncelleyin"
-
-msgid "Update PCI ID listing"
-msgstr "PCI kimlik listesini güncelle"
-
-msgid "Update USB ID listing"
-msgstr "USB ID listeleme güncelle"
-
-msgid "Update EDID vendor codes"
-msgstr "EDID üretici kodlarını güncelle"
-
-msgid "Update IEEE OUI vendor codes"
-msgstr "IEEE OUI üretici kodlarını güncelle"
-
-msgid "Update SD card manufacturer information"
-msgstr "SD kart üretici bilgisini güncelle"
-
-msgid "Update CPU flags database"
-msgstr "İşlemci bayrakları veri tabanını güncelle"
-
-msgid "Gathers information about hardware devices"
-msgstr "Donanım aygıtları hakkında bilgi toplar"
-
-msgid "A copy of <i><b>pci.ids</b></i> is not available on the system."
-msgstr "Sistemde bir <i><b>pci.ids</b></i> kopyası yok."
-
-msgid "A full <i><b>pci.ids</b></i> is not available on the system."
-msgstr "Sistemde eksiksiz bir <i><b>pci.ids</b></i> yok."
-
-msgid ""
-"Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2 "
-"--now (systemd distro)"
-msgstr ""
-"hardinfo2 servisinin etkinleştirildiğinden ve başlatıldığından emin olun: "
-"sudo systemctl enable hardinfo2 --now (systemd distro)"
-
-msgid ""
-"Add yourself to hardinfo2 group:\n"
-"sudo usermod -a -G hardinfo2 $USER\n"
-"Logout/Reboot for groups to be updated..."
-msgstr ""
-"Kendinizi hardinfo2 grubuna ekleyin:\n"
-"sudo usermod -a -G hardinfo2 $USER\n"
-"Ve grupların güncellenmesi için Çıkış yapın/Yeniden başlatın..."
-
-msgid ""
-"Any NVMe storage devices present are not listed.\n"
-"<b><i>udisks2</i></b> is required for NVMe devices."
-msgstr ""
-"Mevcut herhangi bir NVMe depolama aygıtı listelenmemiştir.\n"
-"NVMe aygıtları için <b><i>udisks2</i></b> gereklidir."
 
 msgid "Compatible"
 msgstr "Uyumlu"
@@ -5468,3 +5484,403 @@ msgstr "Yayın adresi"
 
 msgid "RAM"
 msgstr "RAM"
+
+msgid "VESA EDID"
+msgstr "VESA EDID"
+
+msgid "VESA E-EDID"
+msgstr "VESA E-EDID"
+
+msgid "EIA/CEA-861"
+msgstr "EIA/CEA-861"
+
+msgid "VESA DisplayID"
+msgstr "VESA Ekran Kimliği"
+
+msgid "VESA DisplayID 2.0"
+msgstr "VESA DisplayID 2.0"
+
+msgid "unknown"
+msgstr "bilinmiyor"
+
+msgid "VESA EDID ETB"
+msgstr "VESA EDID ETB"
+
+msgid "VESA EDID STD"
+msgstr "VESA EDID Standardı"
+
+msgid "VESA EDID DTD"
+msgstr "VESA EDID DTD"
+
+msgid "EIA/CEA-861 DTD"
+msgstr "EIA/CEA-861 DTD"
+
+msgid "EIA/CEA-861 SVD"
+msgstr "EIA/CEA-861 SVD"
+
+msgid "DisplayID Type I"
+msgstr "Görüntü Kimliği Türü I"
+
+msgid "DisplayID Type VI"
+msgstr "Görüntü Kimliği Türü VI"
+
+msgid "DisplayID Type VII"
+msgstr "DisplayID Tip VII"
+
+msgid "undefined"
+msgstr "tanımsız"
+
+msgid "DVI"
+msgstr "DVI"
+
+msgid "HDMIa"
+msgstr "HDMIa"
+
+msgid "HDMIb"
+msgstr "HDMIb"
+
+msgid "MDDI"
+msgstr "MDDI"
+
+msgid "DisplayPort"
+msgstr "DisplayPort"
+
+msgid "DVI - Single Link"
+msgstr "DVI - Tek Bağlantı"
+
+msgid "DVI - Dual Link (Hi-Resolution)"
+msgstr "DVI - Çift Bağlantı (Yüksek Çözünürlük)"
+
+msgid "DVI - Dual Link (Hi-Color)"
+msgstr "DVI - Çift Bağlantı (Yüksek Renk)"
+
+msgid "DVI for Consumer Electronics"
+msgstr "Tüketici Elektroniği için DVI"
+
+msgid "PnD"
+msgstr "PnD"
+
+msgid "DFP"
+msgstr "DFP"
+
+msgid "OpenLDI - Single Link"
+msgstr "OpenLDI - Tek Bağlantı"
+
+msgid "OpenLDI - Dual Link"
+msgstr "OpenLDI - Çift Bağlantı"
+
+msgid "OpenLDI for Consumer Electronics"
+msgstr "Tüketici Elektroniği için OpenLDI"
+
+msgid "reserved"
+msgstr "ayrılmış"
+
+msgid "LPCM"
+msgstr "LPCM"
+
+msgid "AC-3"
+msgstr "AC-3"
+
+msgid "MPEG1 (layers 1 and 2)"
+msgstr "MPEG1 (1. ve 2. katmanlar)"
+
+msgid "MPEG1 layer 3"
+msgstr "MPEG1 katmanı 3"
+
+msgid "MPEG2"
+msgstr "MPEG2"
+
+msgid "AAC"
+msgstr "AAC"
+
+msgid "DTS"
+msgstr "DTS"
+
+msgid "ATRAC"
+msgstr "ATRAC"
+
+msgid "DSD"
+msgstr "DSD"
+
+msgid "DD+"
+msgstr "DD+"
+
+msgid "DTS-HD"
+msgstr "DTS-HD"
+
+msgid "MLP/Dolby TrueHD"
+msgstr "MLP/Dolby TrueHD"
+
+msgid "DST Audio"
+msgstr "DST Ses"
+
+msgid "WMA Pro"
+msgstr "WMA Pro"
+
+msgid "unknown type"
+msgstr "bilinmeyen tür"
+
+msgid "audio"
+msgstr "ses"
+
+msgid "video"
+msgstr "video"
+
+msgid "vendor specific"
+msgstr "satıcıya özgü"
+
+msgid "speaker allocation"
+msgstr "konuşmacı ataması"
+
+msgid "Product Identification (1.x)"
+msgstr "Ürün Tanımlama (1.x)"
+
+msgid "Display Parameters (1.x)"
+msgstr "Görüntü Parametreleri (1.x)"
+
+msgid "Color Characteristics (1.x)"
+msgstr "Renk Özellikleri (1.x)"
+
+msgid "Type I Timing - Detailed (1.x)"
+msgstr "Tip I Zamanlaması - Ayrıntılı (1.x)"
+
+msgid "Type II Timing - Detailed (1.x)"
+msgstr "Tip II Zamanlaması - Ayrıntılı (1.x)"
+
+msgid "Type III Timing - Short (1.x)"
+msgstr "Tip III Zamanlaması - Kısa (1.x)"
+
+msgid "Type IV Timing - DMT ID Code (1.x)"
+msgstr "Tip IV Zamanlaması - DMT Kimlik Kodu (1.x)"
+
+msgid "VESA Timing Standard (1.x)"
+msgstr "VESA Zamanlama Standardı (1.x)"
+
+msgid "CEA Timing Standard (1.x)"
+msgstr "CEA Zamanlama Standardı (1.x)"
+
+msgid "Video Timing Range (1.x)"
+msgstr "Video Zamanlama Aralığı (1.x)"
+
+msgid "Product Serial Number (1.x)"
+msgstr "Ürün Seri Numarası (1.x)"
+
+msgid "General Purpose ASCII String (1.x)"
+msgstr "Genel Amaçlı ASCII Dizesi (1.x)"
+
+msgid "Display Device Data (1.x)"
+msgstr "Görüntüleme Cihazı Verileri (1.x)"
+
+msgid "Interface Power Sequencing (1.x)"
+msgstr "Arayüz Güç Sıralaması (1.x)"
+
+msgid "Transfer Characteristics (1.x)"
+msgstr "Transfer Özellikleri (1.x)"
+
+msgid "Display Interface Data (1.x)"
+msgstr "Görüntü Arayüz Verileri (1.x)"
+
+msgid "Stereo Display Interface (1.x)"
+msgstr "Stereo Görüntü Arayüzü (1.x)"
+
+msgid "Type V Timing - Short (1.x)"
+msgstr "Tip V Zamanlaması - Kısa (1.x)"
+
+msgid "Tiled Display Topology (1.x)"
+msgstr "Fayans Şeklinde Düzenlenmiş Ekran Topolojisi (1.x)"
+
+msgid "Type VI Timing - Detailed (1.x)"
+msgstr "Tip VI Zamanlaması - Ayrıntılı (1.x)"
+
+msgid "Vendor specific (1.x)"
+msgstr "Satıcıya özel (1.x)"
+
+msgid "Product Identification"
+msgstr "Ürün Tanımlama"
+
+msgid "Display Parameters"
+msgstr "Görüntü Parametreleri"
+
+msgid "Type VII - Detailed Timing"
+msgstr "Tip VII - Ayrıntılı Zamanlama"
+
+msgid "Type VIII - Enumerated Timing Code"
+msgstr "Tip VIII - Numaralandırılmış Zamanlama Kodu"
+
+msgid "Type IX - Formula-based Timing"
+msgstr "Tip IX - Formüle dayalı zamanlama"
+
+msgid "Dynamic Video Timing Range Limits"
+msgstr "Dinamik Video Zamanlama Aralığı Sınırları"
+
+msgid "Display Interface Features"
+msgstr "Görüntü Arayüzü Özellikleri"
+
+msgid "Stereo Display Interface"
+msgstr "Stereo Görüntü Arayüzü"
+
+msgid "Tiled Display Topology"
+msgstr "Fayans Şeklinde Düzenlenmiş Ekran Topolojisi"
+
+msgid "ContainerID"
+msgstr "Konteyner Kimliği"
+
+msgid "Vendor specific"
+msgstr "Satıcıya özel"
+
+msgid "CTA DisplayID"
+msgstr "CTA Görüntü Kimliği"
+
+msgid "timing extension"
+msgstr "zamanlama uzantısı"
+
+msgid "EIA/CEA-861 extension (CEA-EXT)"
+msgstr "EIA/CEA-861 uzantısı (CEA-EXT)"
+
+msgid "Video Timing Block extension (VTB-EXT)"
+msgstr "Video Zamanlama Bloğu genişletmesi (VTB-EXT)"
+
+msgid "EDID 2.0 extension"
+msgstr "EDID 2.0 uzantısı"
+
+msgid "Display Information extension (DI-EXT)"
+msgstr "Görüntü Bilgisi uzantısı (DI-EXT)"
+
+msgid "Localized String extension (LS-EXT)"
+msgstr "Yerelleştirilmiş Dize uzantısı (LS-EXT)"
+
+msgid "Digital Packet Video Link extension (DPVL-EXT)"
+msgstr "Dijital Paket Video Bağlantısı genişletmesi (DPVL-EXT)"
+
+msgid "DisplayID"
+msgstr "Görüntü Kimliği"
+
+msgid "display transfer characteristics data block"
+msgstr "transfer karakteristikleri veri bloğunu görüntüle"
+
+msgid "extension block map"
+msgstr "genişletilmiş blok haritası"
+
+msgid "manufacturer-defined extension/display device data block"
+msgstr "üretici tarafından tanımlanan genişletilmiş/ekran cihazı veri bloğu"
+
+msgid "unknown block type"
+msgstr "bilinmeyen blok türü"
+
+msgid "display serial number"
+msgstr "seri numarasını göster"
+
+msgid "unspecified text"
+msgstr "belirtilmemiş metin"
+
+msgid "display range limits"
+msgstr "görüntüleme aralığı sınırlarını göster"
+
+msgid "display name"
+msgstr "görünen ad"
+
+msgid "additional white point"
+msgstr "ek beyaz nokta"
+
+msgid "additional standard timing identifiers"
+msgstr "ek standart zamanlama tanımlayıcıları"
+
+msgid "Display Color Management"
+msgstr "Renk Yönetimi Ayarları"
+
+msgid "CVT 3-byte timing codes"
+msgstr "CVT 3 baytlık zamanlama kodları"
+
+msgid "additional standard timing"
+msgstr "ek standart zamanlama"
+
+msgid "dummy"
+msgstr "sahte"
+
+msgid "manufacturer reserved descriptor"
+msgstr "üretici tarafından ayrılmış tanımlayıcı"
+
+msgid "detailed timing descriptor"
+msgstr "ayrıntılı zamanlama tanımı"
+
+msgid "-bit"
+msgstr "-bit"
+
+msgid "kbps"
+msgstr "saniyedeki kilobit"
+
+msgid "Front left and right"
+msgstr "Ön sol ve sağ"
+
+msgid "Low-frequency effects"
+msgstr "Düşük frekanslı etkiler"
+
+msgid "Front center"
+msgstr "Ön ortada"
+
+msgid "Rear left and right"
+msgstr "Arka sol ve sağ"
+
+msgid "Rear center"
+msgstr "Arka orta"
+
+msgid "Hz"
+msgstr "Hz"
+
+msgid "cm"
+msgstr "cm"
+
+#, c-format
+msgid "model year %d"
+msgstr "model yılı %d"
+
+#, c-format
+msgid "week %d of %d"
+msgstr "haftanın %d'si, toplam %d hafta"
+
+msgctxt "x86-flag"
+msgid "SSE-3 (Prescott New Instructions)"
+msgstr "SSE-3 (Prescott Yeni Komut Seti)"
+
+msgctxt "x86-flag"
+msgid "Secure virtual machine: AMD-V"
+msgstr "Güvenli sanal makine: AMD-V"
+
+msgctxt "x86-flag"
+msgid ""
+"indicates if a general-protection exception (#GP) is generated when some "
+"legacy SSE instructions operate on unaligned data. Also depends on CR0 and "
+"Alignment Checking bit"
+msgstr ""
+"Şunu gösterir: Bazı eski SSE komutları hizalanmamış veriler üzerinde işlem "
+"yaptığında genel koruma hatası (#GP) oluşup oluşmadığı. Ayrıca CR0 ve "
+"Hizalama Kontrolü biti ile de ilgilidir"
+
+msgctxt "x86-flag"
+msgid "CPUID instruction"
+msgstr "CPUID komutu"
+
+msgctxt "x86-flag"
+msgid "AES instructions"
+msgstr "AES komutları"
+
+msgctxt "x86-flag"
+msgid "Indirect Branch Predictor Barrier"
+msgstr "Dolaylı Şube Tahmin Edici Engeli"
+
+msgctxt "x86-flag"
+msgid "Single Thread Indirect Branch Predictor"
+msgstr "Tek İş Parçacıklı Dolaylı Dallanma Tahmincisi"
+
+msgctxt "x86-flag"
+msgid "Enhanced Indirect Branch Restructed Speculation"
+msgstr "Geliştirilmiş Dolaylı Şube Yeniden Yapılandırılmış Tahmin"
+
+msgctxt "x86-flag"
+msgid "Microarchitectural Data Sampling mitigation"
+msgstr ""
+"Mikro mimari düzeyinde veri örneklemesi yoluyla güvenlik açığının giderilmesi"
+
+msgctxt "x86-flag"
+msgid "Unconditional L1D flushing"
+msgstr "Koşulsuz L1D önbelleği temizleme"

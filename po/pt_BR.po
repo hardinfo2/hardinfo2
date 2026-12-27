@@ -15,7 +15,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-19 16:15+0200\n"
+"POT-Creation-Date: 2026-12-27 10:59+0100\n"
 "PO-Revision-Date: 2025-03-25 14:40+0000\n"
 "Last-Translator: Thiago Dalsoto <thiagodalsoto@msn.com>, 2025\n"
 "Language-Team: Portuguese (Brazil) (https://www.transifex.com/biglinux-1/"
@@ -778,99 +778,50 @@ msgstr "_Sincronizar"
 msgid "Synchronizing: %s"
 msgstr "Sincronizando: %s"
 
-msgid "CPU Blowfish (Single-thread)"
-msgstr "CPU Blowfish (Processamento em um único núcleo)"
+msgid "This Machine"
+msgstr "Esta Máquina"
 
-msgid "CPU Blowfish (Multi-thread)"
-msgstr "CPU Blowfish (Vários Threads)"
+msgid "Results"
+msgstr "Resultados"
 
-msgid "CPU Blowfish (Multi-core)"
-msgstr "CPU Blowfish (Multi-Core)"
+msgid "GPU"
+msgstr "GPU"
 
-msgid "CPU Zlib"
-msgstr "CPU Zlib"
+msgid "Storage"
+msgstr "Armazenamento"
 
-msgid "CPU CryptoHash"
-msgstr "CPU CryptoHash"
+msgid "CPU Config"
+msgstr "Configurações da CPU"
 
-msgid "CPU Fibonacci"
-msgstr "CPU Fibonacci"
+msgid "CPU"
+msgstr "CPU"
 
-msgid "CPU N-Queens"
-msgstr "CPU N-Queens"
+#, c-format
+msgid "Benchmarking: <b>%s</b>."
+msgstr "Comparação: <b>%s</b>."
 
-msgid "FPU FFT"
-msgstr "FPU FFT"
+#, c-format
+msgid "Benchmarking: %s"
+msgstr "Comparação: %s"
 
-msgid "FPU Raytracing (Single-thread)"
-msgstr "FPU Raytracing (Único Thread)"
-
-msgid "Internal Network Speed"
-msgstr "Velocidade da Rede Interna"
-
-msgid "SysBench CPU (Single-thread)"
-msgstr "CPU SysBench (Único Thread)"
-
-msgid "SysBench CPU (Multi-thread)"
-msgstr "CPU SysBench (Vários Threads)"
-
-msgid "SysBench CPU (Four threads)"
-msgstr "CPU SysBench (Quatro Threads)"
-
-msgid "SysBench Memory (Single-thread)"
-msgstr "Memória SysBench (Único Thread)"
-
-msgid "SysBench Memory (Two threads)"
-msgstr "Memória SysBench (Dois Threads)"
-
-msgid "SysBench Memory (Quad threads)"
-msgstr "Memória SysBench (Quatro Threads)"
-
-msgid "SysBench Memory (Multi-thread)"
-msgstr "Memória SysBench (Vários Threads)"
-
-msgid "GPU Drawing"
-msgstr "Desenho de GPU"
-
-msgid "GPU OpenGL Drawing"
-msgstr "Desenho OpenGL da GPU"
-
-msgid "GPU OpenGL Drawing2"
-msgstr "GPU, Renderização OpenGL 2"
-
-msgid "GPU Vulkan Drawing"
-msgstr "Renderização Vulkan na GPU"
-
-msgid "Storage R/W Speed"
-msgstr "Velocidade de R/W de Armazenamento"
-
-msgid "Cache/Memory"
-msgstr "Cache/Memória"
-
-msgid "Results in events/second. Higher is better."
-msgstr "Resultados em eventos por segundo. Quanto maior, melhor."
-
-msgid "Results in MiB/second. Higher is better."
-msgstr "Resultados em MiB / segundo. Mais alto é melhor."
-
-msgid "Results in Gbits/s. Higher is better."
-msgstr "Resultados em Gbits/s. Quanto maior, melhor."
-
-msgid "Results in HIMarks. Higher is better."
-msgstr "Resultados em HIMarks. Mais alto é melhor."
+msgid "Stop"
+msgstr "Pare"
 
 msgid ""
-"Results in HIMarks. Higher is better.\n"
-"Many Desktop Environments only uses software."
+"Please do not move your mouse\n"
+"or press any keys."
 msgstr ""
-"Resultados em HIMarks. Quanto maior, melhor.\n"
-"Muitos ambientes de desktop usam apenas software."
+"Por favor, não mova o mouse\n"
+"nem pressione nenhuma tecla."
 
-msgid "Results in MB/s. Higher is better."
-msgstr "Resultados em MB/s. Quanto maior, melhor."
+msgid "Benchmarks"
+msgstr "Benchmarks"
 
-msgid "Results in FPS. Higher is better."
-msgstr "Resultados em FPS. Quanto maior, melhor."
+msgid "Perform tasks and compare with other systems"
+msgstr "Execute tarefas e compare com outros sistemas"
+
+msgid "Receive benchmark results"
+msgstr "Receber resultados de benchmark"
 
 #. !/ Used for an unknown value. Having it in only one place cleans up the .po
 #. * line references
@@ -967,20 +918,11 @@ msgstr "Nome da CPU"
 msgid "CPU Description"
 msgstr "Descrição da CPU"
 
-msgid "CPU Config"
-msgstr "Configurações da CPU"
-
 msgid "Threads Available"
 msgstr "Threads Disponíveis"
 
-msgid "GPU"
-msgstr "GPU"
-
 msgid "OpenGL Renderer"
 msgstr "Renderizador OpenGL"
-
-msgid "Storage"
-msgstr "Armazenamento"
 
 msgid "Memory"
 msgstr "Memória"
@@ -1009,47 +951,99 @@ msgstr "Mid"
 msgid "cfg_val"
 msgstr "cfg_val"
 
-msgid "This Machine"
-msgstr "Esta Máquina"
+msgid "CPU Blowfish (Single-thread)"
+msgstr "CPU Blowfish (Processamento em um único núcleo)"
 
-msgid "Results"
-msgstr "Resultados"
+msgid "CPU Blowfish (Multi-thread)"
+msgstr "CPU Blowfish (Vários Threads)"
 
-msgid "CPU"
-msgstr "CPU"
+msgid "CPU Blowfish (Multi-core)"
+msgstr "CPU Blowfish (Multi-Core)"
 
-#, c-format
-msgid "Benchmarking: <b>%s</b>."
-msgstr "Comparação: <b>%s</b>."
+msgid "CPU Zlib"
+msgstr "CPU Zlib"
 
-#, c-format
-msgid "Benchmarking: %s"
-msgstr "Comparação: %s"
+msgid "CPU CryptoHash"
+msgstr "CPU CryptoHash"
 
-msgid "Stop"
-msgstr "Pare"
+msgid "CPU Fibonacci"
+msgstr "CPU Fibonacci"
+
+msgid "CPU N-Queens"
+msgstr "CPU N-Queens"
+
+msgid "FPU FFT"
+msgstr "FPU FFT"
+
+msgid "FPU Raytracing (Single-thread)"
+msgstr "FPU Raytracing (Único Thread)"
+
+msgid "Internal Network Speed"
+msgstr "Velocidade da Rede Interna"
+
+msgid "SysBench CPU (Single-thread)"
+msgstr "CPU SysBench (Único Thread)"
+
+msgid "SysBench CPU (Multi-thread)"
+msgstr "CPU SysBench (Vários Threads)"
+
+msgid "SysBench CPU (Four threads)"
+msgstr "CPU SysBench (Quatro Threads)"
+
+msgid "SysBench Memory (Single-thread)"
+msgstr "Memória SysBench (Único Thread)"
+
+msgid "SysBench Memory (Two threads)"
+msgstr "Memória SysBench (Dois Threads)"
+
+msgid "SysBench Memory (Quad threads)"
+msgstr "Memória SysBench (Quatro Threads)"
+
+msgid "SysBench Memory (Multi-thread)"
+msgstr "Memória SysBench (Vários Threads)"
+
+msgid "GPU Drawing"
+msgstr "Desenho de GPU"
+
+msgid "GPU OpenGL Drawing"
+msgstr "Desenho OpenGL da GPU"
+
+msgid "GPU OpenGL Drawing2"
+msgstr "GPU, Renderização OpenGL 2"
+
+msgid "GPU Vulkan Drawing"
+msgstr "Renderização Vulkan na GPU"
+
+msgid "Storage R/W Speed"
+msgstr "Velocidade de R/W de Armazenamento"
+
+msgid "Cache/Memory"
+msgstr "Cache/Memória"
+
+msgid "Results in events/second. Higher is better."
+msgstr "Resultados em eventos por segundo. Quanto maior, melhor."
+
+msgid "Results in MiB/second. Higher is better."
+msgstr "Resultados em MiB / segundo. Mais alto é melhor."
+
+msgid "Results in Gbits/s. Higher is better."
+msgstr "Resultados em Gbits/s. Quanto maior, melhor."
+
+msgid "Results in HIMarks. Higher is better."
+msgstr "Resultados em HIMarks. Mais alto é melhor."
 
 msgid ""
-"Please do not move your mouse\n"
-"or press any keys."
+"Results in HIMarks. Higher is better.\n"
+"Many Desktop Environments only uses software."
 msgstr ""
-"Por favor, não mova o mouse\n"
-"nem pressione nenhuma tecla."
+"Resultados em HIMarks. Quanto maior, melhor.\n"
+"Muitos ambientes de desktop usam apenas software."
 
-msgid "Benchmarks"
-msgstr "Benchmarks"
+msgid "Results in MB/s. Higher is better."
+msgstr "Resultados em MB/s. Quanto maior, melhor."
 
-msgid "Perform tasks and compare with other systems"
-msgstr "Execute tarefas e compare com outros sistemas"
-
-msgid "Receive benchmark results"
-msgstr "Receber resultados de benchmark"
-
-msgid "Audio Devices"
-msgstr "Dispositivos de Áudio"
-
-msgid "Audio Adapter"
-msgstr "Adaptador de Áudio"
+msgid "Results in FPS. Higher is better."
+msgstr "Resultados em FPS. Quanto maior, melhor."
 
 msgid "Summary"
 msgstr "Resumo"
@@ -1275,6 +1269,9 @@ msgstr "Adaptador de Vídeo"
 
 msgid "Session Display Server"
 msgstr "Servidor de Exibição de Sessão"
+
+msgid "Audio Devices"
+msgstr "Dispositivos de Áudio"
 
 msgid "Input Devices"
 msgstr "Dispositivos de Entrada"
@@ -1614,6 +1611,9 @@ msgid ""
 msgstr ""
 "O utilitário <i><b>vulkaninfo</b></i> do Vulkan é necessário para obter "
 "informações do Vulkan."
+
+msgid "Audio Adapter"
+msgstr "Adaptador de Áudio"
 
 msgid "Variable"
 msgstr "Variável"
@@ -1998,8 +1998,115 @@ msgstr "Informação do Usuário"
 msgid "Default Shell"
 msgstr "Shell Padrão"
 
+msgid "Graphics Processors"
+msgstr "Processadores Gráficos"
+
+msgid "Monitors"
+msgstr "Monitores"
+
+msgid "PCI Devices"
+msgstr "Dispositivos PCI"
+
+msgid "USB Devices"
+msgstr "Dispositivos USB "
+
+msgid "Firmware"
+msgstr "Firmware"
+
+msgid "Battery"
+msgstr "Bateria"
+
+msgid "Sensors"
+msgstr "Sensores"
+
+msgid "System DMI"
+msgstr "Sistema DMI"
+
+msgid "Memory Devices"
+msgstr "Dispositivos de Memória"
+
+msgid "Device Tree"
+msgstr "Árvore de Dispositivos"
+
+msgid "Resources"
+msgstr "Recursos"
+
+msgid "Released"
+msgstr "Lançado"
+
+msgid "Release Date"
+msgstr "Data de lançamento"
+
+msgid "Distro and CPU Supported Profiles"
+msgstr "Distribuições e perfis de CPU suportados"
+
+msgid "WSL2"
+msgstr "WSL2"
+
+msgid "Sensor"
+msgstr "Sensor"
+
+msgid "Serial Number"
+msgstr "Número de Série"
+
 msgid "Model"
 msgstr "Modelo"
+
+msgid "Devices"
+msgstr "Dispositivos"
+
+msgid "Update CPU database"
+msgstr "Atualizar o banco de dados de CPUs"
+
+msgid "Update PCI ID listing"
+msgstr "Atualizar Lista de IDs de PCI"
+
+msgid "Update USB ID listing"
+msgstr "Atualizar Lista de ID USB"
+
+msgid "Update EDID vendor codes"
+msgstr "Atualizar Códigos de Fornecedores EDID"
+
+msgid "Update IEEE OUI vendor codes"
+msgstr "Atualizar Códigos de Fornecedores IEEE OUI"
+
+msgid "Update SD card manufacturer information"
+msgstr "Atualizar Informações do Fabricante do Cartão SD"
+
+msgid "Update CPU flags database"
+msgstr "Atualizar Banco de Dados de Sinalizadores da CPU"
+
+msgid "Gathers information about hardware devices"
+msgstr "Reúne Informações Sobre Dispositivos de Hardware"
+
+msgid "A copy of <i><b>pci.ids</b></i> is not available on the system."
+msgstr "Uma cópia de <i><b>pci.ids</b></i> não está disponível no sistema."
+
+msgid "A full <i><b>pci.ids</b></i> is not available on the system."
+msgstr "Um <i><b>pci.ids</b></i> completo não está disponível no sistema."
+
+msgid ""
+"Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2 "
+"--now (systemd distro)"
+msgstr ""
+"Certifique-se de que o serviço hardinfo2 esteja habilitado+iniciado: sudo "
+"systemctl enable hardinfo2 --now (distro systemd)"
+
+msgid ""
+"Add yourself to hardinfo2 group:\n"
+"sudo usermod -a -G hardinfo2 $USER\n"
+"Logout/Reboot for groups to be updated..."
+msgstr ""
+"Adicione-se ao grupo hardinfo2:\n"
+"sudo usermod -a -G hardinfo2 $USER\n"
+"E faça logout/reinicialize para que os grupos sejam atualizados..."
+
+msgid ""
+"Any NVMe storage devices present are not listed.\n"
+"<b><i>udisks2</i></b> is required for NVMe devices."
+msgstr ""
+"Nenhum dispositivo de armazenamento NVMe presente está listado.\n"
+"<b><i>udisks2</i></b> é necessário para dispositivos NVMe."
 
 msgid "Platform String"
 msgstr "String de Plataforma"
@@ -2328,7 +2435,13 @@ msgid ""
 "AC Power Type=%s\n"
 "Voltage now=%.3f V\n"
 "Voltage max design=%.3f V\n"
-msgstr "\n[Fonte de Alimentação CA: %s]\nOnline=%s\nTipo de Alimentação CA=%s\nTensão atual=%.3f V\nTensão máxima de projeto=%.3f V\n"
+msgstr ""
+"\n"
+"[Fonte de Alimentação CA: %s]\n"
+"Online=%s\n"
+"Tipo de Alimentação CA=%s\n"
+"Tensão atual=%.3f V\n"
+"Tensão máxima de projeto=%.3f V\n"
 
 #, c-format
 msgid ""
@@ -2418,113 +2531,6 @@ msgid ""
 msgstr ""
 "[Sem baterias]\n"
 "Nenhuma bateria encontrada neste sistema=\n"
-
-msgid "Graphics Processors"
-msgstr "Processadores Gráficos"
-
-msgid "Monitors"
-msgstr "Monitores"
-
-msgid "PCI Devices"
-msgstr "Dispositivos PCI"
-
-msgid "USB Devices"
-msgstr "Dispositivos USB "
-
-msgid "Firmware"
-msgstr "Firmware"
-
-msgid "Battery"
-msgstr "Bateria"
-
-msgid "Sensors"
-msgstr "Sensores"
-
-msgid "System DMI"
-msgstr "Sistema DMI"
-
-msgid "Memory Devices"
-msgstr "Dispositivos de Memória"
-
-msgid "Device Tree"
-msgstr "Árvore de Dispositivos"
-
-msgid "Resources"
-msgstr "Recursos"
-
-msgid "Released"
-msgstr "Lançado"
-
-msgid "Release Date"
-msgstr "Data de lançamento"
-
-msgid "Distro and CPU Supported Profiles"
-msgstr "Distribuições e perfis de CPU suportados"
-
-msgid "WSL2"
-msgstr "WSL2"
-
-msgid "Sensor"
-msgstr "Sensor"
-
-msgid "Serial Number"
-msgstr "Número de Série"
-
-msgid "Devices"
-msgstr "Dispositivos"
-
-msgid "Update CPU database"
-msgstr "Atualizar o banco de dados de CPUs"
-
-msgid "Update PCI ID listing"
-msgstr "Atualizar Lista de IDs de PCI"
-
-msgid "Update USB ID listing"
-msgstr "Atualizar Lista de ID USB"
-
-msgid "Update EDID vendor codes"
-msgstr "Atualizar Códigos de Fornecedores EDID"
-
-msgid "Update IEEE OUI vendor codes"
-msgstr "Atualizar Códigos de Fornecedores IEEE OUI"
-
-msgid "Update SD card manufacturer information"
-msgstr "Atualizar Informações do Fabricante do Cartão SD"
-
-msgid "Update CPU flags database"
-msgstr "Atualizar Banco de Dados de Sinalizadores da CPU"
-
-msgid "Gathers information about hardware devices"
-msgstr "Reúne Informações Sobre Dispositivos de Hardware"
-
-msgid "A copy of <i><b>pci.ids</b></i> is not available on the system."
-msgstr "Uma cópia de <i><b>pci.ids</b></i> não está disponível no sistema."
-
-msgid "A full <i><b>pci.ids</b></i> is not available on the system."
-msgstr "Um <i><b>pci.ids</b></i> completo não está disponível no sistema."
-
-msgid ""
-"Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2 "
-"--now (systemd distro)"
-msgstr ""
-"Certifique-se de que o serviço hardinfo2 esteja habilitado+iniciado: sudo "
-"systemctl enable hardinfo2 --now (distro systemd)"
-
-msgid ""
-"Add yourself to hardinfo2 group:\n"
-"sudo usermod -a -G hardinfo2 $USER\n"
-"Logout/Reboot for groups to be updated..."
-msgstr ""
-"Adicione-se ao grupo hardinfo2:\n"
-"sudo usermod -a -G hardinfo2 $USER\n"
-"E faça logout/reinicialize para que os grupos sejam atualizados..."
-
-msgid ""
-"Any NVMe storage devices present are not listed.\n"
-"<b><i>udisks2</i></b> is required for NVMe devices."
-msgstr ""
-"Nenhum dispositivo de armazenamento NVMe presente está listado.\n"
-"<b><i>udisks2</i></b> é necessário para dispositivos NVMe."
 
 msgid "Compatible"
 msgstr "Compatível"
@@ -5503,3 +5509,404 @@ msgstr "Endereço de Transmissão"
 
 msgid "RAM"
 msgstr "RAM"
+
+msgid "VESA EDID"
+msgstr "VESA EDID"
+
+msgid "VESA E-EDID"
+msgstr "VESA E-EDID"
+
+msgid "EIA/CEA-861"
+msgstr "EIA/CEA-861"
+
+msgid "VESA DisplayID"
+msgstr "VESA DisplayID"
+
+msgid "VESA DisplayID 2.0"
+msgstr "VESA DisplayID 2.0"
+
+msgid "unknown"
+msgstr "desconhecido"
+
+msgid "VESA EDID ETB"
+msgstr "VESA EDID ETB"
+
+msgid "VESA EDID STD"
+msgstr "VESA EDID Padrão"
+
+msgid "VESA EDID DTD"
+msgstr "VESA EDID DTD"
+
+msgid "EIA/CEA-861 DTD"
+msgstr "EIA/CEA-861 DTD"
+
+msgid "EIA/CEA-861 SVD"
+msgstr "EIA/CEA-861 SVD"
+
+msgid "DisplayID Type I"
+msgstr "Tipo I de DisplayID"
+
+msgid "DisplayID Type VI"
+msgstr "Tipo VI de DisplayID"
+
+msgid "DisplayID Type VII"
+msgstr "Tipo VII de DisplayID"
+
+msgid "undefined"
+msgstr "indefinido"
+
+msgid "DVI"
+msgstr "DVI"
+
+msgid "HDMIa"
+msgstr "HDMIa"
+
+msgid "HDMIb"
+msgstr "HDMIb"
+
+msgid "MDDI"
+msgstr "MDDI"
+
+msgid "DisplayPort"
+msgstr "DisplayPort"
+
+msgid "DVI - Single Link"
+msgstr "DVI – Link único"
+
+msgid "DVI - Dual Link (Hi-Resolution)"
+msgstr "DVI – Link Duplo (Alta Resolução)"
+
+msgid "DVI - Dual Link (Hi-Color)"
+msgstr "DVI – Link Duplo (Alta Cor)"
+
+msgid "DVI for Consumer Electronics"
+msgstr "DVI para eletrônicos de consumo"
+
+msgid "PnD"
+msgstr "PnD"
+
+msgid "DFP"
+msgstr "DFP"
+
+msgid "OpenLDI - Single Link"
+msgstr "OpenLDI - Link Único"
+
+msgid "OpenLDI - Dual Link"
+msgstr "OpenLDI - Link Duplo"
+
+msgid "OpenLDI for Consumer Electronics"
+msgstr "OpenLDI para eletrônicos de consumo"
+
+msgid "reserved"
+msgstr "reservado"
+
+msgid "LPCM"
+msgstr "LPCM"
+
+msgid "AC-3"
+msgstr "AC-3"
+
+msgid "MPEG1 (layers 1 and 2)"
+msgstr "MPEG1 (camadas 1 e 2)"
+
+msgid "MPEG1 layer 3"
+msgstr "Camada 3 do MPEG1"
+
+msgid "MPEG2"
+msgstr "MPEG2"
+
+msgid "AAC"
+msgstr "AAC"
+
+msgid "DTS"
+msgstr "DTS"
+
+msgid "ATRAC"
+msgstr "ATRAC"
+
+msgid "DSD"
+msgstr "DSD"
+
+msgid "DD+"
+msgstr "DD+"
+
+msgid "DTS-HD"
+msgstr "DTS-HD"
+
+msgid "MLP/Dolby TrueHD"
+msgstr "MLP/Dolby TrueHD"
+
+msgid "DST Audio"
+msgstr "DST Áudio"
+
+msgid "WMA Pro"
+msgstr "WMA Pro"
+
+msgid "unknown type"
+msgstr "tipo desconhecido"
+
+msgid "audio"
+msgstr "áudio"
+
+msgid "video"
+msgstr "vídeo"
+
+msgid "vendor specific"
+msgstr "específico do fornecedor"
+
+msgid "speaker allocation"
+msgstr "atribuição de palestrantes"
+
+msgid "Product Identification (1.x)"
+msgstr "Identificação do Produto (1.x)"
+
+msgid "Display Parameters (1.x)"
+msgstr "Parâmetros de exibição (1.x)"
+
+msgid "Color Characteristics (1.x)"
+msgstr "Características de cor (1.x)"
+
+msgid "Type I Timing - Detailed (1.x)"
+msgstr "Tipo I de Temporização – Detalhado (1.x)"
+
+msgid "Type II Timing - Detailed (1.x)"
+msgstr "Tipo II de Temporização – Detalhado (1.x)"
+
+msgid "Type III Timing - Short (1.x)"
+msgstr "Tipo III de Temporização - Curta (1.x)"
+
+msgid "Type IV Timing - DMT ID Code (1.x)"
+msgstr "Tipo IV de Temporização – Código de Identificação DMT (1.x)"
+
+msgid "VESA Timing Standard (1.x)"
+msgstr "Padrão de temporização VESA (1.x)"
+
+msgid "CEA Timing Standard (1.x)"
+msgstr "Padrão de temporização CEA (1.x)"
+
+msgid "Video Timing Range (1.x)"
+msgstr "Intervalo de temporização de vídeo (1.x)"
+
+msgid "Product Serial Number (1.x)"
+msgstr "Número de série do produto (1.x)"
+
+msgid "General Purpose ASCII String (1.x)"
+msgstr "String ASCII de uso geral (1.x)"
+
+msgid "Display Device Data (1.x)"
+msgstr "Exibir dados do dispositivo (1.x)"
+
+msgid "Interface Power Sequencing (1.x)"
+msgstr "Sequenciamento de Energia da Interface (1.x)"
+
+msgid "Transfer Characteristics (1.x)"
+msgstr "Características de transferência (1.x)"
+
+msgid "Display Interface Data (1.x)"
+msgstr "Dados da Interface de Exibição (1.x)"
+
+msgid "Stereo Display Interface (1.x)"
+msgstr "Interface de exibição estéreo (1.x)"
+
+msgid "Type V Timing - Short (1.x)"
+msgstr "Tipo V de temporização – Curta (1.x)"
+
+msgid "Tiled Display Topology (1.x)"
+msgstr "Topologia de exibição em mosaico (1.x)"
+
+msgid "Type VI Timing - Detailed (1.x)"
+msgstr "Tipo VI de temporização – Detalhado (1.x)"
+
+msgid "Vendor specific (1.x)"
+msgstr "Específico do fornecedor (1.x)"
+
+msgid "Product Identification"
+msgstr "Identificação do produto"
+
+msgid "Display Parameters"
+msgstr "Parâmetros de exibição"
+
+msgid "Type VII - Detailed Timing"
+msgstr "Tipo VII – Cronograma detalhado"
+
+msgid "Type VIII - Enumerated Timing Code"
+msgstr "Tipo VIII – Código de temporização enumerado"
+
+msgid "Type IX - Formula-based Timing"
+msgstr "Tipo IX – Temporização baseada em fórmulas"
+
+msgid "Dynamic Video Timing Range Limits"
+msgstr "Limites da Faixa de Temporização Dinâmica de Vídeo"
+
+msgid "Display Interface Features"
+msgstr "Recursos da interface de exibição"
+
+msgid "Stereo Display Interface"
+msgstr "Interface de exibição estéreo"
+
+msgid "Tiled Display Topology"
+msgstr "Topologia de exibição em mosaico"
+
+msgid "ContainerID"
+msgstr "ID do contêiner"
+
+msgid "Vendor specific"
+msgstr "Específico do fornecedor"
+
+msgid "CTA DisplayID"
+msgstr "CTA DisplayID"
+
+msgid "timing extension"
+msgstr "extensão de tempo"
+
+msgid "EIA/CEA-861 extension (CEA-EXT)"
+msgstr "Extensão EIA/CEA-861 (CEA-EXT)"
+
+msgid "Video Timing Block extension (VTB-EXT)"
+msgstr "Extensão do bloco de temporização de vídeo (VTB-EXT)"
+
+msgid "EDID 2.0 extension"
+msgstr "Extensão EDID 2.0"
+
+msgid "Display Information extension (DI-EXT)"
+msgstr "Extensão de informações de exibição (DI-EXT)"
+
+msgid "Localized String extension (LS-EXT)"
+msgstr "Extensão de string localizada (LS-EXT)"
+
+msgid "Digital Packet Video Link extension (DPVL-EXT)"
+msgstr "Extensão de link de vídeo em pacote digital (DPVL-EXT)"
+
+msgid "DisplayID"
+msgstr "ID de exibição"
+
+msgid "display transfer characteristics data block"
+msgstr "exibir o bloco de dados das características de transferência"
+
+msgid "extension block map"
+msgstr "mapa de blocos de extensão"
+
+msgid "manufacturer-defined extension/display device data block"
+msgstr ""
+"bloco de dados de extensão/dispositivo de exibição definido pelo fabricante"
+
+msgid "unknown block type"
+msgstr "tipo de bloco desconhecido"
+
+msgid "display serial number"
+msgstr "exibir número de série"
+
+msgid "unspecified text"
+msgstr "texto não especificado"
+
+msgid "display range limits"
+msgstr "exibir limites de intervalo"
+
+msgid "display name"
+msgstr "nome de exibição"
+
+msgid "additional white point"
+msgstr "ponto branco adicional"
+
+msgid "additional standard timing identifiers"
+msgstr "identificadores de tempo padrão adicionais"
+
+msgid "Display Color Management"
+msgstr "Gerenciamento de Cores da Tela"
+
+msgid "CVT 3-byte timing codes"
+msgstr "Códigos de temporização CVT de 3 bytes"
+
+msgid "additional standard timing"
+msgstr "temporização padrão adicional"
+
+msgid "dummy"
+msgstr "falso"
+
+msgid "manufacturer reserved descriptor"
+msgstr "descritor reservado pelo fabricante"
+
+msgid "detailed timing descriptor"
+msgstr "descritor detalhado de temporização"
+
+msgid "-bit"
+msgstr "-bit"
+
+msgid "kbps"
+msgstr "kbps"
+
+msgid "Front left and right"
+msgstr "Esquerda e direita da frente"
+
+msgid "Low-frequency effects"
+msgstr "Efeitos de baixa frequência"
+
+msgid "Front center"
+msgstr "Parte frontal central"
+
+msgid "Rear left and right"
+msgstr "Traseira, lado esquerdo e direito"
+
+msgid "Rear center"
+msgstr "Centro traseiro"
+
+msgid "Hz"
+msgstr "Hz"
+
+msgid "cm"
+msgstr "cm"
+
+#, c-format
+msgid "model year %d"
+msgstr "ano do modelo %d"
+
+#, c-format
+msgid "week %d of %d"
+msgstr "semana %d de %d"
+
+msgctxt "x86-flag"
+msgid "SSE-3 (Prescott New Instructions)"
+msgstr "SSE-3 (Novas instruções do Prescott)"
+
+msgctxt "x86-flag"
+msgid "Secure virtual machine: AMD-V"
+msgstr "Máquina virtual segura: AMD-V"
+
+msgctxt "x86-flag"
+msgid ""
+"indicates if a general-protection exception (#GP) is generated when some "
+"legacy SSE instructions operate on unaligned data. Also depends on CR0 and "
+"Alignment Checking bit"
+msgstr ""
+"indica se uma exceção de proteção geral (#GP) é gerada quando algumas "
+"instruções SSE legadas operam em dados desalinhados. Também depende de CR0 e "
+"do bit de verificação de alinhamento"
+
+msgctxt "x86-flag"
+msgid "CPUID instruction"
+msgstr "Instrução CPUID"
+
+msgctxt "x86-flag"
+msgid "AES instructions"
+msgstr "Instruções AES"
+
+msgctxt "x86-flag"
+msgid "Indirect Branch Predictor Barrier"
+msgstr "Barreira do Preditor de Desvios Indiretos"
+
+msgctxt "x86-flag"
+msgid "Single Thread Indirect Branch Predictor"
+msgstr "Preditor de Desvios Indiretos em Thread Única"
+
+msgctxt "x86-flag"
+msgid "Enhanced Indirect Branch Restructed Speculation"
+msgstr ""
+"Especulação aprimorada de desvio indireto e reestruturação de ramificação"
+
+msgctxt "x86-flag"
+msgid "Microarchitectural Data Sampling mitigation"
+msgstr "Mitigação por meio da amostragem de dados na microarquitetura"
+
+msgctxt "x86-flag"
+msgid "Unconditional L1D flushing"
+msgstr "Limpeza incondicional da L1D"

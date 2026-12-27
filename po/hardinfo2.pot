@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-19 16:15+0200\n"
+"POT-Creation-Date: 2026-12-27 10:59+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -26,20 +26,21 @@ msgstr ""
 msgid "Big Endian"
 msgstr ""
 
-#: hardinfo2/cpu_util.c:235 hardinfo2/cpu_util.c:246 modules/devices/gpu.c:337
+#: hardinfo2/cpu_util.c:235 hardinfo2/cpu_util.c:246 modules/devices/gpu.c:343
 msgid "Frequency Scaling"
 msgstr ""
 
-#: hardinfo2/cpu_util.c:236 modules/devices/gpu.c:338
+#: hardinfo2/cpu_util.c:236 modules/devices/gpu.c:344
 msgid "Minimum"
 msgstr ""
 
 #: hardinfo2/cpu_util.c:236 hardinfo2/cpu_util.c:237 hardinfo2/cpu_util.c:238
-#: hardinfo2/dt_util.c:560 modules/devices/gpu.c:338 modules/devices/gpu.c:339
+#: hardinfo2/dt_util.c:551 modules/devices/gpu.c:344 modules/devices/gpu.c:345
+#: deps/sysobj_early/src/util_edid.c:1229
 msgid "kHz"
 msgstr ""
 
-#: hardinfo2/cpu_util.c:237 modules/devices/gpu.c:339
+#: hardinfo2/cpu_util.c:237 modules/devices/gpu.c:345
 msgid "Maximum"
 msgstr ""
 
@@ -47,11 +48,11 @@ msgstr ""
 msgid "Current"
 msgstr ""
 
-#: hardinfo2/cpu_util.c:239 modules/devices/gpu.c:340
+#: hardinfo2/cpu_util.c:239 modules/devices/gpu.c:346
 msgid "Transition Latency"
 msgstr ""
 
-#: hardinfo2/cpu_util.c:239 modules/devices/gpu.c:340
+#: hardinfo2/cpu_util.c:239 modules/devices/gpu.c:346
 msgid "ns"
 msgstr ""
 
@@ -59,13 +60,13 @@ msgstr ""
 msgid "Governor"
 msgstr ""
 
-#: hardinfo2/cpu_util.c:241 hardinfo2/cpu_util.c:247 modules/devices.c:1152
-#: modules/devices/gpu.c:283 modules/devices/pci.c:169
+#: hardinfo2/cpu_util.c:241 hardinfo2/cpu_util.c:247 modules/devices.c:1157
+#: modules/devices/gpu.c:289 modules/devices/pci.c:169
 #: modules/devices/usb.c:140
 msgid "Driver"
 msgstr ""
 
-#: hardinfo2/cpu_util.c:253 modules/computer.c:915
+#: hardinfo2/cpu_util.c:253 modules/computer.c:915 modules/computer/uptime.c:54
 #: modules/devices/arm/processor.c:195 modules/devices/arm/processor.c:477
 #: modules/devices/e2k/processor.c:184 modules/devices/riscv/processor.c:185
 #: modules/devices/riscv/processor.c:348 modules/devices/x86/processor.c:283
@@ -77,8 +78,8 @@ msgstr ""
 msgid "Socket"
 msgstr ""
 
-#: hardinfo2/cpu_util.c:266 hardinfo2/cpu_util.c:268 modules/devices/gpu.c:278
-#: modules/devices/gpu.c:370
+#: hardinfo2/cpu_util.c:266 hardinfo2/cpu_util.c:268 modules/devices/gpu.c:284
+#: modules/devices/gpu.c:376
 msgid "Core"
 msgstr ""
 
@@ -90,7 +91,7 @@ msgstr ""
 msgid "Drawer"
 msgstr ""
 
-#: hardinfo2/cpu_util.c:279 modules/devices/arm/processor.c:771
+#: hardinfo2/cpu_util.c:279 modules/devices/arm/processor.c:772
 #: modules/devices/riscv/processor.c:555 modules/devices/x86/processor.c:753
 msgid "Topology"
 msgstr ""
@@ -116,8 +117,8 @@ msgid "Chassis"
 msgstr ""
 
 #: hardinfo2/dmi_util.c:30 modules/computer.c:563 modules/computer.c:1248
-#: modules/devices/alpha/processor.c:87 modules/devices/arm/processor.c:563
-#: modules/devices.c:99 modules/devices/e2k/processor.c:363
+#: modules/devices.c:99 modules/devices/alpha/processor.c:87
+#: modules/devices/arm/processor.c:563 modules/devices/e2k/processor.c:363
 #: modules/devices/ia64/processor.c:159
 #: modules/devices/loongarch64/processor.c:93
 #: modules/devices/m68k/processor.c:83 modules/devices/mips/processor.c:74
@@ -452,30 +453,30 @@ msgstr ""
 msgid "Unknown benchmark ``%s''\n"
 msgstr ""
 
-#: hardinfo2/hardinfo.c:266
+#: hardinfo2/hardinfo.c:271
 msgid "Don't know what to do. Exiting."
 msgstr ""
 
 #: hardinfo2/usb_util.c:298 modules/devices/monitors.c:408
-#: modules/devices/storage.c:345 modules/devices/storage.c:399
+#: modules/devices/storage.c:346 modules/devices/storage.c:400
 msgid "(None)"
 msgstr ""
 
-#: hardinfo2/util.c:130 modules/computer/uptime.c:54
+#: hardinfo2/util.c:130 modules/computer/uptime.c:56
 #, c-format
 msgid "%d day"
 msgid_plural "%d days"
 msgstr[0] ""
 msgstr[1] ""
 
-#: hardinfo2/util.c:131 modules/computer/uptime.c:55
+#: hardinfo2/util.c:131 modules/computer/uptime.c:57
 #, c-format
 msgid "%d hour"
 msgid_plural "%d hours"
 msgstr[0] ""
 msgstr[1] ""
 
-#: hardinfo2/util.c:132 modules/computer/uptime.c:56
+#: hardinfo2/util.c:132 modules/computer/uptime.c:58
 #, c-format
 msgid "%d minute"
 msgid_plural "%d minutes"
@@ -609,28 +610,28 @@ msgstr ""
 msgid "Done."
 msgstr ""
 
-#: hardinfo2/vendor.c:185
+#: hardinfo2/vendor.c:198
 msgid "Update vendor list"
 msgstr ""
 
-#: hardinfo2/vendor.c:190
+#: hardinfo2/vendor.c:203
 msgid "Check Update Version"
 msgstr ""
 
-#: hardinfo2/vendor.c:348 modules/computer.c:605 modules/computer.c:703
+#: hardinfo2/vendor.c:361 modules/computer.c:605 modules/computer.c:703
 #: modules/computer.c:943 modules/computer/os.c:203 modules/computer/os.c:394
 #: modules/computer/os.c:429 modules/computer/os.c:749
 #: modules/computer/os.c:789 modules/computer/os.c:814
 #: modules/computer/os.c:885 modules/computer/os.c:903 modules/devices.c:210
 #: modules/devices.c:212 modules/devices.c:217 modules/devices.c:219
-#: modules/devices.c:233 modules/devices.c:235 modules/devices.c:756
-#: modules/devices.c:907 modules/devices/printers.c:106
+#: modules/devices.c:233 modules/devices.c:235 modules/devices.c:761
+#: modules/devices.c:912 modules/devices/printers.c:106
 #: modules/devices/printers.c:113 modules/devices/printers.c:123
 #: modules/devices/printers.c:138 modules/devices/printers.c:147
 #: modules/devices/printers.c:257 modules/devices/spd-decode.c:364
-#: modules/devices/storage.c:431 modules/devices/storage.c:435
-#: modules/devices/storage.c:440 modules/devices/storage.c:450
-#: modules/devices/storage.c:693 modules/devices/storage.c:899
+#: modules/devices/storage.c:432 modules/devices/storage.c:436
+#: modules/devices/storage.c:441 modules/devices/storage.c:451
+#: modules/devices/storage.c:694 modules/devices/storage.c:903
 #: modules/devices/usb.c:150
 msgid "Unknown"
 msgstr ""
@@ -659,7 +660,7 @@ msgstr ""
 msgid "Generate _Report"
 msgstr ""
 
-#: shell/menu.c:76 shell/menu.c:320 shell/syncmanager.c:762
+#: shell/menu.c:76 shell/menu.c:317 shell/syncmanager.c:773
 msgid "Synchronize"
 msgstr ""
 
@@ -683,145 +684,145 @@ msgstr ""
 msgid "_Theme"
 msgstr ""
 
-#: shell/menu.c:131
+#: shell/menu.c:128
 msgid "Disable Theme"
 msgstr ""
 
-#: shell/menu.c:137
+#: shell/menu.c:134
 msgid "Theme Motherboard"
 msgstr ""
 
-#: shell/menu.c:142
+#: shell/menu.c:139
 msgid "Theme Graffiti"
 msgstr ""
 
-#: shell/menu.c:147
+#: shell/menu.c:144
 msgid "Theme Anime PC"
 msgstr ""
 
-#: shell/menu.c:152
+#: shell/menu.c:149
 msgid "Theme Tux Star"
 msgstr ""
 
-#: shell/menu.c:157
+#: shell/menu.c:154
 msgid "Theme PixArt"
 msgstr ""
 
-#: shell/menu.c:162
+#: shell/menu.c:159
 msgid "Theme Silicon"
 msgstr ""
 
-#: shell/menu.c:172
+#: shell/menu.c:169
 msgid "_Refresh"
 msgstr ""
 
-#: shell/menu.c:186
+#: shell/menu.c:183
 msgid "HardInfo2 _Web Site"
 msgstr ""
 
-#: shell/menu.c:196
+#: shell/menu.c:193
 msgid "_Help - User Guide"
 msgstr ""
 
-#: shell/menu.c:206
+#: shell/menu.c:203
 msgid "_Update HardInfo2"
 msgstr ""
 
-#: shell/menu.c:216
+#: shell/menu.c:213
 msgid "_Report bug"
 msgstr ""
 
-#: shell/menu.c:226
+#: shell/menu.c:223
 msgid "_About HardInfo2"
 msgstr ""
 
-#: shell/menu.c:242
+#: shell/menu.c:239
 msgid "_Information"
 msgstr ""
 
-#: shell/menu.c:247
+#: shell/menu.c:244
 msgid "_View"
 msgstr ""
 
-#: shell/menu.c:257
+#: shell/menu.c:254
 msgid "_Help"
 msgstr ""
 
-#: shell/menu.c:276 modules/devices/spd-decode.c:364
+#: shell/menu.c:273 modules/devices/spd-decode.c:364
 msgid "Refresh"
 msgstr ""
 
-#: shell/menu.c:298
+#: shell/menu.c:295
 msgid "Report"
 msgstr ""
 
-#: shell/menu.c:342
+#: shell/menu.c:339
 msgid "Update"
 msgstr ""
 
-#: shell/menu.c:371
+#: shell/menu.c:368
 msgid "Search"
 msgstr ""
 
-#: shell/report.c:854 shell/report.c:862
+#: shell/report.c:835 shell/report.c:843
 msgid "Save File"
 msgstr ""
 
-#: shell/report.c:857 shell/report.c:1336 shell/syncmanager.c:897
+#: shell/report.c:838 shell/report.c:1317 shell/syncmanager.c:908
 msgid "_Cancel"
 msgstr ""
 
-#: shell/report.c:859
+#: shell/report.c:840
 msgid "_Save"
 msgstr ""
 
-#: shell/report.c:1037
+#: shell/report.c:1018
 msgid "Cannot create ReportContext. Programming bug?"
 msgstr ""
 
-#: shell/report.c:1057
+#: shell/report.c:1038
 msgid "Open the report with your web browser?"
 msgstr ""
 
-#: shell/report.c:1060
+#: shell/report.c:1041
 msgid "_No"
 msgstr ""
 
-#: shell/report.c:1061
+#: shell/report.c:1042
 msgid "_Open"
 msgstr ""
 
-#: shell/report.c:1092
+#: shell/report.c:1073
 msgid "Generating report..."
 msgstr ""
 
-#: shell/report.c:1102
+#: shell/report.c:1083
 msgid "Report saved."
 msgstr ""
 
-#: shell/report.c:1104
+#: shell/report.c:1085
 msgid "Error while creating the report."
 msgstr ""
 
-#: shell/report.c:1206
+#: shell/report.c:1187
 msgid "Generate Report"
 msgstr ""
 
-#: shell/report.c:1232
+#: shell/report.c:1213
 msgid ""
 "<big><b>Generate Report</b></big>\n"
 "Please choose the information that you wish to view in your report:"
 msgstr ""
 
-#: shell/report.c:1302
+#: shell/report.c:1283
 msgid "Select _None"
 msgstr ""
 
-#: shell/report.c:1313
+#: shell/report.c:1294
 msgid "Select _All"
 msgstr ""
 
-#: shell/report.c:1346
+#: shell/report.c:1327
 msgid "_Generate"
 msgstr ""
 
@@ -842,7 +843,7 @@ msgstr ""
 msgid "%s - System Information and Benchmark"
 msgstr ""
 
-#: shell/shell.c:1123
+#: shell/shell.c:1126
 #, c-format
 msgid ""
 "<b>Hardinfo2 not packaged correctly</b>\n"
@@ -854,52 +855,52 @@ msgid ""
 "Please fix by installing manually"
 msgstr ""
 
-#: shell/shell.c:1783
+#: shell/shell.c:1786
 msgid "Picture copied to clipboard"
 msgstr ""
 
-#: shell/shell.c:1785 shell/shell.c:1864
+#: shell/shell.c:1788 shell/shell.c:1867
 msgid "Could not capture picture"
 msgstr ""
 
-#: shell/shell.c:1882
+#: shell/shell.c:1885
 msgid "Copy selected row"
 msgstr ""
 
-#: shell/shell.c:1883
+#: shell/shell.c:1886
 msgid "Copy all rows"
 msgstr ""
 
-#: shell/shell.c:1896 shell/shell.c:1923
+#: shell/shell.c:1899 shell/shell.c:1926
 msgid "Copy as picture"
 msgstr ""
 
-#: shell/shell.c:1917
+#: shell/shell.c:1920
 msgid "Copy all text"
 msgstr ""
 
-#: shell/shell.c:2320 modules/network.c:581
+#: shell/shell.c:2323 modules/network.c:581
 msgid "Network"
 msgstr ""
 
-#: shell/shell.c:2971
+#: shell/shell.c:2974
 msgid "URL"
 msgstr ""
 
-#: shell/shell.c:2978
+#: shell/shell.c:2981
 msgid "Support URL"
 msgstr ""
 
-#: shell/shell.c:2989
+#: shell/shell.c:2992
 msgid "Wikipedia"
 msgstr ""
 
-#: shell/shell.c:3331
+#: shell/shell.c:3334
 #, c-format
 msgid "<b>%s → Summary</b>"
 msgstr ""
 
-#: shell/shell.c:3454
+#: shell/shell.c:3457
 msgid "Updating..."
 msgstr ""
 
@@ -916,175 +917,112 @@ msgid ""
 "This may take some time."
 msgstr ""
 
-#: shell/syncmanager.c:585
+#: shell/syncmanager.c:596
 msgid "(canceled)"
 msgstr ""
 
-#: shell/syncmanager.c:601
+#: shell/syncmanager.c:612
 msgid "(failed)"
 msgstr ""
 
-#: shell/syncmanager.c:697 modules/benchmark.c:959
+#: shell/syncmanager.c:708 modules/benchmark.c:963
 msgid "Send benchmark results"
 msgstr ""
 
-#: shell/syncmanager.c:824
+#: shell/syncmanager.c:835
 msgid "User Note "
 msgstr ""
 
-#: shell/syncmanager.c:840
+#: shell/syncmanager.c:851
 msgid "Leave it default/blank or see "
 msgstr ""
 
-#: shell/syncmanager.c:843
+#: shell/syncmanager.c:854
 msgid "User Guide"
 msgstr ""
 
-#: shell/syncmanager.c:884
+#: shell/syncmanager.c:895
 msgid "Privacy Policy"
 msgstr ""
 
-#: shell/syncmanager.c:906
+#: shell/syncmanager.c:917
 msgid "_Synchronize"
 msgstr ""
 
-#: shell/syncmanager.c:955
+#: shell/syncmanager.c:966
 #, c-format
 msgid "Synchronizing: %s"
 msgstr ""
 
-#: modules/benchmark/benches.c:172
-msgid "CPU Blowfish (Single-thread)"
+#: modules/benchmark.c:352
+msgid "This Machine"
 msgstr ""
 
-#: modules/benchmark/benches.c:180
-msgid "CPU Blowfish (Multi-thread)"
+#: modules/benchmark.c:580 modules/benchmark.c:596 modules/benchmark.c:614
+msgid "Results"
 msgstr ""
 
-#: modules/benchmark/benches.c:188
-msgid "CPU Blowfish (Multi-core)"
+#: modules/benchmark.c:581 modules/benchmark/bench_results.c:442
+#: modules/benchmark/bench_results.c:509
+msgid "GPU"
 msgstr ""
 
-#: modules/benchmark/benches.c:196
-msgid "CPU Zlib"
+#: modules/benchmark.c:597 modules/benchmark/bench_results.c:444
+#: modules/benchmark/bench_results.c:513 modules/computer.c:1249
+#: modules/devices.c:109
+msgid "Storage"
 msgstr ""
 
-#: modules/benchmark/benches.c:204
-msgid "CPU CryptoHash"
+#: modules/benchmark.c:613 modules/benchmark/bench_results.c:440
+#: modules/benchmark/bench_results.c:508
+msgid "CPU Config"
 msgstr ""
 
-#: modules/benchmark/benches.c:212
-msgid "CPU Fibonacci"
+#: modules/benchmark.c:615 modules/devices/sparc/processor.c:75
+msgid "CPU"
 msgstr ""
 
-#: modules/benchmark/benches.c:220
-msgid "CPU N-Queens"
+#: modules/benchmark.c:703
+#, c-format
+msgid "Benchmarking: <b>%s</b>."
 msgstr ""
 
-#: modules/benchmark/benches.c:228
-msgid "FPU FFT"
+#: modules/benchmark.c:710
+#, c-format
+msgid "Benchmarking: %s"
 msgstr ""
 
-#: modules/benchmark/benches.c:236
-msgid "FPU Raytracing (Single-thread)"
+#: modules/benchmark.c:714
+msgid "Stop"
 msgstr ""
 
-#: modules/benchmark/benches.c:244
-msgid "Internal Network Speed"
-msgstr ""
-
-#: modules/benchmark/benches.c:252
-msgid "SysBench CPU (Single-thread)"
-msgstr ""
-
-#: modules/benchmark/benches.c:260
-msgid "SysBench CPU (Multi-thread)"
-msgstr ""
-
-#: modules/benchmark/benches.c:268
-msgid "SysBench CPU (Four threads)"
-msgstr ""
-
-#: modules/benchmark/benches.c:276
-msgid "SysBench Memory (Single-thread)"
-msgstr ""
-
-#: modules/benchmark/benches.c:284
-msgid "SysBench Memory (Two threads)"
-msgstr ""
-
-#: modules/benchmark/benches.c:292
-msgid "SysBench Memory (Quad threads)"
-msgstr ""
-
-#: modules/benchmark/benches.c:300
-msgid "SysBench Memory (Multi-thread)"
-msgstr ""
-
-#: modules/benchmark/benches.c:308
-msgid "GPU Drawing"
-msgstr ""
-
-#: modules/benchmark/benches.c:317
-msgid "GPU OpenGL Drawing"
-msgstr ""
-
-#: modules/benchmark/benches.c:327
-msgid "GPU OpenGL Drawing2"
-msgstr ""
-
-#: modules/benchmark/benches.c:337
-msgid "GPU Vulkan Drawing"
-msgstr ""
-
-#: modules/benchmark/benches.c:346
-msgid "Storage R/W Speed"
-msgstr ""
-
-#: modules/benchmark/benches.c:354
-msgid "Cache/Memory"
-msgstr ""
-
-#: modules/benchmark/benches.c:368
-msgid "Results in events/second. Higher is better."
-msgstr ""
-
-#: modules/benchmark/benches.c:373
-msgid "Results in MiB/second. Higher is better."
-msgstr ""
-
-#: modules/benchmark/benches.c:375
-msgid "Results in Gbits/s. Higher is better."
-msgstr ""
-
-#: modules/benchmark/benches.c:385
-msgid "Results in HIMarks. Higher is better."
-msgstr ""
-
-#: modules/benchmark/benches.c:387
+#: modules/benchmark.c:727
 msgid ""
-"Results in HIMarks. Higher is better.\n"
-"Many Desktop Environments only uses software."
+"Please do not move your mouse\n"
+"or press any keys."
 msgstr ""
 
-#: modules/benchmark/benches.c:391
-msgid "Results in MB/s. Higher is better."
+#: modules/benchmark.c:789
+msgid "Benchmarks"
 msgstr ""
 
-#: modules/benchmark/benches.c:394 modules/benchmark/benches.c:398
-#: modules/benchmark/benches.c:402
-msgid "Results in FPS. Higher is better."
+#: modules/benchmark.c:799
+msgid "Perform tasks and compare with other systems"
+msgstr ""
+
+#: modules/benchmark.c:969
+msgid "Receive benchmark results"
 msgstr ""
 
 #. !/ Used for an unknown value. Having it in only one place cleans up the .po
 #. * line references
 #: modules/benchmark/bench_results.c:34 modules/computer.c:41
 #: modules/computer/display.c:39 modules/computer/display.c:56
-#: modules/computer/os.c:416 modules/computer/os.c:473 modules/devices.c:886
-#: modules/devices/dmi_memory.c:700 modules/devices/dmi_memory.c:836
-#: modules/devices/gpu.c:40 modules/devices/gpu.c:90 modules/devices/gpu.c:154
-#: modules/devices/gpu.c:196 modules/devices/gpu.c:284
-#: modules/devices/gpu.c:285 modules/devices/gpu.c:305
+#: modules/computer/os.c:416 modules/computer/os.c:473 modules/devices.c:891
+#: modules/devices/dmi_memory.c:793 modules/devices/dmi_memory.c:937
+#: modules/devices/gpu.c:40 modules/devices/gpu.c:96 modules/devices/gpu.c:160
+#: modules/devices/gpu.c:202 modules/devices/gpu.c:290
+#: modules/devices/gpu.c:291 modules/devices/gpu.c:311
 #: modules/devices/inputdevices.c:57 modules/devices/monitors.c:28
 #: modules/devices/monitors.c:29 modules/devices/monitors.c:152
 #: modules/devices/monitors.c:161 modules/devices/pci.c:25
@@ -1092,24 +1030,25 @@ msgstr ""
 #: modules/devices/spd-decode.c:358 modules/devices/spd-decode.c:359
 #: modules/devices/spd-decode.c:362 modules/devices/spd-decode.c:363
 #: modules/devices/spd-decode.c:584 modules/devices/spd-decode.c:899
-#: modules/devices/spd-decode.c:900 modules/devices/spd-decode.c:1146
-#: modules/devices/spd-decode.c:1506 modules/devices/storage.c:27
-#: modules/devices/storage.c:346 modules/devices/storage.c:407
-#: modules/devices/storage.c:559 modules/devices/usb.c:29
-#: modules/network/net.c:461 includes/cpu_util.h:11 includes/spd-decode.h:24
-#: includes/spd-decode.h:25
+#: modules/devices/spd-decode.c:900 modules/devices/spd-decode.c:1441
+#: modules/devices/spd-decode.c:1442 modules/devices/spd-decode.c:1818
+#: modules/devices/storage.c:27 modules/devices/storage.c:347
+#: modules/devices/storage.c:408 modules/devices/storage.c:560
+#: modules/devices/usb.c:29 modules/network/net.c:463 includes/cpu_util.h:11
+#: includes/spd-decode.h:24 includes/spd-decode.h:25
 msgid "(Unknown)"
 msgstr ""
 
-#: modules/benchmark/bench_results.c:269 modules/devices/alpha/processor.c:90
-#: modules/devices/arm/processor.c:511 modules/devices/arm/processor.c:524
-#: modules/devices/arm/processor.c:567 modules/devices/arm/processor.c:806
-#: modules/devices.c:722 modules/devices.c:730 modules/devices.c:758
-#: modules/devices/e2k/processor.c:369 modules/devices/e2k/processor.c:406
-#: modules/devices/gpu.c:157 modules/devices/gpu.c:159
-#: modules/devices/gpu.c:199 modules/devices/gpu.c:201
-#: modules/devices/gpu.c:308 modules/devices/gpu.c:310
-#: modules/devices/ia64/processor.c:167 modules/devices/ia64/processor.c:196
+#: modules/benchmark/bench_results.c:269 modules/devices.c:727
+#: modules/devices.c:735 modules/devices.c:763
+#: modules/devices/alpha/processor.c:90 modules/devices/arm/processor.c:511
+#: modules/devices/arm/processor.c:524 modules/devices/arm/processor.c:567
+#: modules/devices/arm/processor.c:807 modules/devices/e2k/processor.c:369
+#: modules/devices/e2k/processor.c:406 modules/devices/gpu.c:163
+#: modules/devices/gpu.c:165 modules/devices/gpu.c:205
+#: modules/devices/gpu.c:207 modules/devices/gpu.c:314
+#: modules/devices/gpu.c:316 modules/devices/ia64/processor.c:167
+#: modules/devices/ia64/processor.c:196
 #: modules/devices/loongarch64/processor.c:98
 #: modules/devices/m68k/processor.c:87 modules/devices/mips/processor.c:77
 #: modules/devices/parisc/processor.c:158
@@ -1165,12 +1104,12 @@ msgid "%s; %s; %s"
 msgstr ""
 
 #: modules/benchmark/bench_results.c:391 modules/benchmark/bench_results.c:516
-#: modules/computer.c:1146 modules/devices/dmi_memory.c:640
-#: modules/devices/dmi_memory.c:650 modules/devices/dmi_memory.c:704
-#: modules/devices/dmi_memory.c:792 modules/devices/dmi_memory.c:838
-#: modules/devices/dmi_memory.c:922 modules/devices/spd-decode.c:1510
-#: modules/network/net.c:417 modules/network/net.c:441
-#: modules/network/net.c:442
+#: modules/computer.c:1146 modules/devices/dmi_memory.c:733
+#: modules/devices/dmi_memory.c:743 modules/devices/dmi_memory.c:797
+#: modules/devices/dmi_memory.c:893 modules/devices/dmi_memory.c:939
+#: modules/devices/dmi_memory.c:1023 modules/devices/spd-decode.c:1822
+#: modules/network/net.c:419 modules/network/net.c:443
+#: modules/network/net.c:444
 msgid "MiB"
 msgstr ""
 
@@ -1201,7 +1140,7 @@ msgstr ""
 
 #: modules/benchmark/bench_results.c:427 modules/computer/languages.c:101
 #: modules/devices/arm/processor.c:578 modules/devices/e2k/processor.c:368
-#: modules/devices/gpu.c:276 modules/devices/ia64/processor.c:166
+#: modules/devices/gpu.c:282 modules/devices/ia64/processor.c:166
 #: modules/devices/loongarch64/processor.c:97 modules/devices/pci.c:167
 #: modules/devices/ppc/processor.c:159
 msgid "Revision"
@@ -1245,18 +1184,8 @@ msgstr ""
 msgid "CPU Description"
 msgstr ""
 
-#: modules/benchmark/bench_results.c:440 modules/benchmark/bench_results.c:508
-#: modules/benchmark.c:613
-msgid "CPU Config"
-msgstr ""
-
 #: modules/benchmark/bench_results.c:441 modules/benchmark/bench_results.c:508
 msgid "Threads Available"
-msgstr ""
-
-#: modules/benchmark/bench_results.c:442 modules/benchmark/bench_results.c:509
-#: modules/benchmark.c:581
-msgid "GPU"
 msgstr ""
 
 #: modules/benchmark/bench_results.c:443 modules/benchmark/bench_results.c:511
@@ -1264,14 +1193,9 @@ msgstr ""
 msgid "OpenGL Renderer"
 msgstr ""
 
-#: modules/benchmark/bench_results.c:444 modules/benchmark/bench_results.c:513
-#: modules/benchmark.c:597 modules/computer.c:1249 modules/devices.c:109
-msgid "Storage"
-msgstr ""
-
 #: modules/benchmark/bench_results.c:445 modules/benchmark/bench_results.c:515
 #: modules/computer.c:140 modules/computer.c:564 modules/computer.c:1248
-#: modules/devices/gpu.c:279
+#: modules/devices/gpu.c:285
 msgid "Memory"
 msgstr ""
 
@@ -1279,8 +1203,8 @@ msgstr ""
 msgid "Pointer Size"
 msgstr ""
 
-#: modules/benchmark/bench_results.c:491 modules/devices/dmi_memory.c:860
-#: modules/devices/firmware.c:349 modules/devices/monitors.c:492
+#: modules/benchmark/bench_results.c:491 modules/devices/dmi_memory.c:961
+#: modules/devices/firmware.c:349 modules/devices/monitors.c:494
 #: modules/devices/x86/processor.c:692
 msgid "Result"
 msgstr ""
@@ -1309,56 +1233,127 @@ msgstr ""
 msgid "cfg_val"
 msgstr ""
 
-#: modules/benchmark.c:352
-msgid "This Machine"
+#: modules/benchmark/benches.c:173
+msgid "CPU Blowfish (Single-thread)"
 msgstr ""
 
-#: modules/benchmark.c:580 modules/benchmark.c:596 modules/benchmark.c:614
-msgid "Results"
+#: modules/benchmark/benches.c:181
+msgid "CPU Blowfish (Multi-thread)"
 msgstr ""
 
-#: modules/benchmark.c:615 modules/devices/sparc/processor.c:75
-msgid "CPU"
+#: modules/benchmark/benches.c:189
+msgid "CPU Blowfish (Multi-core)"
 msgstr ""
 
-#: modules/benchmark.c:703
-#, c-format
-msgid "Benchmarking: <b>%s</b>."
+#: modules/benchmark/benches.c:197
+msgid "CPU Zlib"
 msgstr ""
 
-#: modules/benchmark.c:710
-#, c-format
-msgid "Benchmarking: %s"
+#: modules/benchmark/benches.c:205
+msgid "CPU CryptoHash"
 msgstr ""
 
-#: modules/benchmark.c:714
-msgid "Stop"
+#: modules/benchmark/benches.c:213
+msgid "CPU Fibonacci"
 msgstr ""
 
-#: modules/benchmark.c:727
+#: modules/benchmark/benches.c:221
+msgid "CPU N-Queens"
+msgstr ""
+
+#: modules/benchmark/benches.c:229
+msgid "FPU FFT"
+msgstr ""
+
+#: modules/benchmark/benches.c:237
+msgid "FPU Raytracing (Single-thread)"
+msgstr ""
+
+#: modules/benchmark/benches.c:245
+msgid "Internal Network Speed"
+msgstr ""
+
+#: modules/benchmark/benches.c:253
+msgid "SysBench CPU (Single-thread)"
+msgstr ""
+
+#: modules/benchmark/benches.c:261
+msgid "SysBench CPU (Multi-thread)"
+msgstr ""
+
+#: modules/benchmark/benches.c:269
+msgid "SysBench CPU (Four threads)"
+msgstr ""
+
+#: modules/benchmark/benches.c:277
+msgid "SysBench Memory (Single-thread)"
+msgstr ""
+
+#: modules/benchmark/benches.c:285
+msgid "SysBench Memory (Two threads)"
+msgstr ""
+
+#: modules/benchmark/benches.c:293
+msgid "SysBench Memory (Quad threads)"
+msgstr ""
+
+#: modules/benchmark/benches.c:301
+msgid "SysBench Memory (Multi-thread)"
+msgstr ""
+
+#: modules/benchmark/benches.c:309
+msgid "GPU Drawing"
+msgstr ""
+
+#: modules/benchmark/benches.c:318
+msgid "GPU OpenGL Drawing"
+msgstr ""
+
+#: modules/benchmark/benches.c:328
+msgid "GPU OpenGL Drawing2"
+msgstr ""
+
+#: modules/benchmark/benches.c:338
+msgid "GPU Vulkan Drawing"
+msgstr ""
+
+#: modules/benchmark/benches.c:347
+msgid "Storage R/W Speed"
+msgstr ""
+
+#: modules/benchmark/benches.c:355
+msgid "Cache/Memory"
+msgstr ""
+
+#: modules/benchmark/benches.c:369
+msgid "Results in events/second. Higher is better."
+msgstr ""
+
+#: modules/benchmark/benches.c:374
+msgid "Results in MiB/second. Higher is better."
+msgstr ""
+
+#: modules/benchmark/benches.c:376
+msgid "Results in Gbits/s. Higher is better."
+msgstr ""
+
+#: modules/benchmark/benches.c:386
+msgid "Results in HIMarks. Higher is better."
+msgstr ""
+
+#: modules/benchmark/benches.c:388
 msgid ""
-"Please do not move your mouse\n"
-"or press any keys."
+"Results in HIMarks. Higher is better.\n"
+"Many Desktop Environments only uses software."
 msgstr ""
 
-#: modules/benchmark.c:789
-msgid "Benchmarks"
+#: modules/benchmark/benches.c:392
+msgid "Results in MB/s. Higher is better."
 msgstr ""
 
-#: modules/benchmark.c:799
-msgid "Perform tasks and compare with other systems"
-msgstr ""
-
-#: modules/benchmark.c:965
-msgid "Receive benchmark results"
-msgstr ""
-
-#: modules/computer/alsa.c:26 modules/computer.c:580
-msgid "Audio Devices"
-msgstr ""
-
-#: modules/computer/alsa.c:34
-msgid "Audio Adapter"
+#: modules/benchmark/benches.c:395 modules/benchmark/benches.c:399
+#: modules/benchmark/benches.c:403
+msgid "Results in FPS. Higher is better."
 msgstr ""
 
 #: modules/computer.c:96 modules/devices/firmware.c:71
@@ -1373,7 +1368,7 @@ msgstr ""
 msgid "Security"
 msgstr ""
 
-#: modules/computer.c:99 modules/devices/gpu.c:285 modules/devices/pci.c:171
+#: modules/computer.c:99 modules/devices/gpu.c:291 modules/devices/pci.c:171
 msgid "Kernel Modules"
 msgstr ""
 
@@ -1397,7 +1392,7 @@ msgstr ""
 msgid "Display"
 msgstr ""
 
-#: modules/computer.c:105 modules/computer/environment.c:67
+#: modules/computer.c:105 modules/computer/environment.c:68
 msgid "Environment Variables"
 msgstr ""
 
@@ -1592,7 +1587,7 @@ msgid "Program"
 msgstr ""
 
 #: modules/computer.c:371 modules/computer.c:607 modules/computer.c:609
-#: modules/computer.c:921 modules/computer/modules.c:226
+#: modules/computer.c:921 modules/computer/modules.c:232
 #: modules/devices/dmi.c:41 modules/devices/dmi.c:47 modules/devices/dmi.c:51
 #: modules/devices/dmi.c:57 modules/devices/firmware.c:72
 #: modules/devices/inputdevices.c:173 modules/devices/monitors.c:406
@@ -1603,14 +1598,14 @@ msgstr ""
 msgid "Field"
 msgstr ""
 
-#: modules/computer.c:398 modules/computer.c:844 modules/computer/modules.c:224
-#: modules/computer/modules.c:225 modules/devices/arm/processor.c:770
+#: modules/computer.c:398 modules/computer.c:844 modules/computer/modules.c:230
+#: modules/computer/modules.c:231 modules/devices/arm/processor.c:771
 #: modules/devices/riscv/processor.c:554
 msgid "Description"
 msgstr ""
 
-#: modules/computer.c:399 modules/computer/environment.c:69
-#: modules/devices.c:1151
+#: modules/computer.c:399 modules/computer/environment.c:70
+#: modules/devices.c:1156
 msgid "Value"
 msgstr ""
 
@@ -1665,6 +1660,10 @@ msgstr ""
 
 #: modules/computer.c:577
 msgid "Session Display Server"
+msgstr ""
+
+#: modules/computer.c:580 modules/computer/alsa.c:26
+msgid "Audio Devices"
 msgstr ""
 
 #: modules/computer.c:581 modules/devices.c:108
@@ -1751,16 +1750,16 @@ msgstr ""
 msgid "Shrinker Enabled"
 msgstr ""
 
-#: modules/computer.c:660 modules/computer.c:963 modules/computer/modules.c:206
-#: modules/computer/modules.c:207 modules/devices/inputdevices.c:180
+#: modules/computer.c:660 modules/computer.c:963 modules/computer/modules.c:212
+#: modules/computer/modules.c:213 modules/devices/inputdevices.c:180
 #: modules/devices/printers.c:145 modules/devices/spd-decode.c:888
-#: modules/devices/spd-decode.c:1135
+#: modules/devices/spd-decode.c:1430
 msgid "Yes"
 msgstr ""
 
-#: modules/computer.c:660 modules/computer.c:963 modules/computer/modules.c:206
-#: modules/computer/modules.c:207 modules/devices/printers.c:145
-#: modules/devices/spd-decode.c:886 modules/devices/spd-decode.c:1132
+#: modules/computer.c:660 modules/computer.c:963 modules/computer/modules.c:212
+#: modules/computer/modules.c:213 modules/devices/printers.c:145
+#: modules/devices/spd-decode.c:886 modules/devices/spd-decode.c:1427
 msgid "No"
 msgstr ""
 
@@ -1882,11 +1881,11 @@ msgstr ""
 
 #: modules/computer.c:843 modules/computer.c:871 modules/computer.c:1002
 #: modules/computer.c:1017 modules/computer/languages.c:95
-#: modules/computer/modules.c:224 modules/devices/arm/processor.c:769
+#: modules/computer/modules.c:230 modules/devices/arm/processor.c:770
 #: modules/devices/dmi.c:38 modules/devices/dmi.c:49
-#: modules/devices/e2k/processor.c:364 modules/devices/gpu.c:376
+#: modules/devices/e2k/processor.c:364 modules/devices/gpu.c:382
 #: modules/devices/ia64/processor.c:160 modules/devices/inputdevices.c:168
-#: modules/devices/monitors.c:400 modules/devices/monitors.c:502
+#: modules/devices/monitors.c:400 modules/devices/monitors.c:504
 #: modules/devices/riscv/processor.c:553 modules/devices/sh/processor.c:84
 #: modules/devices/x86/processor.c:752 modules/network.c:505
 msgid "Name"
@@ -1920,15 +1919,14 @@ msgstr ""
 msgid "Usage"
 msgstr ""
 
-#: modules/computer.c:886 modules/devices/arm/processor.c:827
-#: modules/devices.c:1182 modules/devices.c:1201
-#: modules/devices/e2k/processor.c:422 modules/devices/gpu.c:117
-#: modules/devices/gpu.c:125 modules/devices/gpu.c:368
-#: modules/devices/pci.c:123 modules/devices/pci.c:131
-#: modules/devices/pci.c:175 modules/devices/riscv/processor.c:647
-#: modules/devices/storage.c:48 modules/devices/storage.c:57
-#: modules/devices/usb.c:173 modules/devices/usb.c:185
-#: modules/devices/x86/processor.c:814
+#: modules/computer.c:886 modules/devices.c:1187 modules/devices.c:1206
+#: modules/devices/arm/processor.c:828 modules/devices/e2k/processor.c:422
+#: modules/devices/gpu.c:123 modules/devices/gpu.c:131
+#: modules/devices/gpu.c:374 modules/devices/pci.c:123
+#: modules/devices/pci.c:131 modules/devices/pci.c:175
+#: modules/devices/riscv/processor.c:647 modules/devices/storage.c:48
+#: modules/devices/storage.c:57 modules/devices/usb.c:173
+#: modules/devices/usb.c:185 modules/devices/x86/processor.c:814
 msgid "Device"
 msgstr ""
 
@@ -1936,9 +1934,9 @@ msgstr ""
 msgid "Session"
 msgstr ""
 
-#: modules/computer.c:910 modules/devices.c:1152 modules/devices.c:1201
-#: modules/devices/dmi.c:56 modules/devices/dmi_memory.c:730
-#: modules/devices/inputdevices.c:169 modules/devices/spd-decode.c:1533
+#: modules/computer.c:910 modules/devices.c:1157 modules/devices.c:1206
+#: modules/devices/dmi.c:56 modules/devices/dmi_memory.c:831
+#: modules/devices/inputdevices.c:169 modules/devices/spd-decode.c:1845
 #: modules/devices/x86/processor.c:715
 msgid "Type"
 msgstr ""
@@ -1956,18 +1954,18 @@ msgid "X Server"
 msgstr ""
 
 #: modules/computer.c:920 modules/computer.c:960 modules/computer.c:983
-#: modules/devices.c:1201 modules/devices/dmi.c:40 modules/devices/dmi.c:46
+#: modules/devices.c:1206 modules/devices/dmi.c:40 modules/devices/dmi.c:46
 #: modules/devices/dmi.c:50 modules/devices/dmi.c:55
-#: modules/devices/dmi_memory.c:731 modules/devices/dmi_memory.c:875
+#: modules/devices/dmi_memory.c:832 modules/devices/dmi_memory.c:976
 #: modules/devices/e2k/processor.c:365 modules/devices/firmware.c:72
 #: modules/devices/firmware.c:257 modules/devices/firmware.c:259
-#: modules/devices/firmware.c:296 modules/devices/gpu.c:116
-#: modules/devices/gpu.c:124 modules/devices/gpu.c:367
+#: modules/devices/firmware.c:296 modules/devices/gpu.c:122
+#: modules/devices/gpu.c:130 modules/devices/gpu.c:373
 #: modules/devices/ia64/processor.c:161 modules/devices/inputdevices.c:171
 #: modules/devices/monitors.c:399 modules/devices/pci.c:122
 #: modules/devices/pci.c:130 modules/devices/storage.c:47
-#: modules/devices/storage.c:56 modules/devices/storage.c:321
-#: modules/devices/storage.c:701 modules/devices/storage.c:908
+#: modules/devices/storage.c:56 modules/devices/storage.c:322
+#: modules/devices/storage.c:702 modules/devices/storage.c:912
 #: modules/devices/usb.c:172 modules/devices/x86/processor.c:654
 msgid "Vendor"
 msgstr ""
@@ -2099,14 +2097,14 @@ msgstr ""
 msgid "%0.1f %s available to Linux"
 msgstr ""
 
-#: modules/computer.c:1144 modules/devices/dmi_memory.c:638
-#: modules/devices/dmi_memory.c:648 modules/devices/dmi_memory.c:790
-#: modules/devices/dmi_memory.c:920 modules/devices/spd-decode.c:1508
+#: modules/computer.c:1144 modules/devices/dmi_memory.c:731
+#: modules/devices/dmi_memory.c:741 modules/devices/dmi_memory.c:891
+#: modules/devices/dmi_memory.c:1021 modules/devices/spd-decode.c:1820
 msgid "GiB"
 msgstr ""
 
 #: modules/computer.c:1148 modules/computer/memory_usage.c:74
-#: modules/computer/modules.c:224
+#: modules/computer/modules.c:230
 msgid "KiB"
 msgstr ""
 
@@ -2150,7 +2148,11 @@ msgid ""
 "Vulkan's <i><b>vulkaninfo</b></i> utility is required for Vulkan information."
 msgstr ""
 
-#: modules/computer/environment.c:68
+#: modules/computer/alsa.c:34
+msgid "Audio Adapter"
+msgstr ""
+
+#: modules/computer/environment.c:69
 msgid "Variable"
 msgstr ""
 
@@ -2170,14 +2172,14 @@ msgstr ""
 msgid "Read-Only"
 msgstr ""
 
-#: modules/computer/filesystem.c:120 modules/devices.c:1183
-#: modules/devices/dmi_memory.c:734 modules/devices/dmi_memory.c:767
-#: modules/devices/dmi_memory.c:806 modules/devices/dmi_memory.c:874
-#: modules/devices/spd-decode.c:1540
+#: modules/computer/filesystem.c:120 modules/devices.c:1188
+#: modules/devices/dmi_memory.c:835 modules/devices/dmi_memory.c:868
+#: modules/devices/dmi_memory.c:907 modules/devices/dmi_memory.c:975
+#: modules/devices/spd-decode.c:1852
 msgid "Size"
 msgstr ""
 
-#: modules/computer/filesystem.c:121 modules/devices/gpu.c:189
+#: modules/computer/filesystem.c:121 modules/devices/gpu.c:195
 msgid "Used"
 msgstr ""
 
@@ -2205,8 +2207,8 @@ msgstr ""
 msgid "Locale Information"
 msgstr ""
 
-#: modules/computer/languages.c:96 modules/devices/gpu.c:341
-#: modules/devices/spd-decode.c:1529
+#: modules/computer/languages.c:96 modules/devices/gpu.c:347
+#: modules/devices/spd-decode.c:1841
 msgid "Source"
 msgstr ""
 
@@ -2486,51 +2488,51 @@ msgstr ""
 msgid "[Parameters]\n"
 msgstr ""
 
-#: modules/computer/modules.c:192 modules/computer/modules.c:193
-#: modules/computer/modules.c:194 modules/computer/modules.c:195
-#: modules/computer/modules.c:196 modules/computer/modules.c:197
+#: modules/computer/modules.c:198 modules/computer/modules.c:199
+#: modules/computer/modules.c:200 modules/computer/modules.c:201
+#: modules/computer/modules.c:202 modules/computer/modules.c:203
 #: modules/devices/dmi.c:117 modules/devices/firmware.c:349
 #: modules/devices/x86/processor.c:694 modules/devices/x86/processor.c:695
 msgid "(Not available)"
 msgstr ""
 
-#: modules/computer/modules.c:223
+#: modules/computer/modules.c:229
 msgid "Module Information"
 msgstr ""
 
-#: modules/computer/modules.c:223 modules/devices/gpu.c:373
+#: modules/computer/modules.c:229 modules/devices/gpu.c:379
 msgid "Path"
 msgstr ""
 
-#: modules/computer/modules.c:223
+#: modules/computer/modules.c:229
 msgid "Used Memory"
 msgstr ""
 
-#: modules/computer/modules.c:225
+#: modules/computer/modules.c:231
 msgid "Version Magic"
 msgstr ""
 
-#: modules/computer/modules.c:226
+#: modules/computer/modules.c:232
 msgid "In Linus' Tree"
 msgstr ""
 
-#: modules/computer/modules.c:227
+#: modules/computer/modules.c:233
 msgid "Retpoline Enabled"
 msgstr ""
 
-#: modules/computer/modules.c:227
+#: modules/computer/modules.c:233
 msgid "Copyright"
 msgstr ""
 
-#: modules/computer/modules.c:227
+#: modules/computer/modules.c:233
 msgid "Author"
 msgstr ""
 
-#: modules/computer/modules.c:228
+#: modules/computer/modules.c:234
 msgid "License"
 msgstr ""
 
-#: modules/computer/modules.c:237
+#: modules/computer/modules.c:243
 msgid "Dependencies"
 msgstr ""
 
@@ -2650,10 +2652,82 @@ msgstr ""
 msgid "Default Shell"
 msgstr ""
 
-#: modules/devices/alpha/processor.c:88 modules/devices/arm/processor.c:827
-#: modules/devices.c:1185 modules/devices/devicetree.c:131
+#: modules/devices.c:100
+msgid "Graphics Processors"
+msgstr ""
+
+#: modules/devices.c:101 modules/devices/monitors.c:446
+#: modules/devices/monitors.c:494
+msgid "Monitors"
+msgstr ""
+
+#: modules/devices.c:102 modules/devices/pci.c:196
+msgid "PCI Devices"
+msgstr ""
+
+#: modules/devices.c:103 modules/devices/usb.c:212
+msgid "USB Devices"
+msgstr ""
+
+#: modules/devices.c:104 modules/devices/firmware.c:318
+#: modules/devices/firmware.c:326
+msgid "Firmware"
+msgstr ""
+
+#: modules/devices.c:106
+msgid "Battery"
+msgstr ""
+
+#: modules/devices.c:107
+msgid "Sensors"
+msgstr ""
+
+#: modules/devices.c:110
+msgid "System DMI"
+msgstr ""
+
+#: modules/devices.c:111
+msgid "Memory Devices"
+msgstr ""
+
+#: modules/devices.c:113 modules/devices.c:115
+msgid "Device Tree"
+msgstr ""
+
+#: modules/devices.c:117
+msgid "Resources"
+msgstr ""
+
+#: modules/devices.c:447
+msgid "Released"
+msgstr ""
+
+#: modules/devices.c:462
+msgid "Release Date"
+msgstr ""
+
+#: modules/devices.c:464
+msgid "Distro and CPU Supported Profiles"
+msgstr ""
+
+#: modules/devices.c:889
+msgid "WSL2"
+msgstr ""
+
+#: modules/devices.c:1155
+msgid "Sensor"
+msgstr ""
+
+#: modules/devices.c:1189 modules/devices/devicetree.c:132
+#: modules/devices/dmi.c:42 modules/devices/dmi.c:52 modules/devices/dmi.c:58
+#: modules/devices/spd-decode.c:1851 modules/devices/usb.c:182
+msgid "Serial Number"
+msgstr ""
+
+#: modules/devices.c:1190 modules/devices/alpha/processor.c:88
+#: modules/devices/arm/processor.c:828 modules/devices/devicetree.c:131
 #: modules/devices/e2k/processor.c:367 modules/devices/e2k/processor.c:422
-#: modules/devices/gpu.c:148 modules/devices/ia64/processor.c:165
+#: modules/devices/gpu.c:154 modules/devices/ia64/processor.c:165
 #: modules/devices/loongarch64/processor.c:96
 #: modules/devices/m68k/processor.c:84 modules/devices/mips/processor.c:75
 #: modules/devices/monitors.c:401 modules/devices/parisc/processor.c:155
@@ -2663,12 +2737,75 @@ msgstr ""
 msgid "Model"
 msgstr ""
 
+#: modules/devices.c:1226 modules/devices/dmi_memory.c:908
+msgid "Devices"
+msgstr ""
+
+#: modules/devices.c:1238
+msgid "Update CPU database"
+msgstr ""
+
+#: modules/devices.c:1243
+msgid "Update PCI ID listing"
+msgstr ""
+
+#: modules/devices.c:1248
+msgid "Update USB ID listing"
+msgstr ""
+
+#: modules/devices.c:1253
+msgid "Update EDID vendor codes"
+msgstr ""
+
+#: modules/devices.c:1258
+msgid "Update IEEE OUI vendor codes"
+msgstr ""
+
+#: modules/devices.c:1263
+msgid "Update SD card manufacturer information"
+msgstr ""
+
+#: modules/devices.c:1270
+msgid "Update CPU flags database"
+msgstr ""
+
+#: modules/devices.c:1307
+msgid "Gathers information about hardware devices"
+msgstr ""
+
+#: modules/devices.c:1327
+msgid "A copy of <i><b>pci.ids</b></i> is not available on the system."
+msgstr ""
+
+#: modules/devices.c:1330
+msgid "A full <i><b>pci.ids</b></i> is not available on the system."
+msgstr ""
+
+#: modules/devices.c:1337 modules/devices/dmi_memory.c:1040
+msgid ""
+"Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2 "
+"--now (systemd distro)"
+msgstr ""
+
+#: modules/devices.c:1338
+msgid ""
+"Add yourself to hardinfo2 group:\n"
+"sudo usermod -a -G hardinfo2 $USER\n"
+"Logout/Reboot for groups to be updated..."
+msgstr ""
+
+#: modules/devices.c:1344
+msgid ""
+"Any NVMe storage devices present are not listed.\n"
+"<b><i>udisks2</i></b> is required for NVMe devices."
+msgstr ""
+
 #: modules/devices/alpha/processor.c:89
 msgid "Platform String"
 msgstr ""
 
 #: modules/devices/alpha/processor.c:90 modules/devices/arm/processor.c:567
-#: modules/devices/arm/processor.c:827 modules/devices/e2k/processor.c:369
+#: modules/devices/arm/processor.c:828 modules/devices/e2k/processor.c:369
 #: modules/devices/e2k/processor.c:422 modules/devices/ia64/processor.c:167
 #: modules/devices/loongarch64/processor.c:98
 #: modules/devices/m68k/processor.c:87 modules/devices/mips/processor.c:77
@@ -2996,8 +3133,8 @@ msgstr ""
 msgid "Empty List"
 msgstr ""
 
-#: modules/devices/arm/processor.c:461 modules/devices/gpu.c:277
-#: modules/devices/gpu.c:369 modules/devices/riscv/processor.c:332
+#: modules/devices/arm/processor.c:461 modules/devices/gpu.c:283
+#: modules/devices/gpu.c:375 modules/devices/riscv/processor.c:332
 #: modules/devices/x86/processor.c:267
 msgid "Clocks"
 msgstr ""
@@ -3017,7 +3154,7 @@ msgstr ""
 msgid "Decoded Name"
 msgstr ""
 
-#: modules/devices/arm/processor.c:566 modules/network/net.c:477
+#: modules/devices/arm/processor.c:566 modules/network/net.c:479
 msgid "Mode"
 msgstr ""
 
@@ -3029,7 +3166,7 @@ msgstr ""
 msgid "Implementer"
 msgstr ""
 
-#: modules/devices/arm/processor.c:575 modules/devices/dmi_memory.c:876
+#: modules/devices/arm/processor.c:575 modules/devices/dmi_memory.c:977
 msgid "Part"
 msgstr ""
 
@@ -3047,16 +3184,16 @@ msgstr ""
 msgid "Capabilities"
 msgstr ""
 
-#: modules/devices/arm/processor.c:768 modules/devices/riscv/processor.c:552
+#: modules/devices/arm/processor.c:769 modules/devices/riscv/processor.c:552
 msgid "SOC/Package"
 msgstr ""
 
-#: modules/devices/arm/processor.c:772 modules/devices/riscv/processor.c:556
+#: modules/devices/arm/processor.c:773 modules/devices/riscv/processor.c:556
 #: modules/devices/x86/processor.c:754
 msgid "Logical CPU Config"
 msgstr ""
 
-#: modules/devices/arm/processor.c:827 modules/devices/riscv/processor.c:647
+#: modules/devices/arm/processor.c:828 modules/devices/riscv/processor.c:647
 #: modules/devices/x86/processor.c:814
 msgid "Socket:Core"
 msgstr ""
@@ -3144,142 +3281,7 @@ msgid ""
 "No batteries found on this system=\n"
 msgstr ""
 
-#: modules/devices.c:100
-msgid "Graphics Processors"
-msgstr ""
-
-#: modules/devices.c:101 modules/devices/monitors.c:446
-#: modules/devices/monitors.c:492
-msgid "Monitors"
-msgstr ""
-
-#: modules/devices.c:102 modules/devices/pci.c:196
-msgid "PCI Devices"
-msgstr ""
-
-#: modules/devices.c:103 modules/devices/usb.c:212
-msgid "USB Devices"
-msgstr ""
-
-#: modules/devices.c:104 modules/devices/firmware.c:318
-#: modules/devices/firmware.c:326
-msgid "Firmware"
-msgstr ""
-
-#: modules/devices.c:106
-msgid "Battery"
-msgstr ""
-
-#: modules/devices.c:107
-msgid "Sensors"
-msgstr ""
-
-#: modules/devices.c:110
-msgid "System DMI"
-msgstr ""
-
-#: modules/devices.c:111
-msgid "Memory Devices"
-msgstr ""
-
-#: modules/devices.c:113 modules/devices.c:115
-msgid "Device Tree"
-msgstr ""
-
-#: modules/devices.c:117
-msgid "Resources"
-msgstr ""
-
-#: modules/devices.c:447
-msgid "Released"
-msgstr ""
-
-#: modules/devices.c:462
-msgid "Release Date"
-msgstr ""
-
-#: modules/devices.c:464
-msgid "Distro and CPU Supported Profiles"
-msgstr ""
-
-#: modules/devices.c:884
-msgid "WSL2"
-msgstr ""
-
-#: modules/devices.c:1150
-msgid "Sensor"
-msgstr ""
-
-#: modules/devices.c:1184 modules/devices/devicetree.c:132
-#: modules/devices/dmi.c:42 modules/devices/dmi.c:52 modules/devices/dmi.c:58
-#: modules/devices/spd-decode.c:1539 modules/devices/usb.c:182
-msgid "Serial Number"
-msgstr ""
-
-#: modules/devices.c:1221 modules/devices/dmi_memory.c:807
-msgid "Devices"
-msgstr ""
-
-#: modules/devices.c:1233
-msgid "Update CPU database"
-msgstr ""
-
-#: modules/devices.c:1238
-msgid "Update PCI ID listing"
-msgstr ""
-
-#: modules/devices.c:1243
-msgid "Update USB ID listing"
-msgstr ""
-
-#: modules/devices.c:1248
-msgid "Update EDID vendor codes"
-msgstr ""
-
-#: modules/devices.c:1253
-msgid "Update IEEE OUI vendor codes"
-msgstr ""
-
-#: modules/devices.c:1258
-msgid "Update SD card manufacturer information"
-msgstr ""
-
-#: modules/devices.c:1265
-msgid "Update CPU flags database"
-msgstr ""
-
-#: modules/devices.c:1302
-msgid "Gathers information about hardware devices"
-msgstr ""
-
-#: modules/devices.c:1322
-msgid "A copy of <i><b>pci.ids</b></i> is not available on the system."
-msgstr ""
-
-#: modules/devices.c:1325
-msgid "A full <i><b>pci.ids</b></i> is not available on the system."
-msgstr ""
-
-#: modules/devices.c:1332 modules/devices/dmi_memory.c:939
-msgid ""
-"Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2 "
-"--now (systemd distro)"
-msgstr ""
-
-#: modules/devices.c:1333
-msgid ""
-"Add yourself to hardinfo2 group:\n"
-"sudo usermod -a -G hardinfo2 $USER\n"
-"Logout/Reboot for groups to be updated..."
-msgstr ""
-
-#: modules/devices.c:1339
-msgid ""
-"Any NVMe storage devices present are not listed.\n"
-"<b><i>udisks2</i></b> is required for NVMe devices."
-msgstr ""
-
-#: modules/devices/devicetree.c:133 modules/devices/gpu.c:374
+#: modules/devices/devicetree.c:133 modules/devices/gpu.c:380
 msgid "Compatible"
 msgstr ""
 
@@ -3330,127 +3332,127 @@ msgstr ""
 msgid "DMI is not available. Perhaps this platform does not provide DMI."
 msgstr ""
 
-#: modules/devices/dmi_memory.c:621 modules/devices/dmi_memory.c:860
+#: modules/devices/dmi_memory.c:714 modules/devices/dmi_memory.c:961
 msgid "Memory Device List"
 msgstr ""
 
-#: modules/devices/dmi_memory.c:669
+#: modules/devices/dmi_memory.c:762
 msgid "Memory Array"
 msgstr ""
 
-#: modules/devices/dmi_memory.c:670 modules/devices/x86/processor.c:714
+#: modules/devices/dmi_memory.c:763 modules/devices/x86/processor.c:714
 msgid "DMI Handle"
 msgstr ""
 
-#: modules/devices/dmi_memory.c:671 modules/devices/dmi_memory.c:727
-#: modules/devices/dmi_memory.c:765 modules/devices/dmi_memory.c:873
+#: modules/devices/dmi_memory.c:764 modules/devices/dmi_memory.c:828
+#: modules/devices/dmi_memory.c:866 modules/devices/dmi_memory.c:974
 msgid "Locator"
 msgstr ""
 
-#: modules/devices/dmi_memory.c:672
+#: modules/devices/dmi_memory.c:765
 msgid "Use"
 msgstr ""
 
-#: modules/devices/dmi_memory.c:673
+#: modules/devices/dmi_memory.c:766
 msgid "Error Correction Type"
 msgstr ""
 
-#: modules/devices/dmi_memory.c:674
+#: modules/devices/dmi_memory.c:767
 msgid "Size (Present / Max)"
 msgstr ""
 
-#: modules/devices/dmi_memory.c:675
+#: modules/devices/dmi_memory.c:768
 msgid "Devices (Populated / Sockets)"
 msgstr ""
 
-#: modules/devices/dmi_memory.c:676 modules/devices/dmi_memory.c:808
+#: modules/devices/dmi_memory.c:769 modules/devices/dmi_memory.c:909
 msgid "Types Present"
 msgstr ""
 
-#: modules/devices/dmi_memory.c:677
+#: modules/devices/dmi_memory.c:770
 msgid "ROM Size"
 msgstr ""
 
-#: modules/devices/dmi_memory.c:725 modules/devices/dmi_memory.c:763
+#: modules/devices/dmi_memory.c:826 modules/devices/dmi_memory.c:864
 msgid "Memory Socket"
 msgstr ""
 
-#: modules/devices/dmi_memory.c:726 modules/devices/dmi_memory.c:764
+#: modules/devices/dmi_memory.c:827 modules/devices/dmi_memory.c:865
 msgid "DMI Handles (Array, Socket)"
 msgstr ""
 
-#: modules/devices/dmi_memory.c:728 modules/devices/dmi_memory.c:766
+#: modules/devices/dmi_memory.c:829 modules/devices/dmi_memory.c:867
 msgid "Bank Locator"
 msgstr ""
 
-#: modules/devices/dmi_memory.c:729 modules/devices/spd-decode.c:1532
+#: modules/devices/dmi_memory.c:830 modules/devices/spd-decode.c:1844
 msgid "Form Factor"
 msgstr ""
 
-#: modules/devices/dmi_memory.c:733 modules/devices/spd-decode.c:1538
+#: modules/devices/dmi_memory.c:834 modules/devices/spd-decode.c:1850
 msgid "Part Number"
 msgstr ""
 
-#: modules/devices/dmi_memory.c:735
+#: modules/devices/dmi_memory.c:836
 msgid "Rated Speed"
 msgstr ""
 
-#: modules/devices/dmi_memory.c:736
+#: modules/devices/dmi_memory.c:837
 msgid "Configured Speed"
 msgstr ""
 
-#: modules/devices/dmi_memory.c:737
+#: modules/devices/dmi_memory.c:838
 msgid "Data Width/Total Width"
 msgstr ""
 
-#: modules/devices/dmi_memory.c:738
+#: modules/devices/dmi_memory.c:839
 msgid "Rank"
 msgstr ""
 
-#: modules/devices/dmi_memory.c:739
+#: modules/devices/dmi_memory.c:840
 msgid "Minimum Voltage"
 msgstr ""
 
-#: modules/devices/dmi_memory.c:740
+#: modules/devices/dmi_memory.c:841
 msgid "Maximum Voltage"
 msgstr ""
 
-#: modules/devices/dmi_memory.c:741
+#: modules/devices/dmi_memory.c:842
 msgid "Configured Voltage"
 msgstr ""
 
-#: modules/devices/dmi_memory.c:767 modules/devices/dmi_memory.c:774
-#: modules/devices/monitors.c:492
+#: modules/devices/dmi_memory.c:868 modules/devices/dmi_memory.c:875
+#: modules/devices/monitors.c:494
 msgid "(Empty)"
 msgstr ""
 
-#: modules/devices/dmi_memory.c:805
+#: modules/devices/dmi_memory.c:906
 msgid "Serial Presence Detect (SPD) Summary"
 msgstr ""
 
-#: modules/devices/dmi_memory.c:861
+#: modules/devices/dmi_memory.c:962
 msgid "(Not available - See hint box below)"
 msgstr ""
 
-#: modules/devices/dmi_memory.c:934
+#: modules/devices/dmi_memory.c:1035
 msgid "No DMI available"
 msgstr ""
 
-#: modules/devices/dmi_memory.c:938
+#: modules/devices/dmi_memory.c:1039
 msgid "<b><i>dmidecode</i></b> package installed"
 msgstr ""
 
-#: modules/devices/dmi_memory.c:940
+#: modules/devices/dmi_memory.c:1041
 msgid ""
 "Add yourself to hardinfo2 group: sudo usermod -a -G hardinfo2 $USER\n"
 "Logout/Reboot for groups to be updated..."
 msgstr ""
 
-#: modules/devices/dmi_memory.c:950
+#: modules/devices/dmi_memory.c:1051
 msgid "Memory Information requires more Setup:"
 msgstr ""
 
-#: modules/devices/dmi_memory.c:984
+#: modules/devices/dmi_memory.c:1085
 msgid ""
 "\"More often than not, information contained in the DMI tables is "
 "inaccurate,\n"
@@ -3617,107 +3619,107 @@ msgstr ""
 msgid "Requires the <i><b>fwupd</b></i> daemon."
 msgstr ""
 
-#: modules/devices/gpu.c:126 modules/devices/pci.c:132
+#: modules/devices/gpu.c:132 modules/devices/pci.c:132
 #: modules/devices/storage.c:58
 msgid "SVendor"
 msgstr ""
 
-#: modules/devices/gpu.c:127 modules/devices/pci.c:133
+#: modules/devices/gpu.c:133 modules/devices/pci.c:133
 #: modules/devices/storage.c:59
 msgid "SDevice"
 msgstr ""
 
-#: modules/devices/gpu.c:135 modules/devices/pci.c:143
+#: modules/devices/gpu.c:141 modules/devices/pci.c:143
 #: modules/devices/storage.c:70
 msgid "PCI Express"
 msgstr ""
 
-#: modules/devices/gpu.c:136 modules/devices/pci.c:145
+#: modules/devices/gpu.c:142 modules/devices/pci.c:145
 #: modules/devices/storage.c:73
 msgid "Maximum Link Width"
 msgstr ""
 
-#: modules/devices/gpu.c:137 modules/devices/pci.c:147
+#: modules/devices/gpu.c:143 modules/devices/pci.c:147
 #: modules/devices/storage.c:75
 msgid "Maximum Link Speed"
 msgstr ""
 
-#: modules/devices/gpu.c:137 modules/devices/pci.c:146
+#: modules/devices/gpu.c:143 modules/devices/pci.c:146
 #: modules/devices/pci.c:147 modules/devices/storage.c:74
 #: modules/devices/storage.c:75
 msgid "GT/s"
 msgstr ""
 
-#: modules/devices/gpu.c:147
+#: modules/devices/gpu.c:153
 msgid "NVIDIA"
 msgstr ""
 
-#: modules/devices/gpu.c:149
+#: modules/devices/gpu.c:155
 msgid "BIOS Version"
 msgstr ""
 
-#: modules/devices/gpu.c:150
+#: modules/devices/gpu.c:156
 msgid "UUID"
 msgstr ""
 
-#: modules/devices/gpu.c:188
+#: modules/devices/gpu.c:194
 msgid "VRAM"
 msgstr ""
 
-#: modules/devices/gpu.c:270 modules/devices/gpu.c:364
+#: modules/devices/gpu.c:276 modules/devices/gpu.c:370
 #: modules/devices/inputdevices.c:167 modules/devices/pci.c:164
 #: modules/devices/usb.c:170
 msgid "Device Information"
 msgstr ""
 
-#: modules/devices/gpu.c:272 modules/devices/gpu.c:366
+#: modules/devices/gpu.c:278 modules/devices/gpu.c:372
 #: modules/devices/storage.c:71
 msgid "Location"
 msgstr ""
 
-#: modules/devices/gpu.c:273
+#: modules/devices/gpu.c:279
 msgid "DRM Device"
 msgstr ""
 
-#: modules/devices/gpu.c:274 modules/devices/pci.c:165
+#: modules/devices/gpu.c:280 modules/devices/pci.c:165
 #: modules/devices/usb.c:137 modules/devices/usb.c:178
 msgid "Class"
 msgstr ""
 
-#: modules/devices/gpu.c:284 modules/devices/pci.c:170
+#: modules/devices/gpu.c:290 modules/devices/pci.c:170
 msgid "In Use"
 msgstr ""
 
-#: modules/devices/gpu.c:320
+#: modules/devices/gpu.c:326
 msgid "Unknown integrated GPU"
 msgstr ""
 
-#: modules/devices/gpu.c:328
+#: modules/devices/gpu.c:334
 msgid "clock-frequency property"
 msgstr ""
 
-#: modules/devices/gpu.c:329
+#: modules/devices/gpu.c:335
 msgid "Operating Points (OPPv1)"
 msgstr ""
 
-#: modules/devices/gpu.c:330
+#: modules/devices/gpu.c:336
 msgid "Operating Points (OPPv2)"
 msgstr ""
 
-#: modules/devices/gpu.c:372
+#: modules/devices/gpu.c:378
 msgid "Device Tree Node"
 msgstr ""
 
-#: modules/devices/gpu.c:375 modules/devices/monitors.c:472
-#: modules/network/net.c:478
+#: modules/devices/gpu.c:381 modules/devices/monitors.c:473
+#: modules/network/net.c:480
 msgid "Status"
 msgstr ""
 
-#: modules/devices/gpu.c:392
+#: modules/devices/gpu.c:398
 msgid "GPUs"
 msgstr ""
 
-#: modules/devices/gpu.c:419
+#: modules/devices/gpu.c:425
 msgid "No GPU devices found"
 msgstr ""
 
@@ -3806,7 +3808,7 @@ msgstr ""
 msgid "Digital"
 msgstr ""
 
-#: modules/devices/monitors.c:391
+#: modules/devices/monitors.c:391 deps/sysobj_early/src/util_edid.c:1048
 msgid "Analog"
 msgstr ""
 
@@ -3903,12 +3905,12 @@ msgstr ""
 msgid "Data"
 msgstr ""
 
-#: modules/devices/monitors.c:470 modules/devices/monitors.c:501
+#: modules/devices/monitors.c:471 modules/devices/monitors.c:503
 #: modules/devices/pci.c:172 modules/devices/usb.c:183
 msgid "Connection"
 msgstr ""
 
-#: modules/devices/monitors.c:471
+#: modules/devices/monitors.c:472
 msgid "DRM"
 msgstr ""
 
@@ -4200,18 +4202,19 @@ msgid "Configuration type"
 msgstr ""
 
 #: modules/devices/spd-decode.c:365 modules/devices/spd-decode.c:442
-#: modules/devices/spd-decode.c:721
+#: modules/devices/spd-decode.c:721 modules/devices/spd-decode.c:1295
+#: modules/devices/spd-decode.c:1393
 msgid "Timings"
 msgstr ""
 
 #: modules/devices/spd-decode.c:589 modules/devices/spd-decode.c:858
-#: modules/devices/spd-decode.c:899 modules/devices/spd-decode.c:1146
+#: modules/devices/spd-decode.c:899 modules/devices/spd-decode.c:1441
 #: modules/devices/x86/processor.c:716
 msgid "Voltage"
 msgstr ""
 
 #: modules/devices/spd-decode.c:590 modules/devices/spd-decode.c:901
-#: modules/devices/spd-decode.c:1148
+#: modules/devices/spd-decode.c:1443
 msgid "JEDEC Timings"
 msgstr ""
 
@@ -4251,8 +4254,9 @@ msgstr ""
 msgid "XMP Profile"
 msgstr ""
 
-#: modules/devices/spd-decode.c:857 modules/devices/usb.c:177
-#: modules/network/net.c:439
+#: modules/devices/spd-decode.c:857 modules/devices/spd-decode.c:1291
+#: modules/devices/spd-decode.c:1389 modules/devices/usb.c:177
+#: modules/network/net.c:441
 msgid "Speed"
 msgstr ""
 
@@ -4260,27 +4264,27 @@ msgstr ""
 msgid "XMP Timings"
 msgstr ""
 
-#: modules/devices/spd-decode.c:900
+#: modules/devices/spd-decode.c:900 modules/devices/spd-decode.c:1442
 msgid "XMP"
 msgstr ""
 
-#: modules/devices/spd-decode.c:1528
+#: modules/devices/spd-decode.c:1840
 msgid "Serial Presence Detect (SPD)"
 msgstr ""
 
-#: modules/devices/spd-decode.c:1531
+#: modules/devices/spd-decode.c:1843
 msgid "SPD Revision"
 msgstr ""
 
-#: modules/devices/spd-decode.c:1534
+#: modules/devices/spd-decode.c:1846
 msgid "Module Vendor"
 msgstr ""
 
-#: modules/devices/spd-decode.c:1536
+#: modules/devices/spd-decode.c:1848
 msgid "DRAM Vendor"
 msgstr ""
 
-#: modules/devices/spd-decode.c:1541
+#: modules/devices/spd-decode.c:1853
 msgid "Manufacturing Date (Year / Week)"
 msgstr ""
 
@@ -4530,42 +4534,42 @@ msgid ""
 "[UDisks2]\n"
 msgstr ""
 
-#: modules/devices/storage.c:296
+#: modules/devices/storage.c:297
 msgid "Removable"
 msgstr ""
 
-#: modules/devices/storage.c:296
+#: modules/devices/storage.c:297
 msgid "Fixed"
 msgstr ""
 
-#: modules/devices/storage.c:299
+#: modules/devices/storage.c:300
 msgid "Ejectable"
 msgstr ""
 
-#: modules/devices/storage.c:302
+#: modules/devices/storage.c:303
 msgid "Self-monitoring (S.M.A.R.T.)"
 msgstr ""
 
-#: modules/devices/storage.c:305 modules/devices/x86/processor.c:664
+#: modules/devices/storage.c:306 modules/devices/x86/processor.c:664
 msgid "Power Management"
 msgstr ""
 
-#: modules/devices/storage.c:308
+#: modules/devices/storage.c:309
 msgid "Advanced Power Management"
 msgstr ""
 
-#: modules/devices/storage.c:311
+#: modules/devices/storage.c:312
 msgid "Automatic Acoustic Management"
 msgstr ""
 
-#: modules/devices/storage.c:314
+#: modules/devices/storage.c:315
 #, c-format
 msgid ""
 "[Drive Information]\n"
 "Model=%s\n"
 msgstr ""
 
-#: modules/devices/storage.c:324
+#: modules/devices/storage.c:325
 #, c-format
 msgid ""
 "Revision=%s\n"
@@ -4575,68 +4579,68 @@ msgid ""
 "Features=%s\n"
 msgstr ""
 
-#: modules/devices/storage.c:339
+#: modules/devices/storage.c:340
 #, c-format
 msgid "Rotation Rate=%d RPM\n"
 msgstr ""
 
-#: modules/devices/storage.c:342
+#: modules/devices/storage.c:343
 #, c-format
 msgid ""
 "Media=%s\n"
 "Media compatibility=%s\n"
 msgstr ""
 
-#: modules/devices/storage.c:374
+#: modules/devices/storage.c:375
 #, c-format
 msgid "I/F Speed=%s, %s (%llu MHz)\n"
 msgstr ""
 
-#: modules/devices/storage.c:381
+#: modules/devices/storage.c:382
 #, c-format
 msgid "Connection bus=%s\n"
 msgstr ""
 
-#: modules/devices/storage.c:393
+#: modules/devices/storage.c:394
 msgid "WWN"
 msgstr ""
 
-#: modules/devices/storage.c:394
+#: modules/devices/storage.c:395
 msgid "EUI "
 msgstr ""
 
-#: modules/devices/storage.c:399
+#: modules/devices/storage.c:400
 msgid "WWN / EUI"
 msgstr ""
 
-#: modules/devices/storage.c:403
+#: modules/devices/storage.c:404
 #, c-format
 msgid "$^$%s=[%s] %s\n"
 msgstr ""
 
-#: modules/devices/storage.c:405
+#: modules/devices/storage.c:406
 msgid "IEEE OUI"
 msgstr ""
 
-#: modules/devices/storage.c:430 modules/devices/storage.c:434
+#: modules/devices/storage.c:431 modules/devices/storage.c:435
 msgid "Lifetime exceeded"
 msgstr ""
 
-#: modules/devices/storage.c:437
-msgid "Normal"
-msgstr ""
-
 #: modules/devices/storage.c:438
-#, c-format
-msgid "Warning >80%% used"
+msgid "Normal"
 msgstr ""
 
 #: modules/devices/storage.c:439
 #, c-format
+msgid "Warning >80%% used"
+msgstr ""
+
+#: modules/devices/storage.c:440
+#, c-format
 msgid "Failing >90%% used"
 msgstr ""
 
-#: modules/devices/storage.c:444
+#: modules/devices/storage.c:445
 #, c-format
 msgid ""
 "[Self-monitoring ExtCSD]\n"
@@ -4646,7 +4650,7 @@ msgid ""
 "Pre EOL Status=%s\n"
 msgstr ""
 
-#: modules/devices/storage.c:458
+#: modules/devices/storage.c:459
 #, c-format
 msgid ""
 "[Self-monitoring (S.M.A.R.T.)]\n"
@@ -4656,69 +4660,69 @@ msgid ""
 "Temperature=%d°C\n"
 msgstr ""
 
-#: modules/devices/storage.c:464
+#: modules/devices/storage.c:465
 msgid "Failing"
 msgstr ""
 
-#: modules/devices/storage.c:464
+#: modules/devices/storage.c:465
 msgid "OK"
 msgstr ""
 
-#: modules/devices/storage.c:471
+#: modules/devices/storage.c:472
 msgid ""
 "[S.M.A.R.T. Attributes]\n"
 "Attribute=<tt>Value</tt>\n"
 msgstr ""
 
-#: modules/devices/storage.c:473
+#: modules/devices/storage.c:474
 msgid ""
 "[S.M.A.R.T. Attributes]\n"
 "Attribute=<tt>Value      / Normalized / Worst / Threshold</tt>\n"
 msgstr ""
 
-#: modules/devices/storage.c:500
+#: modules/devices/storage.c:501
 #, c-format
 msgid "%lld sector"
 msgid_plural "%lld sectors"
 msgstr[0] ""
 msgstr[1] ""
 
-#: modules/devices/storage.c:546
+#: modules/devices/storage.c:547
 #, c-format
 msgid "%s=<tt>%s</tt>\n"
 msgstr ""
 
-#: modules/devices/storage.c:548
+#: modules/devices/storage.c:549
 #, c-format
 msgid "(%d) %s=<tt>%s</tt>\n"
 msgstr ""
 
-#: modules/devices/storage.c:556
+#: modules/devices/storage.c:557
 #, c-format
 msgid ""
 "[Partition table]\n"
 "Type=%s\n"
 msgstr ""
 
-#: modules/devices/storage.c:575
+#: modules/devices/storage.c:576
 #, c-format
 msgid "Partition %s=%s\n"
 msgstr ""
 
-#: modules/devices/storage.c:624
+#: modules/devices/storage.c:625
 msgid ""
 "\n"
 "[SCSI Disks]\n"
 msgstr ""
 
-#: modules/devices/storage.c:696 modules/devices/storage.c:904
+#: modules/devices/storage.c:697 modules/devices/storage.c:908
 #, c-format
 msgid ""
 "[Device Information]\n"
 "Model=%s\n"
 msgstr ""
 
-#: modules/devices/storage.c:703
+#: modules/devices/storage.c:704
 #, c-format
 msgid ""
 "Type=%s\n"
@@ -4730,18 +4734,18 @@ msgid ""
 "LUN=%d\n"
 msgstr ""
 
-#: modules/devices/storage.c:750
+#: modules/devices/storage.c:751
 msgid ""
 "\n"
 "[IDE Disks]\n"
 msgstr ""
 
-#: modules/devices/storage.c:839
+#: modules/devices/storage.c:843
 #, c-format
 msgid "Driver=%s\n"
 msgstr ""
 
-#: modules/devices/storage.c:910
+#: modules/devices/storage.c:914
 #, c-format
 msgid ""
 "Device Name=hd%c\n"
@@ -4749,7 +4753,7 @@ msgid ""
 "Cache=%dkb\n"
 msgstr ""
 
-#: modules/devices/storage.c:920
+#: modules/devices/storage.c:924
 #, c-format
 msgid ""
 "[Geometry]\n"
@@ -4757,14 +4761,14 @@ msgid ""
 "Logical=%s\n"
 msgstr ""
 
-#: modules/devices/storage.c:930
+#: modules/devices/storage.c:934
 #, c-format
 msgid ""
 "[Capabilities]\n"
 "%s"
 msgstr ""
 
-#: modules/devices/storage.c:937
+#: modules/devices/storage.c:941
 #, c-format
 msgid ""
 "[Speeds]\n"
@@ -4775,7 +4779,7 @@ msgstr ""
 msgid "Sub-class"
 msgstr ""
 
-#: modules/devices/usb.c:147 modules/network/net.c:475
+#: modules/devices/usb.c:147 modules/network/net.c:477
 msgid "Mb/s"
 msgstr ""
 
@@ -4852,121 +4856,121 @@ msgid "Package Information"
 msgstr ""
 
 #. !/flag:fpu
-#: modules/devices/x86/x86_data.c:41
+#: modules/devices/x86/x86_data.c:41 data/cpuflags.json:3
 msgctxt "x86-flag"
 msgid "Onboard FPU (floating point support)"
 msgstr ""
 
 #. !/flag:vme
-#: modules/devices/x86/x86_data.c:42
+#: modules/devices/x86/x86_data.c:42 data/cpuflags.json:4
 msgctxt "x86-flag"
 msgid "Virtual 8086 mode enhancements"
 msgstr ""
 
 #. !/flag:de
-#: modules/devices/x86/x86_data.c:43
+#: modules/devices/x86/x86_data.c:43 data/cpuflags.json:5
 msgctxt "x86-flag"
 msgid "Debugging Extensions (CR4.DE)"
 msgstr ""
 
 #. !/flag:pse
-#: modules/devices/x86/x86_data.c:44
+#: modules/devices/x86/x86_data.c:44 data/cpuflags.json:6
 msgctxt "x86-flag"
 msgid "Page Size Extensions (4MB memory pages)"
 msgstr ""
 
 #. !/flag:tsc
-#: modules/devices/x86/x86_data.c:45
+#: modules/devices/x86/x86_data.c:45 data/cpuflags.json:7
 msgctxt "x86-flag"
 msgid "Time Stamp Counter (RDTSC)"
 msgstr ""
 
 #. !/flag:msr
-#: modules/devices/x86/x86_data.c:46
+#: modules/devices/x86/x86_data.c:46 data/cpuflags.json:8
 msgctxt "x86-flag"
 msgid "Model-Specific Registers (RDMSR, WRMSR)"
 msgstr ""
 
 #. !/flag:pae
-#: modules/devices/x86/x86_data.c:47
+#: modules/devices/x86/x86_data.c:47 data/cpuflags.json:9
 msgctxt "x86-flag"
 msgid "Physical Address Extensions (support for more than 4GB of RAM)"
 msgstr ""
 
 #. !/flag:mce
-#: modules/devices/x86/x86_data.c:48
+#: modules/devices/x86/x86_data.c:48 data/cpuflags.json:10
 msgctxt "x86-flag"
 msgid "Machine Check Exception"
 msgstr ""
 
 #. !/flag:cx8
-#: modules/devices/x86/x86_data.c:49
+#: modules/devices/x86/x86_data.c:49 data/cpuflags.json:11
 msgctxt "x86-flag"
 msgid "CMPXCHG8 instruction (64-bit compare-and-swap)"
 msgstr ""
 
 #. !/flag:apic
-#: modules/devices/x86/x86_data.c:50
+#: modules/devices/x86/x86_data.c:50 data/cpuflags.json:12
 msgctxt "x86-flag"
 msgid "Onboard APIC"
 msgstr ""
 
 #. !/flag:sep
-#: modules/devices/x86/x86_data.c:51
+#: modules/devices/x86/x86_data.c:51 data/cpuflags.json:13
 msgctxt "x86-flag"
 msgid "SYSENTER/SYSEXIT"
 msgstr ""
 
 #. !/flag:mtrr
-#: modules/devices/x86/x86_data.c:52
+#: modules/devices/x86/x86_data.c:52 data/cpuflags.json:14
 msgctxt "x86-flag"
 msgid "Memory Type Range Registers"
 msgstr ""
 
 #. !/flag:pge
-#: modules/devices/x86/x86_data.c:53
+#: modules/devices/x86/x86_data.c:53 data/cpuflags.json:15
 msgctxt "x86-flag"
 msgid "Page Global Enable (global bit in PDEs and PTEs)"
 msgstr ""
 
 #. !/flag:mca
-#: modules/devices/x86/x86_data.c:54
+#: modules/devices/x86/x86_data.c:54 data/cpuflags.json:16
 msgctxt "x86-flag"
 msgid "Machine Check Architecture"
 msgstr ""
 
 #. !/flag:cmov
-#: modules/devices/x86/x86_data.c:55
+#: modules/devices/x86/x86_data.c:55 data/cpuflags.json:17
 msgctxt "x86-flag"
 msgid "CMOV instructions (conditional move) (also FCMOV)"
 msgstr ""
 
 #. !/flag:pat
-#: modules/devices/x86/x86_data.c:56
+#: modules/devices/x86/x86_data.c:56 data/cpuflags.json:18
 msgctxt "x86-flag"
 msgid "Page Attribute Table"
 msgstr ""
 
 #. !/flag:pse36
-#: modules/devices/x86/x86_data.c:57
+#: modules/devices/x86/x86_data.c:57 data/cpuflags.json:19
 msgctxt "x86-flag"
 msgid "36-bit PSEs (huge pages)"
 msgstr ""
 
 #. !/flag:pn
-#: modules/devices/x86/x86_data.c:58
+#: modules/devices/x86/x86_data.c:58 data/cpuflags.json:20
 msgctxt "x86-flag"
 msgid "Processor serial number"
 msgstr ""
 
 #. !/flag:clflush
-#: modules/devices/x86/x86_data.c:59
+#: modules/devices/x86/x86_data.c:59 data/cpuflags.json:21
 msgctxt "x86-flag"
 msgid "Cache Line Flush instruction"
 msgstr ""
 
 #. !/flag:dts
-#: modules/devices/x86/x86_data.c:60
+#: modules/devices/x86/x86_data.c:60 data/cpuflags.json:22
 msgctxt "x86-flag"
 msgid ""
 "Debug Store (buffer for debugging and profiling instructions), or "
@@ -4974,55 +4978,55 @@ msgid ""
 msgstr ""
 
 #. !/flag:acpi
-#: modules/devices/x86/x86_data.c:61
+#: modules/devices/x86/x86_data.c:61 data/cpuflags.json:23
 msgctxt "x86-flag"
 msgid "ACPI via MSR (temperature monitoring and clock speed modulation)"
 msgstr ""
 
 #. !/flag:mmx
-#: modules/devices/x86/x86_data.c:62
+#: modules/devices/x86/x86_data.c:62 data/cpuflags.json:24
 msgctxt "x86-flag"
 msgid "Multimedia Extensions"
 msgstr ""
 
 #. !/flag:fxsr
-#: modules/devices/x86/x86_data.c:63
+#: modules/devices/x86/x86_data.c:63 data/cpuflags.json:25
 msgctxt "x86-flag"
 msgid "FXSAVE/FXRSTOR, CR4.OSFXSR"
 msgstr ""
 
 #. !/flag:sse
-#: modules/devices/x86/x86_data.c:64
+#: modules/devices/x86/x86_data.c:64 data/cpuflags.json:26
 msgctxt "x86-flag"
 msgid "Intel SSE vector instructions"
 msgstr ""
 
 #. !/flag:sse2
-#: modules/devices/x86/x86_data.c:65
+#: modules/devices/x86/x86_data.c:65 data/cpuflags.json:27
 msgctxt "x86-flag"
 msgid "SSE2"
 msgstr ""
 
 #. !/flag:ss
-#: modules/devices/x86/x86_data.c:66
+#: modules/devices/x86/x86_data.c:66 data/cpuflags.json:28
 msgctxt "x86-flag"
 msgid "CPU self snoop"
 msgstr ""
 
 #. !/flag:ht
-#: modules/devices/x86/x86_data.c:67
+#: modules/devices/x86/x86_data.c:67 data/cpuflags.json:29
 msgctxt "x86-flag"
 msgid "Hyper-Threading"
 msgstr ""
 
 #. !/flag:tm
-#: modules/devices/x86/x86_data.c:68
+#: modules/devices/x86/x86_data.c:68 data/cpuflags.json:30
 msgctxt "x86-flag"
 msgid "Automatic clock control (Thermal Monitor)"
 msgstr ""
 
 #. !/flag:ia64
-#: modules/devices/x86/x86_data.c:69
+#: modules/devices/x86/x86_data.c:69 data/cpuflags.json:31
 msgctxt "x86-flag"
 msgid ""
 "Intel Itanium Architecture 64-bit (not to be confused with Intel's 64-bit "
@@ -5030,181 +5034,181 @@ msgid ""
 msgstr ""
 
 #. !/flag:pbe
-#: modules/devices/x86/x86_data.c:70
+#: modules/devices/x86/x86_data.c:70 data/cpuflags.json:32
 msgctxt "x86-flag"
 msgid "Pending Break Enable (PBE# pin) wakeup support"
 msgstr ""
 
 #. !/flag:syscall
-#: modules/devices/x86/x86_data.c:73
+#: modules/devices/x86/x86_data.c:73 data/cpuflags.json:33
 msgctxt "x86-flag"
 msgid "SYSCALL (Fast System Call) and SYSRET (Return From Fast System Call)"
 msgstr ""
 
 #. !/flag:mp
-#: modules/devices/x86/x86_data.c:74
+#: modules/devices/x86/x86_data.c:74 data/cpuflags.json:34
 msgctxt "x86-flag"
 msgid "Multiprocessing Capable."
 msgstr ""
 
 #. !/flag:nx
-#: modules/devices/x86/x86_data.c:75
+#: modules/devices/x86/x86_data.c:75 data/cpuflags.json:35
 msgctxt "x86-flag"
 msgid "Execute Disable"
 msgstr ""
 
 #. !/flag:mmxext
-#: modules/devices/x86/x86_data.c:76
+#: modules/devices/x86/x86_data.c:76 data/cpuflags.json:36
 msgctxt "x86-flag"
 msgid "AMD MMX extensions"
 msgstr ""
 
 #. !/flag:fxsr_opt
-#: modules/devices/x86/x86_data.c:77
+#: modules/devices/x86/x86_data.c:77 data/cpuflags.json:37
 msgctxt "x86-flag"
 msgid "FXSAVE/FXRSTOR optimizations"
 msgstr ""
 
 #. !/flag:pdpe1gb
-#: modules/devices/x86/x86_data.c:78
+#: modules/devices/x86/x86_data.c:78 data/cpuflags.json:38
 msgctxt "x86-flag"
 msgid "One GB pages (allows hugepagesz=1G)"
 msgstr ""
 
 #. !/flag:rdtscp
-#: modules/devices/x86/x86_data.c:79
+#: modules/devices/x86/x86_data.c:79 data/cpuflags.json:39
 msgctxt "x86-flag"
 msgid "Read Time-Stamp Counter and Processor ID"
 msgstr ""
 
 #. !/flag:lm
-#: modules/devices/x86/x86_data.c:80
+#: modules/devices/x86/x86_data.c:80 data/cpuflags.json:40
 msgctxt "x86-flag"
 msgid "Long Mode (x86-64: amd64, also known as Intel 64, i.e. 64-bit capable)"
 msgstr ""
 
 #. !/flag:3dnow
-#: modules/devices/x86/x86_data.c:81
+#: modules/devices/x86/x86_data.c:81 data/cpuflags.json:41
 msgctxt "x86-flag"
 msgid "3DNow! (AMD vector instructions, competing with Intel's SSE1)"
 msgstr ""
 
 #. !/flag:3dnowext
-#: modules/devices/x86/x86_data.c:82
+#: modules/devices/x86/x86_data.c:82 data/cpuflags.json:42
 msgctxt "x86-flag"
 msgid "AMD 3DNow! extensions"
 msgstr ""
 
 #. !/flag:recovery
-#: modules/devices/x86/x86_data.c:84
+#: modules/devices/x86/x86_data.c:84 data/cpuflags.json:43
 msgctxt "x86-flag"
 msgid "CPU in recovery mode"
 msgstr ""
 
 #. !/flag:longrun
-#: modules/devices/x86/x86_data.c:85
+#: modules/devices/x86/x86_data.c:85 data/cpuflags.json:44
 msgctxt "x86-flag"
 msgid "Longrun power control"
 msgstr ""
 
 #. !/flag:lrti
-#: modules/devices/x86/x86_data.c:86
+#: modules/devices/x86/x86_data.c:86 data/cpuflags.json:45
 msgctxt "x86-flag"
 msgid "LongRun table interface"
 msgstr ""
 
 #. !/flag:cxmmx
-#: modules/devices/x86/x86_data.c:88
+#: modules/devices/x86/x86_data.c:88 data/cpuflags.json:46
 msgctxt "x86-flag"
 msgid "Cyrix MMX extensions"
 msgstr ""
 
 #. !/flag:k6_mtrr
-#: modules/devices/x86/x86_data.c:89
+#: modules/devices/x86/x86_data.c:89 data/cpuflags.json:47
 msgctxt "x86-flag"
 msgid "AMD K6 nonstandard MTRRs"
 msgstr ""
 
 #. !/flag:cyrix_arr
-#: modules/devices/x86/x86_data.c:90
+#: modules/devices/x86/x86_data.c:90 data/cpuflags.json:48
 msgctxt "x86-flag"
 msgid "Cyrix ARRs (= MTRRs)"
 msgstr ""
 
 #. !/flag:centaur_mcr
-#: modules/devices/x86/x86_data.c:91
+#: modules/devices/x86/x86_data.c:91 data/cpuflags.json:49
 msgctxt "x86-flag"
 msgid "Centaur MCRs (= MTRRs)"
 msgstr ""
 
 #. !/flag:constant_tsc
-#: modules/devices/x86/x86_data.c:92
+#: modules/devices/x86/x86_data.c:92 data/cpuflags.json:50
 msgctxt "x86-flag"
 msgid "TSC ticks at a constant rate"
 msgstr ""
 
 #. !/flag:up
-#: modules/devices/x86/x86_data.c:93
+#: modules/devices/x86/x86_data.c:93 data/cpuflags.json:51
 msgctxt "x86-flag"
 msgid "SMP kernel running on UP"
 msgstr ""
 
 #. !/flag:art
-#: modules/devices/x86/x86_data.c:94
+#: modules/devices/x86/x86_data.c:94 data/cpuflags.json:52
 msgctxt "x86-flag"
 msgid "Always-Running Timer"
 msgstr ""
 
 #. !/flag:arch_perfmon
-#: modules/devices/x86/x86_data.c:95
+#: modules/devices/x86/x86_data.c:95 data/cpuflags.json:53
 msgctxt "x86-flag"
 msgid "Intel Architectural PerfMon"
 msgstr ""
 
 #. !/flag:pebs
-#: modules/devices/x86/x86_data.c:96
+#: modules/devices/x86/x86_data.c:96 data/cpuflags.json:54
 msgctxt "x86-flag"
 msgid "Precise-Event Based Sampling"
 msgstr ""
 
 #. !/flag:bts
-#: modules/devices/x86/x86_data.c:97
+#: modules/devices/x86/x86_data.c:97 data/cpuflags.json:55
 msgctxt "x86-flag"
 msgid "Branch Trace Store"
 msgstr ""
 
 #. !/flag:rep_good
-#: modules/devices/x86/x86_data.c:98
+#: modules/devices/x86/x86_data.c:98 data/cpuflags.json:56
 msgctxt "x86-flag"
 msgid "rep microcode works well"
 msgstr ""
 
 #. !/flag:acc_power
-#: modules/devices/x86/x86_data.c:99
+#: modules/devices/x86/x86_data.c:99 data/cpuflags.json:57
 msgctxt "x86-flag"
 msgid "AMD accumulated power mechanism"
 msgstr ""
 
 #. !/flag:nopl
-#: modules/devices/x86/x86_data.c:100
+#: modules/devices/x86/x86_data.c:100 data/cpuflags.json:58
 msgctxt "x86-flag"
 msgid "The NOPL (0F 1F) instructions"
 msgstr ""
 
 #. !/flag:xtopology
-#: modules/devices/x86/x86_data.c:101
+#: modules/devices/x86/x86_data.c:101 data/cpuflags.json:59
 msgctxt "x86-flag"
 msgid "cpu topology enum extensions"
 msgstr ""
 
 #. !/flag:tsc_reliable
-#: modules/devices/x86/x86_data.c:102
+#: modules/devices/x86/x86_data.c:102 data/cpuflags.json:60
 msgctxt "x86-flag"
 msgid "TSC is known to be reliable"
 msgstr ""
 
 #. !/flag:nonstop_tsc
-#: modules/devices/x86/x86_data.c:103
+#: modules/devices/x86/x86_data.c:103 data/cpuflags.json:61
 msgctxt "x86-flag"
 msgid "TSC does not stop in C states"
 msgstr ""
@@ -5216,31 +5220,31 @@ msgid "CPU has CPUID instruction itself"
 msgstr ""
 
 #. !/flag:extd_apicid
-#: modules/devices/x86/x86_data.c:105
+#: modules/devices/x86/x86_data.c:105 data/cpuflags.json:62
 msgctxt "x86-flag"
 msgid "has extended APICID (8 bits)"
 msgstr ""
 
 #. !/flag:amd_dcm
-#: modules/devices/x86/x86_data.c:106
+#: modules/devices/x86/x86_data.c:106 data/cpuflags.json:63
 msgctxt "x86-flag"
 msgid "multi-node processor"
 msgstr ""
 
 #. !/flag:aperfmperf
-#: modules/devices/x86/x86_data.c:107
+#: modules/devices/x86/x86_data.c:107 data/cpuflags.json:64
 msgctxt "x86-flag"
 msgid "APERFMPERF"
 msgstr ""
 
 #. !/flag:eagerfpu
-#: modules/devices/x86/x86_data.c:108
+#: modules/devices/x86/x86_data.c:108 data/cpuflags.json:65
 msgctxt "x86-flag"
 msgid "Non lazy FPU restore"
 msgstr ""
 
 #. !/flag:nonstop_tsc_s3
-#: modules/devices/x86/x86_data.c:109
+#: modules/devices/x86/x86_data.c:109 data/cpuflags.json:66
 msgctxt "x86-flag"
 msgid "TSC doesn't stop in S3 state"
 msgstr ""
@@ -5252,7 +5256,7 @@ msgid "TSC has known frequency"
 msgstr ""
 
 #. !/flag:mce_recovery
-#: modules/devices/x86/x86_data.c:111
+#: modules/devices/x86/x86_data.c:111 data/cpuflags.json:67
 msgctxt "x86-flag"
 msgid "CPU has recoverable machine checks"
 msgstr ""
@@ -5264,7 +5268,7 @@ msgid "SSE-3 (\"Prescott New Instructions\")"
 msgstr ""
 
 #. !/flag:pclmulqdq
-#: modules/devices/x86/x86_data.c:115
+#: modules/devices/x86/x86_data.c:115 data/cpuflags.json:69
 msgctxt "x86-flag"
 msgid ""
 "Perform a Carry-Less Multiplication of Quadword instruction - accelerator "
@@ -5272,134 +5276,134 @@ msgid ""
 msgstr ""
 
 #. !/flag:dtes64
-#: modules/devices/x86/x86_data.c:116
+#: modules/devices/x86/x86_data.c:116 data/cpuflags.json:70
 msgctxt "x86-flag"
 msgid "64-bit Debug Store"
 msgstr ""
 
 #. !/flag:monitor
-#: modules/devices/x86/x86_data.c:117
+#: modules/devices/x86/x86_data.c:117 data/cpuflags.json:71
 msgctxt "x86-flag"
 msgid "Monitor/Mwait support (Intel SSE3 supplements)"
 msgstr ""
 
 #. !/flag:ds_cpl
-#: modules/devices/x86/x86_data.c:118
+#: modules/devices/x86/x86_data.c:118 data/cpuflags.json:72
 msgctxt "x86-flag"
 msgid "CPL Qual. Debug Store"
 msgstr ""
 
 #. !/flag:vmx
-#: modules/devices/x86/x86_data.c:119
+#: modules/devices/x86/x86_data.c:119 data/cpuflags.json:73
 msgctxt "x86-flag"
 msgid "Hardware virtualization, Intel VMX"
 msgstr ""
 
 #. !/flag:smx
-#: modules/devices/x86/x86_data.c:120
+#: modules/devices/x86/x86_data.c:120 data/cpuflags.json:74
 msgctxt "x86-flag"
 msgid "Safer mode TXT (TPM support)"
 msgstr ""
 
 #. !/flag:est
-#: modules/devices/x86/x86_data.c:121
+#: modules/devices/x86/x86_data.c:121 data/cpuflags.json:75
 msgctxt "x86-flag"
 msgid "Enhanced SpeedStep"
 msgstr ""
 
 #. !/flag:tm2
-#: modules/devices/x86/x86_data.c:122
+#: modules/devices/x86/x86_data.c:122 data/cpuflags.json:76
 msgctxt "x86-flag"
 msgid "Thermal Monitor 2"
 msgstr ""
 
 #. !/flag:ssse3
-#: modules/devices/x86/x86_data.c:123
+#: modules/devices/x86/x86_data.c:123 data/cpuflags.json:77
 msgctxt "x86-flag"
 msgid "Supplemental SSE-3"
 msgstr ""
 
 #. !/flag:cid
-#: modules/devices/x86/x86_data.c:124
+#: modules/devices/x86/x86_data.c:124 data/cpuflags.json:78
 msgctxt "x86-flag"
 msgid "Context ID"
 msgstr ""
 
 #. !/flag:sdbg
-#: modules/devices/x86/x86_data.c:125
+#: modules/devices/x86/x86_data.c:125 data/cpuflags.json:79
 msgctxt "x86-flag"
 msgid "silicon debug"
 msgstr ""
 
 #. !/flag:fma
-#: modules/devices/x86/x86_data.c:126
+#: modules/devices/x86/x86_data.c:126 data/cpuflags.json:80
 msgctxt "x86-flag"
 msgid "Fused multiply-add"
 msgstr ""
 
 #. !/flag:cx16
-#: modules/devices/x86/x86_data.c:127
+#: modules/devices/x86/x86_data.c:127 data/cpuflags.json:81
 msgctxt "x86-flag"
 msgid "CMPXCHG16B"
 msgstr ""
 
 #. !/flag:xtpr
-#: modules/devices/x86/x86_data.c:128
+#: modules/devices/x86/x86_data.c:128 data/cpuflags.json:82
 msgctxt "x86-flag"
 msgid "Send Task Priority Messages"
 msgstr ""
 
 #. !/flag:pdcm
-#: modules/devices/x86/x86_data.c:129
+#: modules/devices/x86/x86_data.c:129 data/cpuflags.json:83
 msgctxt "x86-flag"
 msgid "Performance Capabilities"
 msgstr ""
 
 #. !/flag:pcid
-#: modules/devices/x86/x86_data.c:130
+#: modules/devices/x86/x86_data.c:130 data/cpuflags.json:84
 msgctxt "x86-flag"
 msgid "Process Context Identifiers"
 msgstr ""
 
 #. !/flag:dca
-#: modules/devices/x86/x86_data.c:131
+#: modules/devices/x86/x86_data.c:131 data/cpuflags.json:85
 msgctxt "x86-flag"
 msgid "Direct Cache Access"
 msgstr ""
 
 #. !/flag:sse4_1
-#: modules/devices/x86/x86_data.c:132
+#: modules/devices/x86/x86_data.c:132 data/cpuflags.json:86
 msgctxt "x86-flag"
 msgid "SSE-4.1"
 msgstr ""
 
 #. !/flag:sse4_2
-#: modules/devices/x86/x86_data.c:133
+#: modules/devices/x86/x86_data.c:133 data/cpuflags.json:87
 msgctxt "x86-flag"
 msgid "SSE-4.2"
 msgstr ""
 
 #. !/flag:x2apic
-#: modules/devices/x86/x86_data.c:134
+#: modules/devices/x86/x86_data.c:134 data/cpuflags.json:88
 msgctxt "x86-flag"
 msgid "x2APIC"
 msgstr ""
 
 #. !/flag:movbe
-#: modules/devices/x86/x86_data.c:135
+#: modules/devices/x86/x86_data.c:135 data/cpuflags.json:89
 msgctxt "x86-flag"
 msgid "Move Data After Swapping Bytes instruction"
 msgstr ""
 
 #. !/flag:popcnt
-#: modules/devices/x86/x86_data.c:136
+#: modules/devices/x86/x86_data.c:136 data/cpuflags.json:90
 msgctxt "x86-flag"
 msgid ""
 "Return the Count of Number of Bits Set to 1 instruction (Hamming weight, i."
 "e. bit count)"
 msgstr ""
 
-#: modules/devices/x86/x86_data.c:137
+#: modules/devices/x86/x86_data.c:137 data/cpuflags.json:91
 msgctxt "x86-flag"
 msgid "Tsc deadline timer"
 msgstr ""
@@ -5411,109 +5415,109 @@ msgid "Advanced Encryption Standard"
 msgstr ""
 
 #. !/flag:aes-ni
-#: modules/devices/x86/x86_data.c:139
+#: modules/devices/x86/x86_data.c:139 data/cpuflags.json:92
 msgctxt "x86-flag"
 msgid "Advanced Encryption Standard (New Instructions)"
 msgstr ""
 
 #. !/flag:xsave
-#: modules/devices/x86/x86_data.c:140
+#: modules/devices/x86/x86_data.c:140 data/cpuflags.json:93
 msgctxt "x86-flag"
 msgid "Save Processor Extended States: also provides XGETBY,XRSTOR,XSETBY"
 msgstr ""
 
 #. !/flag:avx
-#: modules/devices/x86/x86_data.c:141
+#: modules/devices/x86/x86_data.c:141 data/cpuflags.json:94
 msgctxt "x86-flag"
 msgid "Advanced Vector Extensions"
 msgstr ""
 
 #. !/flag:f16c
-#: modules/devices/x86/x86_data.c:142
+#: modules/devices/x86/x86_data.c:142 data/cpuflags.json:95
 msgctxt "x86-flag"
 msgid "16-bit fp conversions (CVT16)"
 msgstr ""
 
 #. !/flag:rdrand
-#: modules/devices/x86/x86_data.c:143
+#: modules/devices/x86/x86_data.c:143 data/cpuflags.json:96
 msgctxt "x86-flag"
 msgid "Read Random Number from hardware random number generator instruction"
 msgstr ""
 
 #. !/flag:hypervisor
-#: modules/devices/x86/x86_data.c:144
+#: modules/devices/x86/x86_data.c:144 data/cpuflags.json:97
 msgctxt "x86-flag"
 msgid "Running on a hypervisor"
 msgstr ""
 
 #. !/flag:rng
-#: modules/devices/x86/x86_data.c:146
+#: modules/devices/x86/x86_data.c:146 data/cpuflags.json:98
 msgctxt "x86-flag"
 msgid "Random Number Generator present (xstore)"
 msgstr ""
 
 #. !/flag:rng_en
-#: modules/devices/x86/x86_data.c:147
+#: modules/devices/x86/x86_data.c:147 data/cpuflags.json:99
 msgctxt "x86-flag"
 msgid "Random Number Generator enabled"
 msgstr ""
 
 #. !/flag:ace
-#: modules/devices/x86/x86_data.c:148
+#: modules/devices/x86/x86_data.c:148 data/cpuflags.json:100
 msgctxt "x86-flag"
 msgid "on-CPU crypto (xcrypt)"
 msgstr ""
 
 #. !/flag:ace_en
-#: modules/devices/x86/x86_data.c:149
+#: modules/devices/x86/x86_data.c:149 data/cpuflags.json:101
 msgctxt "x86-flag"
 msgid "on-CPU crypto enabled"
 msgstr ""
 
 #. !/flag:ace2
-#: modules/devices/x86/x86_data.c:150
+#: modules/devices/x86/x86_data.c:150 data/cpuflags.json:102
 msgctxt "x86-flag"
 msgid "Advanced Cryptography Engine v2"
 msgstr ""
 
 #. !/flag:ace2_en
-#: modules/devices/x86/x86_data.c:151
+#: modules/devices/x86/x86_data.c:151 data/cpuflags.json:103
 msgctxt "x86-flag"
 msgid "ACE v2 enabled"
 msgstr ""
 
 #. !/flag:phe
-#: modules/devices/x86/x86_data.c:152
+#: modules/devices/x86/x86_data.c:152 data/cpuflags.json:104
 msgctxt "x86-flag"
 msgid "PadLock Hash Engine"
 msgstr ""
 
 #. !/flag:phe_en
-#: modules/devices/x86/x86_data.c:153
+#: modules/devices/x86/x86_data.c:153 data/cpuflags.json:105
 msgctxt "x86-flag"
 msgid "PHE enabled"
 msgstr ""
 
 #. !/flag:pmm
-#: modules/devices/x86/x86_data.c:154
+#: modules/devices/x86/x86_data.c:154 data/cpuflags.json:106
 msgctxt "x86-flag"
 msgid "PadLock Montgomery Multiplier"
 msgstr ""
 
 #. !/flag:pmm_en
-#: modules/devices/x86/x86_data.c:155
+#: modules/devices/x86/x86_data.c:155 data/cpuflags.json:107
 msgctxt "x86-flag"
 msgid "PMM enabled"
 msgstr ""
 
 #. !/flag:lahf_lm
-#: modules/devices/x86/x86_data.c:157
+#: modules/devices/x86/x86_data.c:157 data/cpuflags.json:108
 msgctxt "x86-flag"
 msgid "Load AH from Flags (LAHF) and Store AH into Flags (SAHF) in long mode"
 msgstr ""
 
 #. !/flag:cmp_legacy
-#: modules/devices/x86/x86_data.c:158
+#: modules/devices/x86/x86_data.c:158 data/cpuflags.json:109
 msgctxt "x86-flag"
 msgid "If yes HyperThreading not valid"
 msgstr ""
@@ -5525,25 +5529,25 @@ msgid "\"Secure virtual machine\": AMD-V"
 msgstr ""
 
 #. !/flag:extapic
-#: modules/devices/x86/x86_data.c:160
+#: modules/devices/x86/x86_data.c:160 data/cpuflags.json:111
 msgctxt "x86-flag"
 msgid "Extended APIC space"
 msgstr ""
 
 #. !/flag:cr8_legacy
-#: modules/devices/x86/x86_data.c:161
+#: modules/devices/x86/x86_data.c:161 data/cpuflags.json:112
 msgctxt "x86-flag"
 msgid "CR8 in 32-bit mode"
 msgstr ""
 
 #. !/flag:abm
-#: modules/devices/x86/x86_data.c:162
+#: modules/devices/x86/x86_data.c:162 data/cpuflags.json:113
 msgctxt "x86-flag"
 msgid "Advanced Bit Manipulation"
 msgstr ""
 
 #. !/flag:sse4a
-#: modules/devices/x86/x86_data.c:163
+#: modules/devices/x86/x86_data.c:163 data/cpuflags.json:114
 msgctxt "x86-flag"
 msgid "SSE-4A"
 msgstr ""
@@ -5557,13 +5561,13 @@ msgid ""
 msgstr ""
 
 #. !/flag:3dnowprefetch
-#: modules/devices/x86/x86_data.c:165
+#: modules/devices/x86/x86_data.c:165 data/cpuflags.json:116
 msgctxt "x86-flag"
 msgid "3DNow prefetch instructions"
 msgstr ""
 
 #. !/flag:osvw
-#: modules/devices/x86/x86_data.c:166
+#: modules/devices/x86/x86_data.c:166 data/cpuflags.json:117
 msgctxt "x86-flag"
 msgid ""
 "indicates OS Visible Workaround, which allows the OS to work around "
@@ -5571,97 +5575,97 @@ msgid ""
 msgstr ""
 
 #. !/flag:ibs
-#: modules/devices/x86/x86_data.c:167
+#: modules/devices/x86/x86_data.c:167 data/cpuflags.json:118
 msgctxt "x86-flag"
 msgid "Instruction Based Sampling"
 msgstr ""
 
 #. !/flag:xop
-#: modules/devices/x86/x86_data.c:168
+#: modules/devices/x86/x86_data.c:168 data/cpuflags.json:119
 msgctxt "x86-flag"
 msgid "extended AVX instructions"
 msgstr ""
 
 #. !/flag:skinit
-#: modules/devices/x86/x86_data.c:169
+#: modules/devices/x86/x86_data.c:169 data/cpuflags.json:120
 msgctxt "x86-flag"
 msgid "SKINIT/STGI instructions"
 msgstr ""
 
 #. !/flag:wdt
-#: modules/devices/x86/x86_data.c:170
+#: modules/devices/x86/x86_data.c:170 data/cpuflags.json:121
 msgctxt "x86-flag"
 msgid "Watchdog timer"
 msgstr ""
 
 #. !/flag:lwp
-#: modules/devices/x86/x86_data.c:171
+#: modules/devices/x86/x86_data.c:171 data/cpuflags.json:122
 msgctxt "x86-flag"
 msgid "Light Weight Profiling"
 msgstr ""
 
 #. !/flag:fma4
-#: modules/devices/x86/x86_data.c:172
+#: modules/devices/x86/x86_data.c:172 data/cpuflags.json:123
 msgctxt "x86-flag"
 msgid "4 operands MAC instructions"
 msgstr ""
 
 #. !/flag:tce
-#: modules/devices/x86/x86_data.c:173
+#: modules/devices/x86/x86_data.c:173 data/cpuflags.json:124
 msgctxt "x86-flag"
 msgid "translation cache extension"
 msgstr ""
 
 #. !/flag:nodeid_msr
-#: modules/devices/x86/x86_data.c:174
+#: modules/devices/x86/x86_data.c:174 data/cpuflags.json:125
 msgctxt "x86-flag"
 msgid "NodeId MSR"
 msgstr ""
 
 #. !/flag:tbm
-#: modules/devices/x86/x86_data.c:175
+#: modules/devices/x86/x86_data.c:175 data/cpuflags.json:126
 msgctxt "x86-flag"
 msgid "Trailing Bit Manipulation"
 msgstr ""
 
 #. !/flag:topoext
-#: modules/devices/x86/x86_data.c:176
+#: modules/devices/x86/x86_data.c:176 data/cpuflags.json:127
 msgctxt "x86-flag"
 msgid "Topology Extensions CPUID leafs"
 msgstr ""
 
 #. !/flag:perfctr_core
-#: modules/devices/x86/x86_data.c:177
+#: modules/devices/x86/x86_data.c:177 data/cpuflags.json:128
 msgctxt "x86-flag"
 msgid "Core Performance Counter Extensions"
 msgstr ""
 
 #. !/flag:perfctr_nb
-#: modules/devices/x86/x86_data.c:178
+#: modules/devices/x86/x86_data.c:178 data/cpuflags.json:129
 msgctxt "x86-flag"
 msgid "NB Performance Counter Extensions"
 msgstr ""
 
 #. !/flag:bpext
-#: modules/devices/x86/x86_data.c:179
+#: modules/devices/x86/x86_data.c:179 data/cpuflags.json:130
 msgctxt "x86-flag"
 msgid "data breakpoint extension"
 msgstr ""
 
 #. !/flag:ptsc
-#: modules/devices/x86/x86_data.c:180
+#: modules/devices/x86/x86_data.c:180 data/cpuflags.json:131
 msgctxt "x86-flag"
 msgid "performance time-stamp counter"
 msgstr ""
 
 #. !/flag:perfctr_l2
-#: modules/devices/x86/x86_data.c:181
+#: modules/devices/x86/x86_data.c:181 data/cpuflags.json:132
 msgctxt "x86-flag"
 msgid "L2 Performance Counter Extensions"
 msgstr ""
 
 #. !/flag:mwaitx
-#: modules/devices/x86/x86_data.c:182
+#: modules/devices/x86/x86_data.c:182 data/cpuflags.json:133
 msgctxt "x86-flag"
 msgid "MWAIT extension (MONITORX/MWAITX)"
 msgstr ""
@@ -5673,31 +5677,31 @@ msgid "Intel CPUID Faulting"
 msgstr ""
 
 #. !/flag:cpb
-#: modules/devices/x86/x86_data.c:185
+#: modules/devices/x86/x86_data.c:185 data/cpuflags.json:134
 msgctxt "x86-flag"
 msgid "AMD Core Performance Boost"
 msgstr ""
 
 #. !/flag:epb
-#: modules/devices/x86/x86_data.c:186
+#: modules/devices/x86/x86_data.c:186 data/cpuflags.json:135
 msgctxt "x86-flag"
 msgid "IA32_ENERGY_PERF_BIAS support"
 msgstr ""
 
 #. !/flag:hw_pstate
-#: modules/devices/x86/x86_data.c:187
+#: modules/devices/x86/x86_data.c:187 data/cpuflags.json:136
 msgctxt "x86-flag"
 msgid "AMD HW-PState"
 msgstr ""
 
 #. !/flag:proc_feedback
-#: modules/devices/x86/x86_data.c:188
+#: modules/devices/x86/x86_data.c:188 data/cpuflags.json:137
 msgctxt "x86-flag"
 msgid "AMD ProcFeedbackInterface"
 msgstr ""
 
 #. !/flag:intel_pt
-#: modules/devices/x86/x86_data.c:189
+#: modules/devices/x86/x86_data.c:189 data/cpuflags.json:138
 msgctxt "x86-flag"
 msgid "Intel Processor Tracing"
 msgstr ""
@@ -5715,13 +5719,13 @@ msgid "Set/clear IBRS on kernel entry/exit"
 msgstr ""
 
 #. !/flag:ssbd
-#: modules/devices/x86/x86_data.c:192
+#: modules/devices/x86/x86_data.c:192 data/cpuflags.json:240
 msgctxt "x86-flag"
 msgid "Speculative Store Bypass Disable"
 msgstr ""
 
 #. !/flag:ibrs
-#: modules/devices/x86/x86_data.c:193
+#: modules/devices/x86/x86_data.c:193 data/cpuflags.json:241
 msgctxt "x86-flag"
 msgid "Indirect Branch Restricted Speculation"
 msgstr ""
@@ -5745,43 +5749,43 @@ msgid "Enhanced IBRS"
 msgstr ""
 
 #. !/flag:tpr_shadow
-#: modules/devices/x86/x86_data.c:198
+#: modules/devices/x86/x86_data.c:198 data/cpuflags.json:139
 msgctxt "x86-flag"
 msgid "Intel TPR Shadow"
 msgstr ""
 
 #. !/flag:vnmi
-#: modules/devices/x86/x86_data.c:199
+#: modules/devices/x86/x86_data.c:199 data/cpuflags.json:140
 msgctxt "x86-flag"
 msgid "Intel Virtual NMI"
 msgstr ""
 
 #. !/flag:flexpriority
-#: modules/devices/x86/x86_data.c:200
+#: modules/devices/x86/x86_data.c:200 data/cpuflags.json:141
 msgctxt "x86-flag"
 msgid "Intel FlexPriority"
 msgstr ""
 
 #. !/flag:ept
-#: modules/devices/x86/x86_data.c:201
+#: modules/devices/x86/x86_data.c:201 data/cpuflags.json:142
 msgctxt "x86-flag"
 msgid "Intel Extended Page Table"
 msgstr ""
 
 #. !/flag:vpid
-#: modules/devices/x86/x86_data.c:202
+#: modules/devices/x86/x86_data.c:202 data/cpuflags.json:143
 msgctxt "x86-flag"
 msgid "Intel Virtual Processor ID"
 msgstr ""
 
 #. !/flag:vmmcall
-#: modules/devices/x86/x86_data.c:203
+#: modules/devices/x86/x86_data.c:203 data/cpuflags.json:144
 msgctxt "x86-flag"
 msgid "prefer VMMCALL to VMCALL"
 msgstr ""
 
 #. !/flag:ept_ad
-#: modules/devices/x86/x86_data.c:204
+#: modules/devices/x86/x86_data.c:204 data/cpuflags.json:245
 msgctxt "x86-flag"
 msgid "Intel Extended Page Table access-dirty bit"
 msgstr ""
@@ -5793,13 +5797,13 @@ msgid "AVX512 BFLOAT16 instructions"
 msgstr ""
 
 #. !/flag:fsgsbase
-#: modules/devices/x86/x86_data.c:208
+#: modules/devices/x86/x86_data.c:208 data/cpuflags.json:145
 msgctxt "x86-flag"
 msgid "{RD/WR}{FS/GS}BASE instructions"
 msgstr ""
 
 #. !/flag:tsc_adjust
-#: modules/devices/x86/x86_data.c:209
+#: modules/devices/x86/x86_data.c:209 data/cpuflags.json:146
 msgctxt "x86-flag"
 msgid "TSC adjustment MSR"
 msgstr ""
@@ -5811,43 +5815,43 @@ msgid "Software Guard Extensions"
 msgstr ""
 
 #. !/flag:bmi1
-#: modules/devices/x86/x86_data.c:211
+#: modules/devices/x86/x86_data.c:211 data/cpuflags.json:147
 msgctxt "x86-flag"
 msgid "1st group bit manipulation extensions"
 msgstr ""
 
 #. !/flag:hle
-#: modules/devices/x86/x86_data.c:212
+#: modules/devices/x86/x86_data.c:212 data/cpuflags.json:148
 msgctxt "x86-flag"
 msgid "Hardware Lock Elision"
 msgstr ""
 
 #. !/flag:avx2
-#: modules/devices/x86/x86_data.c:213
+#: modules/devices/x86/x86_data.c:213 data/cpuflags.json:149
 msgctxt "x86-flag"
 msgid "AVX2 instructions"
 msgstr ""
 
 #. !/flag:smep
-#: modules/devices/x86/x86_data.c:214
+#: modules/devices/x86/x86_data.c:214 data/cpuflags.json:150
 msgctxt "x86-flag"
 msgid "Supervisor Mode Execution Protection"
 msgstr ""
 
 #. !/flag:bmi2
-#: modules/devices/x86/x86_data.c:215
+#: modules/devices/x86/x86_data.c:215 data/cpuflags.json:151
 msgctxt "x86-flag"
 msgid "2nd group bit manipulation extensions"
 msgstr ""
 
 #. !/flag:erms
-#: modules/devices/x86/x86_data.c:216
+#: modules/devices/x86/x86_data.c:216 data/cpuflags.json:152
 msgctxt "x86-flag"
 msgid "Enhanced REP MOVSB/STOSB"
 msgstr ""
 
 #. !/flag:invpcid
-#: modules/devices/x86/x86_data.c:217
+#: modules/devices/x86/x86_data.c:217 data/cpuflags.json:153
 msgctxt "x86-flag"
 msgid "Invalidate Processor Context ID"
 msgstr ""
@@ -5859,49 +5863,49 @@ msgid "Invalidate Processor Context ID (Single)"
 msgstr ""
 
 #. !/flag:rtm
-#: modules/devices/x86/x86_data.c:219
+#: modules/devices/x86/x86_data.c:219 data/cpuflags.json:154
 msgctxt "x86-flag"
 msgid "Restricted Transactional Memory"
 msgstr ""
 
 #. !/flag:cqm
-#: modules/devices/x86/x86_data.c:220
+#: modules/devices/x86/x86_data.c:220 data/cpuflags.json:155
 msgctxt "x86-flag"
 msgid "Cache QoS Monitoring"
 msgstr ""
 
 #. !/flag:mpx
-#: modules/devices/x86/x86_data.c:221
+#: modules/devices/x86/x86_data.c:221 data/cpuflags.json:156
 msgctxt "x86-flag"
 msgid "Memory Protection Extension"
 msgstr ""
 
 #. !/flag:avx512f
-#: modules/devices/x86/x86_data.c:222
+#: modules/devices/x86/x86_data.c:222 data/cpuflags.json:157
 msgctxt "x86-flag"
 msgid "AVX-512 foundation"
 msgstr ""
 
 #. !/flag:avx512dq
-#: modules/devices/x86/x86_data.c:223
+#: modules/devices/x86/x86_data.c:223 data/cpuflags.json:158
 msgctxt "x86-flag"
 msgid "AVX-512 Double/Quad instructions"
 msgstr ""
 
 #. !/flag:rdseed
-#: modules/devices/x86/x86_data.c:224
+#: modules/devices/x86/x86_data.c:224 data/cpuflags.json:159
 msgctxt "x86-flag"
 msgid "The RDSEED instruction"
 msgstr ""
 
 #. !/flag:adx
-#: modules/devices/x86/x86_data.c:225
+#: modules/devices/x86/x86_data.c:225 data/cpuflags.json:160
 msgctxt "x86-flag"
 msgid "The ADCX and ADOX instructions"
 msgstr ""
 
 #. !/flag:smap
-#: modules/devices/x86/x86_data.c:226
+#: modules/devices/x86/x86_data.c:226 data/cpuflags.json:161
 msgctxt "x86-flag"
 msgid "Supervisor Mode Access Prevention"
 msgstr ""
@@ -5913,49 +5917,49 @@ msgid "AVX-512 Integer Fused Multiply-Add instructions"
 msgstr ""
 
 #. !/flag:clflushopt
-#: modules/devices/x86/x86_data.c:228
+#: modules/devices/x86/x86_data.c:228 data/cpuflags.json:162
 msgctxt "x86-flag"
 msgid "CLFLUSHOPT instruction"
 msgstr ""
 
 #. !/flag:clwb
-#: modules/devices/x86/x86_data.c:229
+#: modules/devices/x86/x86_data.c:229 data/cpuflags.json:163
 msgctxt "x86-flag"
 msgid "CLWB instruction"
 msgstr ""
 
 #. !/flag:avx512pf
-#: modules/devices/x86/x86_data.c:230
+#: modules/devices/x86/x86_data.c:230 data/cpuflags.json:164
 msgctxt "x86-flag"
 msgid "AVX-512 Prefetch"
 msgstr ""
 
 #. !/flag:avx512er
-#: modules/devices/x86/x86_data.c:231
+#: modules/devices/x86/x86_data.c:231 data/cpuflags.json:165
 msgctxt "x86-flag"
 msgid "AVX-512 Exponential and Reciprocal"
 msgstr ""
 
 #. !/flag:avx512cd
-#: modules/devices/x86/x86_data.c:232
+#: modules/devices/x86/x86_data.c:232 data/cpuflags.json:166
 msgctxt "x86-flag"
 msgid "AVX-512 Conflict Detection"
 msgstr ""
 
 #. !/flag:sha_ni
-#: modules/devices/x86/x86_data.c:233
+#: modules/devices/x86/x86_data.c:233 data/cpuflags.json:167
 msgctxt "x86-flag"
 msgid "SHA1/SHA256 Instruction Extensions"
 msgstr ""
 
 #. !/flag:avx512bw
-#: modules/devices/x86/x86_data.c:234
+#: modules/devices/x86/x86_data.c:234 data/cpuflags.json:168
 msgctxt "x86-flag"
 msgid "AVX-512 Byte/Word instructions"
 msgstr ""
 
 #. !/flag:avx512vl
-#: modules/devices/x86/x86_data.c:235
+#: modules/devices/x86/x86_data.c:235 data/cpuflags.json:169
 msgctxt "x86-flag"
 msgid "AVX-512 128/256 Vector Length extensions"
 msgstr ""
@@ -5979,49 +5983,49 @@ msgid "IA32_ARCH_CAPABILITIES MSR (Intel)"
 msgstr ""
 
 #. !/flag:xsaveopt
-#: modules/devices/x86/x86_data.c:240
+#: modules/devices/x86/x86_data.c:240 data/cpuflags.json:170
 msgctxt "x86-flag"
 msgid "Optimized XSAVE"
 msgstr ""
 
 #. !/flag:xsavec
-#: modules/devices/x86/x86_data.c:241
+#: modules/devices/x86/x86_data.c:241 data/cpuflags.json:171
 msgctxt "x86-flag"
 msgid "XSAVEC"
 msgstr ""
 
 #. !/flag:xgetbv1
-#: modules/devices/x86/x86_data.c:242
+#: modules/devices/x86/x86_data.c:242 data/cpuflags.json:172
 msgctxt "x86-flag"
 msgid "XGETBV with ECX = 1"
 msgstr ""
 
 #. !/flag:xsaves
-#: modules/devices/x86/x86_data.c:243
+#: modules/devices/x86/x86_data.c:243 data/cpuflags.json:173
 msgctxt "x86-flag"
 msgid "XSAVES/XRSTORS"
 msgstr ""
 
 #. !/flag:cqm_llc
-#: modules/devices/x86/x86_data.c:245
+#: modules/devices/x86/x86_data.c:245 data/cpuflags.json:174
 msgctxt "x86-flag"
 msgid "LLC QoS"
 msgstr ""
 
 #. !/flag:cqm_occup_llc
-#: modules/devices/x86/x86_data.c:246
+#: modules/devices/x86/x86_data.c:246 data/cpuflags.json:175
 msgctxt "x86-flag"
 msgid "LLC occupancy monitoring"
 msgstr ""
 
 #. !/flag:cqm_mbm_total
-#: modules/devices/x86/x86_data.c:247
+#: modules/devices/x86/x86_data.c:247 data/cpuflags.json:176
 msgctxt "x86-flag"
 msgid "LLC total MBM monitoring"
 msgstr ""
 
 #. !/flag:cqm_mbm_local
-#: modules/devices/x86/x86_data.c:248
+#: modules/devices/x86/x86_data.c:248 data/cpuflags.json:177
 msgctxt "x86-flag"
 msgid "LLC local MBM monitoring"
 msgstr ""
@@ -6033,13 +6037,13 @@ msgid "AC for split lock"
 msgstr ""
 
 #. !/flag:clzero
-#: modules/devices/x86/x86_data.c:251
+#: modules/devices/x86/x86_data.c:251 data/cpuflags.json:178
 msgctxt "x86-flag"
 msgid "CLZERO instruction"
 msgstr ""
 
 #. !/flag:irperf
-#: modules/devices/x86/x86_data.c:252
+#: modules/devices/x86/x86_data.c:252 data/cpuflags.json:179
 msgctxt "x86-flag"
 msgid "instructions retired performance counter"
 msgstr ""
@@ -6057,127 +6061,127 @@ msgid "WBNOINVD instruction"
 msgstr ""
 
 #. !/flag:dtherm
-#: modules/devices/x86/x86_data.c:256
+#: modules/devices/x86/x86_data.c:256 data/cpuflags.json:180
 msgctxt "x86-flag"
 msgid "digital thermal sensor"
 msgstr ""
 
 #. !/flag:ida
-#: modules/devices/x86/x86_data.c:257
+#: modules/devices/x86/x86_data.c:257 data/cpuflags.json:181
 msgctxt "x86-flag"
 msgid "Intel Dynamic Acceleration"
 msgstr ""
 
 #. !/flag:arat
-#: modules/devices/x86/x86_data.c:258
+#: modules/devices/x86/x86_data.c:258 data/cpuflags.json:182
 msgctxt "x86-flag"
 msgid "Always Running APIC Timer"
 msgstr ""
 
 #. !/flag:pln
-#: modules/devices/x86/x86_data.c:259
+#: modules/devices/x86/x86_data.c:259 data/cpuflags.json:183
 msgctxt "x86-flag"
 msgid "Intel Power Limit Notification"
 msgstr ""
 
 #. !/flag:pts
-#: modules/devices/x86/x86_data.c:260
+#: modules/devices/x86/x86_data.c:260 data/cpuflags.json:184
 msgctxt "x86-flag"
 msgid "Intel Package Thermal Status"
 msgstr ""
 
 #. !/flag:hwp
-#: modules/devices/x86/x86_data.c:261
+#: modules/devices/x86/x86_data.c:261 data/cpuflags.json:185
 msgctxt "x86-flag"
 msgid "Intel Hardware P-states"
 msgstr ""
 
 #. !/flag:hwp_notify
-#: modules/devices/x86/x86_data.c:262
+#: modules/devices/x86/x86_data.c:262 data/cpuflags.json:186
 msgctxt "x86-flag"
 msgid "HWP notification"
 msgstr ""
 
 #. !/flag:hwp_act_window
-#: modules/devices/x86/x86_data.c:263
+#: modules/devices/x86/x86_data.c:263 data/cpuflags.json:187
 msgctxt "x86-flag"
 msgid "HWP Activity Window"
 msgstr ""
 
 #. !/flag:hwp_epp
-#: modules/devices/x86/x86_data.c:264
+#: modules/devices/x86/x86_data.c:264 data/cpuflags.json:188
 msgctxt "x86-flag"
 msgid "HWP Energy Performance Preference"
 msgstr ""
 
 #. !/flag:hwp_pkg_req
-#: modules/devices/x86/x86_data.c:265
+#: modules/devices/x86/x86_data.c:265 data/cpuflags.json:189
 msgctxt "x86-flag"
 msgid "HWP package-level request"
 msgstr ""
 
 #. !/flag:npt
-#: modules/devices/x86/x86_data.c:267
+#: modules/devices/x86/x86_data.c:267 data/cpuflags.json:190
 msgctxt "x86-flag"
 msgid "AMD Nested Page Table support"
 msgstr ""
 
 #. !/flag:lbrv
-#: modules/devices/x86/x86_data.c:268
+#: modules/devices/x86/x86_data.c:268 data/cpuflags.json:191
 msgctxt "x86-flag"
 msgid "AMD LBR Virtualization support"
 msgstr ""
 
 #. !/flag:svm_lock
-#: modules/devices/x86/x86_data.c:269
+#: modules/devices/x86/x86_data.c:269 data/cpuflags.json:192
 msgctxt "x86-flag"
 msgid "AMD SVM locking MSR"
 msgstr ""
 
 #. !/flag:nrip_save
-#: modules/devices/x86/x86_data.c:270
+#: modules/devices/x86/x86_data.c:270 data/cpuflags.json:193
 msgctxt "x86-flag"
 msgid "AMD SVM next_rip save"
 msgstr ""
 
 #. !/flag:tsc_scale
-#: modules/devices/x86/x86_data.c:271
+#: modules/devices/x86/x86_data.c:271 data/cpuflags.json:194
 msgctxt "x86-flag"
 msgid "AMD TSC scaling support"
 msgstr ""
 
 #. !/flag:vmcb_clean
-#: modules/devices/x86/x86_data.c:272
+#: modules/devices/x86/x86_data.c:272 data/cpuflags.json:195
 msgctxt "x86-flag"
 msgid "AMD VMCB clean bits support"
 msgstr ""
 
 #. !/flag:flushbyasid
-#: modules/devices/x86/x86_data.c:273
+#: modules/devices/x86/x86_data.c:273 data/cpuflags.json:196
 msgctxt "x86-flag"
 msgid "AMD flush-by-ASID support"
 msgstr ""
 
 #. !/flag:decodeassists
-#: modules/devices/x86/x86_data.c:274
+#: modules/devices/x86/x86_data.c:274 data/cpuflags.json:197
 msgctxt "x86-flag"
 msgid "AMD Decode Assists support"
 msgstr ""
 
 #. !/flag:pausefilter
-#: modules/devices/x86/x86_data.c:275
+#: modules/devices/x86/x86_data.c:275 data/cpuflags.json:198
 msgctxt "x86-flag"
 msgid "AMD filtered pause intercept"
 msgstr ""
 
 #. !/flag:pfthreshold
-#: modules/devices/x86/x86_data.c:276
+#: modules/devices/x86/x86_data.c:276 data/cpuflags.json:199
 msgctxt "x86-flag"
 msgid "AMD pause filter threshold"
 msgstr ""
 
 #. !/flag:avic
-#: modules/devices/x86/x86_data.c:277
+#: modules/devices/x86/x86_data.c:277 data/cpuflags.json:200
 msgctxt "x86-flag"
 msgid "Virtual Interrupt Controller"
 msgstr ""
@@ -6201,13 +6205,13 @@ msgid "User Mode Instruction Protection"
 msgstr ""
 
 #. !/flag:pku
-#: modules/devices/x86/x86_data.c:282
+#: modules/devices/x86/x86_data.c:282 data/cpuflags.json:201
 msgctxt "x86-flag"
 msgid "Protection Keys for Userspace"
 msgstr ""
 
 #. !/flag:ospke
-#: modules/devices/x86/x86_data.c:283
+#: modules/devices/x86/x86_data.c:283 data/cpuflags.json:202
 msgctxt "x86-flag"
 msgid "OS Protection Keys Enable"
 msgstr ""
@@ -6267,19 +6271,19 @@ msgid "Software Guard Extensions Launch Control"
 msgstr ""
 
 #. !/flag:overflow_recov
-#: modules/devices/x86/x86_data.c:294
+#: modules/devices/x86/x86_data.c:294 data/cpuflags.json:203
 msgctxt "x86-flag"
 msgid "MCA overflow recovery support"
 msgstr ""
 
 #. !/flag:succor
-#: modules/devices/x86/x86_data.c:295
+#: modules/devices/x86/x86_data.c:295 data/cpuflags.json:204
 msgctxt "x86-flag"
 msgid "uncorrectable error containment and recovery"
 msgstr ""
 
 #. !/flag:smca
-#: modules/devices/x86/x86_data.c:296
+#: modules/devices/x86/x86_data.c:296 data/cpuflags.json:205
 msgctxt "x86-flag"
 msgid "Scalable MCA"
 msgstr ""
@@ -6291,25 +6295,25 @@ msgid "Fast Short Rep Mov"
 msgstr ""
 
 #. !/bug:f00f
-#: modules/devices/x86/x86_data.c:301
+#: modules/devices/x86/x86_data.c:301 data/cpuflags.json:206
 msgctxt "x86-flag"
 msgid "Intel F00F bug"
 msgstr ""
 
 #. !/bug:fdiv
-#: modules/devices/x86/x86_data.c:302
+#: modules/devices/x86/x86_data.c:302 data/cpuflags.json:207
 msgctxt "x86-flag"
 msgid "FPU FDIV"
 msgstr ""
 
 #. !/bug:coma
-#: modules/devices/x86/x86_data.c:303
+#: modules/devices/x86/x86_data.c:303 data/cpuflags.json:208
 msgctxt "x86-flag"
 msgid "Cyrix 6x86 coma"
 msgstr ""
 
 #. !/bug:tlb_mmatch
-#: modules/devices/x86/x86_data.c:304
+#: modules/devices/x86/x86_data.c:304 data/cpuflags.json:209
 msgctxt "x86-flag"
 msgid "AMD Erratum 383"
 msgstr ""
@@ -6317,85 +6321,87 @@ msgstr ""
 #. !/bug:apic_c1e
 #. !/bug:amd_e400
 #: modules/devices/x86/x86_data.c:305 modules/devices/x86/x86_data.c:314
+#: data/cpuflags.json:210 data/cpuflags.json:219
 msgctxt "x86-flag"
 msgid "AMD Erratum 400"
 msgstr ""
 
 #. !/bug:11ap
-#: modules/devices/x86/x86_data.c:306
+#: modules/devices/x86/x86_data.c:306 data/cpuflags.json:211
 msgctxt "x86-flag"
 msgid "Bad local APIC aka 11AP"
 msgstr ""
 
 #. !/bug:fxsave_leak
-#: modules/devices/x86/x86_data.c:307
+#: modules/devices/x86/x86_data.c:307 data/cpuflags.json:212
 msgctxt "x86-flag"
 msgid "FXSAVE leaks FOP/FIP/FOP"
 msgstr ""
 
 #. !/bug:clflush_monitor
-#: modules/devices/x86/x86_data.c:308
+#: modules/devices/x86/x86_data.c:308 data/cpuflags.json:213
 msgctxt "x86-flag"
 msgid "AAI65, CLFLUSH required before MONITOR"
 msgstr ""
 
 #. !/bug:sysret_ss_attrs
-#: modules/devices/x86/x86_data.c:309
+#: modules/devices/x86/x86_data.c:309 data/cpuflags.json:214
 msgctxt "x86-flag"
 msgid "SYSRET doesn't fix up SS attrs"
 msgstr ""
 
 #. !/bug:espfix
-#: modules/devices/x86/x86_data.c:310
+#: modules/devices/x86/x86_data.c:310 data/cpuflags.json:215
 msgctxt "x86-flag"
 msgid "IRET to 16-bit SS corrupts ESP/RSP high bits"
 msgstr ""
 
 #. !/bug:null_seg
-#: modules/devices/x86/x86_data.c:311
+#: modules/devices/x86/x86_data.c:311 data/cpuflags.json:216
 msgctxt "x86-flag"
 msgid "Nulling a selector preserves the base"
 msgstr ""
 
 #. !/bug:swapgs_fence
-#: modules/devices/x86/x86_data.c:312
+#: modules/devices/x86/x86_data.c:312 data/cpuflags.json:217
 msgctxt "x86-flag"
 msgid "SWAPGS without input dep on GS"
 msgstr ""
 
 #. !/bug:monitor
-#: modules/devices/x86/x86_data.c:313
+#: modules/devices/x86/x86_data.c:313 data/cpuflags.json:218
 msgctxt "x86-flag"
 msgid "IPI required to wake up remote CPU"
 msgstr ""
 
 #. !/bug:cpu_insecure & bug:cpu_meltdown
 #: modules/devices/x86/x86_data.c:315 modules/devices/x86/x86_data.c:316
+#: data/cpuflags.json:220 data/cpuflags.json:221
 msgctxt "x86-flag"
 msgid ""
 "CPU is affected by meltdown attack and needs kernel page table isolation"
 msgstr ""
 
 #. !/bug:spectre_v1
-#: modules/devices/x86/x86_data.c:317
+#: modules/devices/x86/x86_data.c:317 data/cpuflags.json:222
 msgctxt "x86-flag"
 msgid "CPU is affected by Spectre variant 1 attack with conditional branches"
 msgstr ""
 
 #. !/bug:spectre_v2
-#: modules/devices/x86/x86_data.c:318
+#: modules/devices/x86/x86_data.c:318 data/cpuflags.json:223
 msgctxt "x86-flag"
 msgid "CPU is affected by Spectre variant 2 attack with indirect branches"
 msgstr ""
 
 #. !/bug:spec_store_bypass
-#: modules/devices/x86/x86_data.c:319
+#: modules/devices/x86/x86_data.c:319 data/cpuflags.json:224
 msgctxt "x86-flag"
 msgid "CPU is affected by speculative store bypass attack"
 msgstr ""
 
 #. !/bug:l1tf
-#: modules/devices/x86/x86_data.c:320
+#: modules/devices/x86/x86_data.c:320 data/cpuflags.json:225
 msgctxt "x86-flag"
 msgid "CPU is affected by L1 Terminal Fault"
 msgstr ""
@@ -6503,73 +6509,73 @@ msgid "CPU is affected by VMSCAPE attacks from guests"
 msgstr ""
 
 #. !/flag:pm:ts
-#: modules/devices/x86/x86_data.c:341
+#: modules/devices/x86/x86_data.c:341 data/cpuflags.json:226
 msgctxt "x86-flag"
 msgid "temperature sensor"
 msgstr ""
 
 #. !/flag:pm:fid
-#: modules/devices/x86/x86_data.c:342
+#: modules/devices/x86/x86_data.c:342 data/cpuflags.json:227
 msgctxt "x86-flag"
 msgid "frequency id control"
 msgstr ""
 
 #. !/flag:pm:vid
-#: modules/devices/x86/x86_data.c:343
+#: modules/devices/x86/x86_data.c:343 data/cpuflags.json:228
 msgctxt "x86-flag"
 msgid "voltage id control"
 msgstr ""
 
 #. !/flag:pm:ttp
-#: modules/devices/x86/x86_data.c:344
+#: modules/devices/x86/x86_data.c:344 data/cpuflags.json:229
 msgctxt "x86-flag"
 msgid "thermal trip"
 msgstr ""
 
 #. !/flag:pm:tm
-#: modules/devices/x86/x86_data.c:345
+#: modules/devices/x86/x86_data.c:345 data/cpuflags.json:230
 msgctxt "x86-flag"
 msgid "hardware thermal control"
 msgstr ""
 
 #. !/flag:pm:stc
-#: modules/devices/x86/x86_data.c:346
+#: modules/devices/x86/x86_data.c:346 data/cpuflags.json:231
 msgctxt "x86-flag"
 msgid "software thermal control"
 msgstr ""
 
 #. !/flag:pm:100mhzsteps
-#: modules/devices/x86/x86_data.c:347
+#: modules/devices/x86/x86_data.c:347 data/cpuflags.json:232
 msgctxt "x86-flag"
 msgid "100 MHz multiplier control"
 msgstr ""
 
 #. !/flag:pm:hwpstate
-#: modules/devices/x86/x86_data.c:348
+#: modules/devices/x86/x86_data.c:348 data/cpuflags.json:233
 msgctxt "x86-flag"
 msgid "hardware P-state control"
 msgstr ""
 
 #. !/flag:pm:cpb
-#: modules/devices/x86/x86_data.c:349
+#: modules/devices/x86/x86_data.c:349 data/cpuflags.json:234
 msgctxt "x86-flag"
 msgid "core performance boost"
 msgstr ""
 
 #. !/flag:pm:eff_freq_ro
-#: modules/devices/x86/x86_data.c:350
+#: modules/devices/x86/x86_data.c:350 data/cpuflags.json:235
 msgctxt "x86-flag"
 msgid "Readonly aperf/mperf"
 msgstr ""
 
 #. !/flag:pm:proc_feedback
-#: modules/devices/x86/x86_data.c:351
+#: modules/devices/x86/x86_data.c:351 data/cpuflags.json:236
 msgctxt "x86-flag"
 msgid "processor feedback interface"
 msgstr ""
 
 #. !/flag:pm:acc_power
-#: modules/devices/x86/x86_data.c:352
+#: modules/devices/x86/x86_data.c:352 data/cpuflags.json:237
 msgctxt "x86-flag"
 msgid "accumulated power mechanism"
 msgstr ""
@@ -6603,7 +6609,7 @@ msgid "Shared Directories"
 msgstr ""
 
 #: modules/network.c:483 modules/network.c:505 modules/network.c:536
-#: modules/network/net.c:496
+#: modules/network/net.c:498
 msgid "IP Address"
 msgstr ""
 
@@ -6655,7 +6661,7 @@ msgstr ""
 msgid "Destination/Gateway"
 msgstr ""
 
-#: modules/network.c:553 modules/network/net.c:497
+#: modules/network.c:553 modules/network/net.c:499
 msgid "Mask"
 msgstr ""
 
@@ -6698,211 +6704,743 @@ msgctxt "wi-op-mode"
 msgid "(Unknown)"
 msgstr ""
 
-#: modules/network/net.c:269 modules/network/net.c:289
-#: modules/network/net.c:297
+#: modules/network/net.c:271 modules/network/net.c:291
+#: modules/network/net.c:299
 msgctxt "net-if-type"
 msgid "Ethernet"
 msgstr ""
 
-#: modules/network/net.c:270
+#: modules/network/net.c:272
 msgctxt "net-if-type"
 msgid "Loopback"
 msgstr ""
 
-#: modules/network/net.c:271
+#: modules/network/net.c:273
 msgctxt "net-if-type"
 msgid "Point-to-Point"
 msgstr ""
 
-#: modules/network/net.c:272 modules/network/net.c:273
 #: modules/network/net.c:274 modules/network/net.c:275
-#: modules/network/net.c:299
+#: modules/network/net.c:276 modules/network/net.c:277
+#: modules/network/net.c:301
 msgctxt "net-if-type"
 msgid "Wireless"
 msgstr ""
 
-#: modules/network/net.c:276
+#: modules/network/net.c:278
 msgctxt "net-if-type"
 msgid "Virtual Point-to-Point (TUN)"
 msgstr ""
 
-#: modules/network/net.c:277
+#: modules/network/net.c:279
 msgctxt "net-if-type"
 msgid "Ethernet (TAP)"
 msgstr ""
 
-#: modules/network/net.c:278
+#: modules/network/net.c:280
 msgctxt "net-if-type"
 msgid "Parallel Line Internet Protocol"
 msgstr ""
 
-#: modules/network/net.c:279
+#: modules/network/net.c:281
 msgctxt "net-if-type"
 msgid "Infrared"
 msgstr ""
 
-#: modules/network/net.c:280 modules/network/net.c:298
+#: modules/network/net.c:282 modules/network/net.c:300
 msgctxt "net-if-type"
 msgid "Serial Line Internet Protocol"
 msgstr ""
 
-#: modules/network/net.c:281
+#: modules/network/net.c:283
 msgctxt "net-if-type"
 msgid "Integrated Services Digital Network"
 msgstr ""
 
-#: modules/network/net.c:282
+#: modules/network/net.c:284
 msgctxt "net-if-type"
 msgid "IPv6-over-IPv4 Tunnel"
 msgstr ""
 
-#: modules/network/net.c:283
+#: modules/network/net.c:285
 msgctxt "net-if-type"
 msgid "VMWare Virtual Network Interface (NAT)"
 msgstr ""
 
-#: modules/network/net.c:284
+#: modules/network/net.c:286
 msgctxt "net-if-type"
 msgid "VMWare Virtual Network Interface"
 msgstr ""
 
-#: modules/network/net.c:285
+#: modules/network/net.c:287
 msgctxt "net-if-type"
 msgid "Personal Area Network (PAN)"
 msgstr ""
 
-#: modules/network/net.c:286
+#: modules/network/net.c:288
 msgctxt "net-if-type"
 msgid "Bluetooth"
 msgstr ""
 
-#: modules/network/net.c:287
+#: modules/network/net.c:289
 msgctxt "net-if-type"
 msgid "Bridge Interface"
 msgstr ""
 
-#: modules/network/net.c:288
+#: modules/network/net.c:290
 msgctxt "net-if-type"
 msgid "Hamachi Virtual Personal Network"
 msgstr ""
 
-#: modules/network/net.c:290
+#: modules/network/net.c:292
 msgctxt "net-if-type"
 msgid "Intermediate Functional Block"
 msgstr ""
 
-#: modules/network/net.c:291
+#: modules/network/net.c:293
 msgctxt "net-if-type"
 msgid "GRE Network Tunnel"
 msgstr ""
 
-#: modules/network/net.c:292
+#: modules/network/net.c:294
 msgctxt "net-if-type"
 msgid "Mesh Network"
 msgstr ""
 
-#: modules/network/net.c:293
+#: modules/network/net.c:295
 msgctxt "net-if-type"
 msgid "Wireless Master Interface"
 msgstr ""
 
-#: modules/network/net.c:294
+#: modules/network/net.c:296
 msgctxt "net-if-type"
 msgid "VirtualBox Virtual Network Interface"
 msgstr ""
 
-#: modules/network/net.c:300
+#: modules/network/net.c:302
 msgctxt "net-if-type"
 msgid "Wireless (WAN)"
 msgstr ""
 
-#: modules/network/net.c:302
+#: modules/network/net.c:304
 msgctxt "net-if-type"
 msgid "(Unknown)"
 msgstr ""
 
-#: modules/network/net.c:365 modules/network/net.c:375
+#: modules/network/net.c:367 modules/network/net.c:377
 msgid "Network Interfaces"
 msgstr ""
 
-#: modules/network/net.c:365
+#: modules/network/net.c:367
 msgid "None Found"
 msgstr ""
 
-#: modules/network/net.c:432
+#: modules/network/net.c:434
 msgid "Network Adapter Properties"
 msgstr ""
 
-#: modules/network/net.c:433
+#: modules/network/net.c:435
 msgid "Interface Type"
 msgstr ""
 
-#: modules/network/net.c:434
+#: modules/network/net.c:436
 msgid "Hardware Address (MAC)"
 msgstr ""
 
-#: modules/network/net.c:438
+#: modules/network/net.c:440
 msgid "MTU"
 msgstr ""
 
-#: modules/network/net.c:440
+#: modules/network/net.c:442
 msgid "Transfer Details"
 msgstr ""
 
-#: modules/network/net.c:441
+#: modules/network/net.c:443
 msgid "Bytes Received"
 msgstr ""
 
-#: modules/network/net.c:442
+#: modules/network/net.c:444
 msgid "Bytes Sent"
 msgstr ""
 
-#: modules/network/net.c:459 modules/network/net.c:481
-#: modules/network/net.c:482
+#: modules/network/net.c:461 modules/network/net.c:483
+#: modules/network/net.c:484
 msgid "dBm"
 msgstr ""
 
-#: modules/network/net.c:459
+#: modules/network/net.c:461
 msgid "mW"
 msgstr ""
 
-#: modules/network/net.c:473
+#: modules/network/net.c:475
 msgid "Wireless Properties"
 msgstr ""
 
-#: modules/network/net.c:474
+#: modules/network/net.c:476
 msgid "Network Name (SSID)"
 msgstr ""
 
-#: modules/network/net.c:475
+#: modules/network/net.c:477
 msgid "Bit Rate"
 msgstr ""
 
-#: modules/network/net.c:476
+#: modules/network/net.c:478
 msgid "Transmission Power"
 msgstr ""
 
-#: modules/network/net.c:479
+#: modules/network/net.c:481
 msgid "Link Quality"
 msgstr ""
 
-#: modules/network/net.c:480
+#: modules/network/net.c:482
 msgid "Signal / Noise"
 msgstr ""
 
-#: modules/network/net.c:495
+#: modules/network/net.c:497
 msgid "Internet Protocol (IPv4)"
 msgstr ""
 
-#: modules/network/net.c:496 modules/network/net.c:497
-#: modules/network/net.c:499
+#: modules/network/net.c:498 modules/network/net.c:499
+#: modules/network/net.c:501
 msgid "(Not set)"
 msgstr ""
 
-#: modules/network/net.c:498
+#: modules/network/net.c:500
 msgid "Broadcast Address"
 msgstr ""
 
 #: includes/spd-decode.h:28
 msgid "RAM"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1010
+#: deps/sysobj_early/src/util_edid.c:1021
+msgid "VESA EDID"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1011
+msgid "VESA E-EDID"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1012
+msgid "EIA/CEA-861"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1013
+msgid "VESA DisplayID"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1014
+msgid "VESA DisplayID 2.0"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1016
+#: deps/sysobj_early/src/util_edid.c:1031
+#: deps/sysobj_early/src/util_edid.c:1043
+#: deps/sysobj_early/src/util_edid.c:1060
+msgid "unknown"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1022
+msgid "VESA EDID ETB"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1023
+msgid "VESA EDID STD"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1024
+msgid "VESA EDID DTD"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1025
+msgid "EIA/CEA-861 DTD"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1026
+msgid "EIA/CEA-861 SVD"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1027
+msgid "DisplayID Type I"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1028
+msgid "DisplayID Type VI"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1029
+msgid "DisplayID Type VII"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1036
+msgid "undefined"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1037
+#: deps/sysobj_early/src/util_edid.c:1049
+msgid "DVI"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1038
+msgid "HDMIa"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1039
+msgid "HDMIb"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1040
+msgid "MDDI"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1041
+msgid "DisplayPort"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1050
+msgid "DVI - Single Link"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1051
+msgid "DVI - Dual Link (Hi-Resolution)"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1052
+msgid "DVI - Dual Link (Hi-Color)"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1053
+msgid "DVI for Consumer Electronics"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1054
+msgid "PnD"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1055
+msgid "DFP"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1056
+msgid "OpenLDI - Single Link"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1057
+msgid "OpenLDI - Dual Link"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1058
+msgid "OpenLDI for Consumer Electronics"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1065
+msgid "reserved"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1066
+msgid "LPCM"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1067
+msgid "AC-3"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1068
+msgid "MPEG1 (layers 1 and 2)"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1069
+msgid "MPEG1 layer 3"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1070
+msgid "MPEG2"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1071
+msgid "AAC"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1072
+msgid "DTS"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1073
+msgid "ATRAC"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1074
+msgid "DSD"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1075
+msgid "DD+"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1076
+msgid "DTS-HD"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1077
+msgid "MLP/Dolby TrueHD"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1078
+msgid "DST Audio"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1079
+msgid "WMA Pro"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1081
+#: deps/sysobj_early/src/util_edid.c:1095
+#: deps/sysobj_early/src/util_edid.c:1136
+msgid "unknown type"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1087
+msgid "audio"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1089
+msgid "video"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1091
+msgid "vendor specific"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1093
+msgid "speaker allocation"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1101
+msgid "Product Identification (1.x)"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1102
+msgid "Display Parameters (1.x)"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1103
+msgid "Color Characteristics (1.x)"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1104
+msgid "Type I Timing - Detailed (1.x)"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1105
+msgid "Type II Timing - Detailed (1.x)"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1106
+msgid "Type III Timing - Short (1.x)"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1107
+msgid "Type IV Timing - DMT ID Code (1.x)"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1108
+msgid "VESA Timing Standard (1.x)"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1109
+msgid "CEA Timing Standard (1.x)"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1110
+msgid "Video Timing Range (1.x)"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1111
+msgid "Product Serial Number (1.x)"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1112
+msgid "General Purpose ASCII String (1.x)"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1113
+msgid "Display Device Data (1.x)"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1114
+msgid "Interface Power Sequencing (1.x)"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1115
+msgid "Transfer Characteristics (1.x)"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1116
+msgid "Display Interface Data (1.x)"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1117
+msgid "Stereo Display Interface (1.x)"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1118
+msgid "Type V Timing - Short (1.x)"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1119
+msgid "Tiled Display Topology (1.x)"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1120
+msgid "Type VI Timing - Detailed (1.x)"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1121
+msgid "Vendor specific (1.x)"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1123
+msgid "Product Identification"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1124
+msgid "Display Parameters"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1125
+msgid "Type VII - Detailed Timing"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1126
+msgid "Type VIII - Enumerated Timing Code"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1127
+msgid "Type IX - Formula-based Timing"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1128
+msgid "Dynamic Video Timing Range Limits"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1129
+msgid "Display Interface Features"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1130
+msgid "Stereo Display Interface"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1131
+msgid "Tiled Display Topology"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1132
+msgid "ContainerID"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1133
+msgid "Vendor specific"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1134
+msgid "CTA DisplayID"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1142
+msgid "timing extension"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1144
+msgid "EIA/CEA-861 extension (CEA-EXT)"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1146
+msgid "Video Timing Block extension (VTB-EXT)"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1148
+msgid "EDID 2.0 extension"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1150
+msgid "Display Information extension (DI-EXT)"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1152
+msgid "Localized String extension (LS-EXT)"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1154
+msgid "Digital Packet Video Link extension (DPVL-EXT)"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1156
+msgid "DisplayID"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1160
+msgid "display transfer characteristics data block"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1162
+msgid "extension block map"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1164
+msgid "manufacturer-defined extension/display device data block"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1166
+msgid "unknown block type"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1172
+msgid "display serial number"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1174
+msgid "unspecified text"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1176
+msgid "display range limits"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1178
+msgid "display name"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1180
+msgid "additional white point"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1182
+msgid "additional standard timing identifiers"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1184
+msgid "Display Color Management"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1186
+msgid "CVT 3-byte timing codes"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1188
+msgid "additional standard timing"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1190
+msgid "dummy"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1193
+msgid "manufacturer reserved descriptor"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1194
+msgid "detailed timing descriptor"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1207
+msgid "-bit"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1223
+msgid "kbps"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1242
+msgid "Front left and right"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1243
+msgid "Low-frequency effects"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1244
+msgid "Front center"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1245
+msgid "Rear left and right"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1246
+msgid "Rear center"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1356
+#: deps/sysobj_early/src/util_edid.c:1372
+msgid "Hz"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1359
+#: deps/sysobj_early/src/util_edid.c:1373
+msgid "cm"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1387
+#, c-format
+msgid "model year %d"
+msgstr ""
+
+#: deps/sysobj_early/src/util_edid.c:1389
+#, c-format
+msgid "week %d of %d"
+msgstr ""
+
+#: data/cpuflags.json:68
+msgctxt "x86-flag"
+msgid "SSE-3 (Prescott New Instructions)"
+msgstr ""
+
+#: data/cpuflags.json:110
+msgctxt "x86-flag"
+msgid "Secure virtual machine: AMD-V"
+msgstr ""
+
+#: data/cpuflags.json:115
+msgctxt "x86-flag"
+msgid ""
+"indicates if a general-protection exception (#GP) is generated when some "
+"legacy SSE instructions operate on unaligned data. Also depends on CR0 and "
+"Alignment Checking bit"
+msgstr ""
+
+#: data/cpuflags.json:238
+msgctxt "x86-flag"
+msgid "CPUID instruction"
+msgstr ""
+
+#: data/cpuflags.json:239
+msgctxt "x86-flag"
+msgid "AES instructions"
+msgstr ""
+
+#: data/cpuflags.json:242
+msgctxt "x86-flag"
+msgid "Indirect Branch Predictor Barrier"
+msgstr ""
+
+#: data/cpuflags.json:243
+msgctxt "x86-flag"
+msgid "Single Thread Indirect Branch Predictor"
+msgstr ""
+
+#: data/cpuflags.json:244
+msgctxt "x86-flag"
+msgid "Enhanced Indirect Branch Restructed Speculation"
+msgstr ""
+
+#: data/cpuflags.json:246
+msgctxt "x86-flag"
+msgid "Microarchitectural Data Sampling mitigation"
+msgstr ""
+
+#: data/cpuflags.json:247
+msgctxt "x86-flag"
+msgid "Unconditional L1D flushing"
 msgstr ""

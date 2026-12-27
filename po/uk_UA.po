@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-19 16:15+0200\n"
+"POT-Creation-Date: 2026-12-27 10:59+0100\n"
 "PO-Revision-Date: 2026-03-09 17:50+0200\n"
 "Last-Translator: Sergiy Golovko <cappelikan@gmail.com>\n"
 "Language-Team: \n"
@@ -766,99 +766,50 @@ msgstr "_Синхронізувати"
 msgid "Synchronizing: %s"
 msgstr "Синхронізація: %s"
 
-msgid "CPU Blowfish (Single-thread)"
-msgstr "ЦП Blowfish (однопотоковий)"
+msgid "This Machine"
+msgstr "Ця машина"
 
-msgid "CPU Blowfish (Multi-thread)"
-msgstr "ЦП Blowfish (багатопотоковий)"
+msgid "Results"
+msgstr "Результати"
 
-msgid "CPU Blowfish (Multi-core)"
-msgstr "ЦП Blowfish (багатоядерний)"
+msgid "GPU"
+msgstr "GPU"
 
-msgid "CPU Zlib"
-msgstr "ЦП Zlib"
+msgid "Storage"
+msgstr "Зберігання"
 
-msgid "CPU CryptoHash"
-msgstr "CPU CryptoHash"
+msgid "CPU Config"
+msgstr "Конфігурація процесора"
 
-msgid "CPU Fibonacci"
-msgstr "ЦП Фібоначчі"
+msgid "CPU"
+msgstr "ЦП"
 
-msgid "CPU N-Queens"
-msgstr "CPU N-Queens"
+#, c-format
+msgid "Benchmarking: <b>%s</b>."
+msgstr "Порівняльний аналіз: <b>%s</b>."
 
-msgid "FPU FFT"
-msgstr "FPU FFT"
+#, c-format
+msgid "Benchmarking: %s"
+msgstr "Порівняльний аналіз: %s"
 
-msgid "FPU Raytracing (Single-thread)"
-msgstr "FPU трасування променів (однопотоковий)"
-
-msgid "Internal Network Speed"
-msgstr "Внутрішня швидкість мережі"
-
-msgid "SysBench CPU (Single-thread)"
-msgstr "ЦП SysBench (однопотоковий)"
-
-msgid "SysBench CPU (Multi-thread)"
-msgstr "ЦП SysBench (багатопотоковий)"
-
-msgid "SysBench CPU (Four threads)"
-msgstr "ЦП SysBench (чотири потоки)"
-
-msgid "SysBench Memory (Single-thread)"
-msgstr "Пам'ять SysBench (однопотокова)"
-
-msgid "SysBench Memory (Two threads)"
-msgstr "SysBench Memory (два потоки)"
-
-msgid "SysBench Memory (Quad threads)"
-msgstr "SysBench Memory (чотири потоки)"
-
-msgid "SysBench Memory (Multi-thread)"
-msgstr "Пам'ять SysBench (багатопотокова)"
-
-msgid "GPU Drawing"
-msgstr "Графічний процесор"
-
-msgid "GPU OpenGL Drawing"
-msgstr "Графічний процесор OpenGL"
-
-msgid "GPU OpenGL Drawing2"
-msgstr "GPU OpenGL Drawing2"
-
-msgid "GPU Vulkan Drawing"
-msgstr "Графічний процесор Vulkan"
-
-msgid "Storage R/W Speed"
-msgstr "Швидкість R/W зберігання"
-
-msgid "Cache/Memory"
-msgstr "Кеш/пам'ять"
-
-msgid "Results in events/second. Higher is better."
-msgstr "Результати в подіях/сек.Що вище, то краще."
-
-msgid "Results in MiB/second. Higher is better."
-msgstr "Результати в MiB/с.Що вище, то краще."
-
-msgid "Results in Gbits/s. Higher is better."
-msgstr "Результати в Гбіт/с.Що вище, то краще."
-
-msgid "Results in HIMarks. Higher is better."
-msgstr "Результати в HIMarks.Що вище, то краще."
+msgid "Stop"
+msgstr "СТІЙ"
 
 msgid ""
-"Results in HIMarks. Higher is better.\n"
-"Many Desktop Environments only uses software."
+"Please do not move your mouse\n"
+"or press any keys."
 msgstr ""
-"Результати в HIMarks.Що вище, то краще.\n"
-"Багато робочих середовищ використовують лише програмне забезпечення."
+"Будь ласка, не рухайте мишею\n"
+"або натисніть будь-яку клавішу."
 
-msgid "Results in MB/s. Higher is better."
-msgstr "Результати в МБ/с.Що вище, то краще."
+msgid "Benchmarks"
+msgstr "Еталонні показники"
 
-msgid "Results in FPS. Higher is better."
-msgstr "Результати в FPS.Що вище, то краще."
+msgid "Perform tasks and compare with other systems"
+msgstr "Виконуйте завдання та порівнюйте з іншими системами"
+
+msgid "Receive benchmark results"
+msgstr "Отримайте результати тестування"
 
 #. !/ Used for an unknown value. Having it in only one place cleans up the .po
 #. * line references
@@ -959,20 +910,11 @@ msgstr "Назва ЦП"
 msgid "CPU Description"
 msgstr "Опис ЦП"
 
-msgid "CPU Config"
-msgstr "Конфігурація процесора"
-
 msgid "Threads Available"
 msgstr "Threads Available"
 
-msgid "GPU"
-msgstr "GPU"
-
 msgid "OpenGL Renderer"
 msgstr "OpenGL Renderer"
-
-msgid "Storage"
-msgstr "Зберігання"
 
 msgid "Memory"
 msgstr "Пам'ять"
@@ -1001,47 +943,99 @@ msgstr "середина"
 msgid "cfg_val"
 msgstr "cfg_val"
 
-msgid "This Machine"
-msgstr "Ця машина"
+msgid "CPU Blowfish (Single-thread)"
+msgstr "ЦП Blowfish (однопотоковий)"
 
-msgid "Results"
-msgstr "Результати"
+msgid "CPU Blowfish (Multi-thread)"
+msgstr "ЦП Blowfish (багатопотоковий)"
 
-msgid "CPU"
-msgstr "ЦП"
+msgid "CPU Blowfish (Multi-core)"
+msgstr "ЦП Blowfish (багатоядерний)"
 
-#, c-format
-msgid "Benchmarking: <b>%s</b>."
-msgstr "Порівняльний аналіз: <b>%s</b>."
+msgid "CPU Zlib"
+msgstr "ЦП Zlib"
 
-#, c-format
-msgid "Benchmarking: %s"
-msgstr "Порівняльний аналіз: %s"
+msgid "CPU CryptoHash"
+msgstr "CPU CryptoHash"
 
-msgid "Stop"
-msgstr "СТІЙ"
+msgid "CPU Fibonacci"
+msgstr "ЦП Фібоначчі"
+
+msgid "CPU N-Queens"
+msgstr "CPU N-Queens"
+
+msgid "FPU FFT"
+msgstr "FPU FFT"
+
+msgid "FPU Raytracing (Single-thread)"
+msgstr "FPU трасування променів (однопотоковий)"
+
+msgid "Internal Network Speed"
+msgstr "Внутрішня швидкість мережі"
+
+msgid "SysBench CPU (Single-thread)"
+msgstr "ЦП SysBench (однопотоковий)"
+
+msgid "SysBench CPU (Multi-thread)"
+msgstr "ЦП SysBench (багатопотоковий)"
+
+msgid "SysBench CPU (Four threads)"
+msgstr "ЦП SysBench (чотири потоки)"
+
+msgid "SysBench Memory (Single-thread)"
+msgstr "Пам'ять SysBench (однопотокова)"
+
+msgid "SysBench Memory (Two threads)"
+msgstr "SysBench Memory (два потоки)"
+
+msgid "SysBench Memory (Quad threads)"
+msgstr "SysBench Memory (чотири потоки)"
+
+msgid "SysBench Memory (Multi-thread)"
+msgstr "Пам'ять SysBench (багатопотокова)"
+
+msgid "GPU Drawing"
+msgstr "Графічний процесор"
+
+msgid "GPU OpenGL Drawing"
+msgstr "Графічний процесор OpenGL"
+
+msgid "GPU OpenGL Drawing2"
+msgstr "GPU OpenGL Drawing2"
+
+msgid "GPU Vulkan Drawing"
+msgstr "Графічний процесор Vulkan"
+
+msgid "Storage R/W Speed"
+msgstr "Швидкість R/W зберігання"
+
+msgid "Cache/Memory"
+msgstr "Кеш/пам'ять"
+
+msgid "Results in events/second. Higher is better."
+msgstr "Результати в подіях/сек.Що вище, то краще."
+
+msgid "Results in MiB/second. Higher is better."
+msgstr "Результати в MiB/с.Що вище, то краще."
+
+msgid "Results in Gbits/s. Higher is better."
+msgstr "Результати в Гбіт/с.Що вище, то краще."
+
+msgid "Results in HIMarks. Higher is better."
+msgstr "Результати в HIMarks.Що вище, то краще."
 
 msgid ""
-"Please do not move your mouse\n"
-"or press any keys."
+"Results in HIMarks. Higher is better.\n"
+"Many Desktop Environments only uses software."
 msgstr ""
-"Будь ласка, не рухайте мишею\n"
-"або натисніть будь-яку клавішу."
+"Результати в HIMarks.Що вище, то краще.\n"
+"Багато робочих середовищ використовують лише програмне забезпечення."
 
-msgid "Benchmarks"
-msgstr "Еталонні показники"
+msgid "Results in MB/s. Higher is better."
+msgstr "Результати в МБ/с.Що вище, то краще."
 
-msgid "Perform tasks and compare with other systems"
-msgstr "Виконуйте завдання та порівнюйте з іншими системами"
-
-msgid "Receive benchmark results"
-msgstr "Отримайте результати тестування"
-
-msgid "Audio Devices"
-msgstr "Аудіопристрої"
-
-msgid "Audio Adapter"
-msgstr "Аудіоадаптер"
+msgid "Results in FPS. Higher is better."
+msgstr "Результати в FPS.Що вище, то краще."
 
 msgid "Summary"
 msgstr "Резюме"
@@ -1267,6 +1261,9 @@ msgstr "Адаптер дисплея"
 
 msgid "Session Display Server"
 msgstr "Сервер відображення сеансів"
+
+msgid "Audio Devices"
+msgstr "Аудіопристрої"
 
 msgid "Input Devices"
 msgstr "Пристрої введення"
@@ -1603,6 +1600,9 @@ msgid ""
 "Vulkan's <i><b>vulkaninfo</b></i> utility is required for Vulkan information."
 msgstr ""
 "Утиліта <i><b>vulkaninfo</b></i> Vulkan потрібна для інформації Vulkan."
+
+msgid "Audio Adapter"
+msgstr "Аудіоадаптер"
 
 msgid "Variable"
 msgstr "Змінна"
@@ -1999,8 +1999,115 @@ msgstr "Інформація про користувача"
 msgid "Default Shell"
 msgstr "Оболонка за замовчуванням"
 
+msgid "Graphics Processors"
+msgstr "Графічні процесори"
+
+msgid "Monitors"
+msgstr "Монітори"
+
+msgid "PCI Devices"
+msgstr "Пристрої PCI"
+
+msgid "USB Devices"
+msgstr "USB-пристрої"
+
+msgid "Firmware"
+msgstr "Прошивка"
+
+msgid "Battery"
+msgstr "Акумулятор"
+
+msgid "Sensors"
+msgstr "Датчики"
+
+msgid "System DMI"
+msgstr "Система DMI"
+
+msgid "Memory Devices"
+msgstr "Пристрої пам'яті"
+
+msgid "Device Tree"
+msgstr "Дерево пристроїв"
+
+msgid "Resources"
+msgstr "Ресурси"
+
+msgid "Released"
+msgstr "Випущено"
+
+msgid "Release Date"
+msgstr "Дата випуску"
+
+msgid "Distro and CPU Supported Profiles"
+msgstr "Підтримувані профілі дистрибутива та ЦП"
+
+msgid "WSL2"
+msgstr "WSL2"
+
+msgid "Sensor"
+msgstr "Датчик"
+
+msgid "Serial Number"
+msgstr "Серійний номер"
+
 msgid "Model"
 msgstr "Модель"
+
+msgid "Devices"
+msgstr "Пристрої"
+
+msgid "Update CPU database"
+msgstr "Оновіть базу даних процесорів"
+
+msgid "Update PCI ID listing"
+msgstr "Оновіть список PCI ID"
+
+msgid "Update USB ID listing"
+msgstr "Оновіть список ідентифікаторів USB"
+
+msgid "Update EDID vendor codes"
+msgstr "Оновіть коди постачальників EDID"
+
+msgid "Update IEEE OUI vendor codes"
+msgstr "Оновіть коди постачальників IEEE OUI"
+
+msgid "Update SD card manufacturer information"
+msgstr "Оновіть інформацію про виробника SD-карти"
+
+msgid "Update CPU flags database"
+msgstr "Оновлення бази даних прапорів ЦП"
+
+msgid "Gathers information about hardware devices"
+msgstr "Збирає інформацію про апаратні пристрої"
+
+msgid "A copy of <i><b>pci.ids</b></i> is not available on the system."
+msgstr "Копія <i><b>pci.ids</b></i> недоступна в системі."
+
+msgid "A full <i><b>pci.ids</b></i> is not available on the system."
+msgstr "Повний <i><b>pci.ids</b></i> недоступний у системі."
+
+msgid ""
+"Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2 "
+"--now (systemd distro)"
+msgstr ""
+"Переконайтеся, що службу hardinfo2 увімкнено+запущено: sudo systemctl enable "
+"hardinfo2 --now (дистрибутив systemd)"
+
+msgid ""
+"Add yourself to hardinfo2 group:\n"
+"sudo usermod -a -G hardinfo2 $USER\n"
+"Logout/Reboot for groups to be updated..."
+msgstr ""
+"Додайте себе до групи hardinfo2:\n"
+"sudo usermod -a -G hardinfo2 $ КОРИСТУВАЧ\n"
+"Вийти/перезавантажити групи для оновлення..."
+
+msgid ""
+"Any NVMe storage devices present are not listed.\n"
+"<b><i>udisks2</i></b> is required for NVMe devices."
+msgstr ""
+"Усі наявні пристрої зберігання NVMe не вказано.\n"
+"<b><i>udisks2</i></b> необхідний для пристроїв NVMe."
 
 msgid "Platform String"
 msgstr "Рядок платформи"
@@ -2364,7 +2471,23 @@ msgid ""
 "Manufacturer=%s\n"
 "Model Number=%s\n"
 "Serial Number=%s\n"
-msgstr "\n[Батарея: %s]\nСтан=%s\nЄмність=%s%% / %s\nСпоживання енергії батареєю=%.0f Вт\nЗалишок часу=%02dh %02dm\nСтан батареї=%.0f%%\nНомінальна повна енергія=%.3f Вт·год\nПоточна повна енергія=%.3f Вт·год\nНомінальна повна ємність=%.3f А·год\nПоточна повна ємність=%.3f А·год\nНомінальна напруга=%.3f В\nТип батареї=%s\nВиробник=%s\nНомер моделі=%s\nСерійний номер=%s\n"
+msgstr ""
+"\n"
+"[Батарея: %s]\n"
+"Стан=%s\n"
+"Ємність=%s%% / %s\n"
+"Споживання енергії батареєю=%.0f Вт\n"
+"Залишок часу=%02dh %02dm\n"
+"Стан батареї=%.0f%%\n"
+"Номінальна повна енергія=%.3f Вт·год\n"
+"Поточна повна енергія=%.3f Вт·год\n"
+"Номінальна повна ємність=%.3f А·год\n"
+"Поточна повна ємність=%.3f А·год\n"
+"Номінальна напруга=%.3f В\n"
+"Тип батареї=%s\n"
+"Виробник=%s\n"
+"Номер моделі=%s\n"
+"Серійний номер=%s\n"
 
 #, c-format
 msgid ""
@@ -2406,113 +2529,6 @@ msgid ""
 msgstr ""
 "[Без батарейок]\n"
 "No batteries found on this system=\n"
-
-msgid "Graphics Processors"
-msgstr "Графічні процесори"
-
-msgid "Monitors"
-msgstr "Монітори"
-
-msgid "PCI Devices"
-msgstr "Пристрої PCI"
-
-msgid "USB Devices"
-msgstr "USB-пристрої"
-
-msgid "Firmware"
-msgstr "Прошивка"
-
-msgid "Battery"
-msgstr "Акумулятор"
-
-msgid "Sensors"
-msgstr "Датчики"
-
-msgid "System DMI"
-msgstr "Система DMI"
-
-msgid "Memory Devices"
-msgstr "Пристрої пам'яті"
-
-msgid "Device Tree"
-msgstr "Дерево пристроїв"
-
-msgid "Resources"
-msgstr "Ресурси"
-
-msgid "Released"
-msgstr "Випущено"
-
-msgid "Release Date"
-msgstr "Дата випуску"
-
-msgid "Distro and CPU Supported Profiles"
-msgstr "Підтримувані профілі дистрибутива та ЦП"
-
-msgid "WSL2"
-msgstr "WSL2"
-
-msgid "Sensor"
-msgstr "Датчик"
-
-msgid "Serial Number"
-msgstr "Серійний номер"
-
-msgid "Devices"
-msgstr "Пристрої"
-
-msgid "Update CPU database"
-msgstr "Оновіть базу даних процесорів"
-
-msgid "Update PCI ID listing"
-msgstr "Оновіть список PCI ID"
-
-msgid "Update USB ID listing"
-msgstr "Оновіть список ідентифікаторів USB"
-
-msgid "Update EDID vendor codes"
-msgstr "Оновіть коди постачальників EDID"
-
-msgid "Update IEEE OUI vendor codes"
-msgstr "Оновіть коди постачальників IEEE OUI"
-
-msgid "Update SD card manufacturer information"
-msgstr "Оновіть інформацію про виробника SD-карти"
-
-msgid "Update CPU flags database"
-msgstr "Оновлення бази даних прапорів ЦП"
-
-msgid "Gathers information about hardware devices"
-msgstr "Збирає інформацію про апаратні пристрої"
-
-msgid "A copy of <i><b>pci.ids</b></i> is not available on the system."
-msgstr "Копія <i><b>pci.ids</b></i> недоступна в системі."
-
-msgid "A full <i><b>pci.ids</b></i> is not available on the system."
-msgstr "Повний <i><b>pci.ids</b></i> недоступний у системі."
-
-msgid ""
-"Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2 "
-"--now (systemd distro)"
-msgstr ""
-"Переконайтеся, що службу hardinfo2 увімкнено+запущено: sudo systemctl enable "
-"hardinfo2 --now (дистрибутив systemd)"
-
-msgid ""
-"Add yourself to hardinfo2 group:\n"
-"sudo usermod -a -G hardinfo2 $USER\n"
-"Logout/Reboot for groups to be updated..."
-msgstr ""
-"Додайте себе до групи hardinfo2:\n"
-"sudo usermod -a -G hardinfo2 $ КОРИСТУВАЧ\n"
-"Вийти/перезавантажити групи для оновлення..."
-
-msgid ""
-"Any NVMe storage devices present are not listed.\n"
-"<b><i>udisks2</i></b> is required for NVMe devices."
-msgstr ""
-"Усі наявні пристрої зберігання NVMe не вказано.\n"
-"<b><i>udisks2</i></b> необхідний для пристроїв NVMe."
 
 msgid "Compatible"
 msgstr "Сумісний"
@@ -5492,3 +5508,405 @@ msgstr "Трансляційна адреса"
 
 msgid "RAM"
 msgstr "ОЗУ"
+
+msgid "VESA EDID"
+msgstr "VESA EDID"
+
+msgid "VESA E-EDID"
+msgstr "VESA E-EDID"
+
+msgid "EIA/CEA-861"
+msgstr "EIA/CEA-861"
+
+msgid "VESA DisplayID"
+msgstr "VESA DisplayID"
+
+msgid "VESA DisplayID 2.0"
+msgstr "VESA DisplayID 2.0"
+
+msgid "unknown"
+msgstr "невідомо"
+
+msgid "VESA EDID ETB"
+msgstr "VESA EDID ETB"
+
+msgid "VESA EDID STD"
+msgstr "VESA EDID Стандарт"
+
+msgid "VESA EDID DTD"
+msgstr "VESA EDID DTD"
+
+msgid "EIA/CEA-861 DTD"
+msgstr "EIA/CEA-861 DTD"
+
+msgid "EIA/CEA-861 SVD"
+msgstr "EIA/CEA-861 SVD"
+
+msgid "DisplayID Type I"
+msgstr "Тип DisplayID I"
+
+msgid "DisplayID Type VI"
+msgstr "Тип VI DisplayID"
+
+msgid "DisplayID Type VII"
+msgstr "Тип VII DisplayID"
+
+msgid "undefined"
+msgstr "невизначено"
+
+msgid "DVI"
+msgstr "DVI"
+
+msgid "HDMIa"
+msgstr "HDMIa"
+
+msgid "HDMIb"
+msgstr "HDMIb"
+
+msgid "MDDI"
+msgstr "MDDI"
+
+msgid "DisplayPort"
+msgstr "DisplayPort"
+
+msgid "DVI - Single Link"
+msgstr "DVI – одноканальне з’єднання"
+
+msgid "DVI - Dual Link (Hi-Resolution)"
+msgstr "DVI – подвійний інтерфейс (висока роздільна здатність)"
+
+msgid "DVI - Dual Link (Hi-Color)"
+msgstr "DVI – подвійний канал (Hi-Color)"
+
+msgid "DVI for Consumer Electronics"
+msgstr "DVI для споживчої електроніки"
+
+msgid "PnD"
+msgstr "PnD"
+
+msgid "DFP"
+msgstr "DFP"
+
+msgid "OpenLDI - Single Link"
+msgstr "OpenLDI – єдине посилання"
+
+msgid "OpenLDI - Dual Link"
+msgstr "OpenLDI – подвійне з’єднання"
+
+msgid "OpenLDI for Consumer Electronics"
+msgstr "OpenLDI для споживчої електроніки"
+
+msgid "reserved"
+msgstr "зарезервовано"
+
+msgid "LPCM"
+msgstr "LPCM"
+
+msgid "AC-3"
+msgstr "AC-3"
+
+msgid "MPEG1 (layers 1 and 2)"
+msgstr "MPEG1 (шари 1 і 2)"
+
+msgid "MPEG1 layer 3"
+msgstr "MPEG1, шар 3"
+
+msgid "MPEG2"
+msgstr "MPEG2"
+
+msgid "AAC"
+msgstr "AAC"
+
+msgid "DTS"
+msgstr "DTS"
+
+msgid "ATRAC"
+msgstr "ATRAC"
+
+msgid "DSD"
+msgstr "DSD"
+
+msgid "DD+"
+msgstr "DD+"
+
+msgid "DTS-HD"
+msgstr "DTS-HD"
+
+msgid "MLP/Dolby TrueHD"
+msgstr "MLP/Dolby TrueHD"
+
+msgid "DST Audio"
+msgstr "DST Audio"
+
+msgid "WMA Pro"
+msgstr "WMA Pro"
+
+msgid "unknown type"
+msgstr "невідомий тип"
+
+msgid "audio"
+msgstr "аудіо"
+
+msgid "video"
+msgstr "відео"
+
+msgid "vendor specific"
+msgstr "специфічний для постачальника"
+
+msgid "speaker allocation"
+msgstr "розподіл доповідачів"
+
+msgid "Product Identification (1.x)"
+msgstr "Ідентифікація продукту (1.x)"
+
+msgid "Display Parameters (1.x)"
+msgstr "Параметри відображення (1.x)"
+
+msgid "Color Characteristics (1.x)"
+msgstr "Характеристики кольору (1.x)"
+
+msgid "Type I Timing - Detailed (1.x)"
+msgstr "Тип I – Детальний аналіз часу (1.x)"
+
+msgid "Type II Timing - Detailed (1.x)"
+msgstr "Тип II, точний час – детально (1.x)"
+
+msgid "Type III Timing - Short (1.x)"
+msgstr "Тип III, короткий час спрацювання (1.x)"
+
+msgid "Type IV Timing - DMT ID Code (1.x)"
+msgstr "Тип IV, часовий код - ідентифікаційний код DMT (1.x)"
+
+msgid "VESA Timing Standard (1.x)"
+msgstr "Стандарт синхронізації VESA (1.x)"
+
+msgid "CEA Timing Standard (1.x)"
+msgstr "Стандарт синхронізації CEA (1.x)"
+
+msgid "Video Timing Range (1.x)"
+msgstr "Діапазон синхронізації відео (1.x)"
+
+msgid "Product Serial Number (1.x)"
+msgstr "Серійний номер продукту (1.x)"
+
+msgid "General Purpose ASCII String (1.x)"
+msgstr "Універсальний ASCII-рядок (1.x)"
+
+msgid "Display Device Data (1.x)"
+msgstr "Відображення даних пристрою (1.x)"
+
+msgid "Interface Power Sequencing (1.x)"
+msgstr "Послідовність подачі живлення на інтерфейс (1.x)"
+
+msgid "Transfer Characteristics (1.x)"
+msgstr "Характеристики передачі (1.x)"
+
+msgid "Display Interface Data (1.x)"
+msgstr "Дані інтерфейсу відображення (1.x)"
+
+msgid "Stereo Display Interface (1.x)"
+msgstr "Інтерфейс стереодисплея (1.x)"
+
+msgid "Type V Timing - Short (1.x)"
+msgstr "Тип V, короткий час спрацювання (1.x)"
+
+msgid "Tiled Display Topology (1.x)"
+msgstr "Топологія багатокомпонентного дисплея (1.x)"
+
+msgid "Type VI Timing - Detailed (1.x)"
+msgstr "Тип VI, детальний опис часу синхронізації (1.x)"
+
+msgid "Vendor specific (1.x)"
+msgstr "Специфічно для певного постачальника (1.x)"
+
+msgid "Product Identification"
+msgstr "Ідентифікація продукту"
+
+msgid "Display Parameters"
+msgstr "Параметри відображення"
+
+msgid "Type VII - Detailed Timing"
+msgstr "Тип VII – Детальний графік"
+
+msgid "Type VIII - Enumerated Timing Code"
+msgstr "Тип VIII – Перелічуваний код синхронізації"
+
+msgid "Type IX - Formula-based Timing"
+msgstr "Тип IX – часовий інтервал, що визначається формулою"
+
+msgid "Dynamic Video Timing Range Limits"
+msgstr "Динамічні обмеження діапазону часу відео"
+
+msgid "Display Interface Features"
+msgstr "Характеристики інтерфейсу дисплея"
+
+msgid "Stereo Display Interface"
+msgstr "Інтерфейс стереоскопічного дисплея"
+
+msgid "Tiled Display Topology"
+msgstr "Топологія дисплея, що складається з окремих плиток"
+
+msgid "ContainerID"
+msgstr "Ідентифікатор контейнера"
+
+msgid "Vendor specific"
+msgstr "Специфічно для постачальника"
+
+msgid "CTA DisplayID"
+msgstr "Ідентифікатор відображення CTA"
+
+msgid "timing extension"
+msgstr "подовження часу"
+
+msgid "EIA/CEA-861 extension (CEA-EXT)"
+msgstr "Розширення EIA/CEA-861 (CEA-EXT)"
+
+msgid "Video Timing Block extension (VTB-EXT)"
+msgstr "Розширення блоку синхронізації відео (VTB-EXT)"
+
+msgid "EDID 2.0 extension"
+msgstr "Розширення EDID 2.0"
+
+msgid "Display Information extension (DI-EXT)"
+msgstr "Розширення для відображення інформації (DI-EXT)"
+
+msgid "Localized String extension (LS-EXT)"
+msgstr "Розширення для локалізованих рядків (LS-EXT)"
+
+msgid "Digital Packet Video Link extension (DPVL-EXT)"
+msgstr "Розширення для цифрового пакетного відеозв’язку (DPVL-EXT)"
+
+msgid "DisplayID"
+msgstr "Ідентифікатор дисплея"
+
+msgid "display transfer characteristics data block"
+msgstr "відобразити блок даних характеристик передачі"
+
+msgid "extension block map"
+msgstr "розширений блок-схема"
+
+msgid "manufacturer-defined extension/display device data block"
+msgstr ""
+"блок даних, визначений виробником, для розширення/пристрою відображення"
+
+msgid "unknown block type"
+msgstr "невідомий тип блоку"
+
+msgid "display serial number"
+msgstr "відобразити серійний номер"
+
+msgid "unspecified text"
+msgstr "невизначений текст"
+
+msgid "display range limits"
+msgstr "відображати межі діапазону"
+
+msgid "display name"
+msgstr "ім’я, що відображається"
+
+msgid "additional white point"
+msgstr "додаткова біла точка"
+
+msgid "additional standard timing identifiers"
+msgstr "додаткові стандартні ідентифікатори часу"
+
+msgid "Display Color Management"
+msgstr "Управління кольорами на екрані"
+
+msgid "CVT 3-byte timing codes"
+msgstr "Коди синхронізації CVT, що складаються з 3 байтів"
+
+msgid "additional standard timing"
+msgstr "додаткові стандартні часові параметри"
+
+msgid "dummy"
+msgstr "фіктивний"
+
+msgid "manufacturer reserved descriptor"
+msgstr "виробник залишає за собою право на зміну опису"
+
+msgid "detailed timing descriptor"
+msgstr "детальний опиc синхронізації"
+
+msgid "-bit"
+msgstr "-біт"
+
+msgid "kbps"
+msgstr "кбіт/с"
+
+msgid "Front left and right"
+msgstr "Лівий і правий передні"
+
+msgid "Low-frequency effects"
+msgstr "Низкочастотні ефекти"
+
+msgid "Front center"
+msgstr "Передній центр"
+
+msgid "Rear left and right"
+msgstr "Задній лівий і правий"
+
+msgid "Rear center"
+msgstr "Задній центральний"
+
+msgid "Hz"
+msgstr "Гц"
+
+msgid "cm"
+msgstr "см"
+
+#, c-format
+msgid "model year %d"
+msgstr "рік випуску %d"
+
+#, c-format
+msgid "week %d of %d"
+msgstr "тиждень %d з %d"
+
+msgctxt "x86-flag"
+msgid "SSE-3 (Prescott New Instructions)"
+msgstr "SSE-3 (Нові інструкції Prescott)"
+
+msgctxt "x86-flag"
+msgid "Secure virtual machine: AMD-V"
+msgstr "Захищена віртуальна машина: AMD-V"
+
+msgctxt "x86-flag"
+msgid ""
+"indicates if a general-protection exception (#GP) is generated when some "
+"legacy SSE instructions operate on unaligned data. Also depends on CR0 and "
+"Alignment Checking bit"
+msgstr ""
+"вказує, чи генерується загальне виключення захисту (#GP), коли деякі "
+"застарілі інструкції SSE працюють з невідсортованими даними. Також залежить "
+"від CR0 і біта перевірки вирівнювання"
+
+msgctxt "x86-flag"
+msgid "CPUID instruction"
+msgstr "Інструкція CPUID"
+
+msgctxt "x86-flag"
+msgid "AES instructions"
+msgstr "Інструкції AES"
+
+msgctxt "x86-flag"
+msgid "Indirect Branch Predictor Barrier"
+msgstr "Бар’єр для непрямого передбачувача переходів"
+
+msgctxt "x86-flag"
+msgid "Single Thread Indirect Branch Predictor"
+msgstr "Однопотоковий непрямий передбачувач переходів"
+
+msgctxt "x86-flag"
+msgid "Enhanced Indirect Branch Restructed Speculation"
+msgstr "Удосконалена непряма спекуляція щодо переструктурованих розгалужень"
+
+msgctxt "x86-flag"
+msgid "Microarchitectural Data Sampling mitigation"
+msgstr ""
+"Метод пом’якшення наслідків, що базується на вибірці даних на рівні "
+"мікроархітектури"
+
+msgctxt "x86-flag"
+msgid "Unconditional L1D flushing"
+msgstr "Безумовне очищення кешу L1D"

@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: hardinfo2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-19 16:15+0200\n"
+"POT-Creation-Date: 2026-12-27 10:59+0100\n"
 "PO-Revision-Date: 2025-04-22 14:27+0800\n"
 "Last-Translator: 秦凡东 <qinfandong@kylinos.cn>\n"
 "Language-Team: Chinese\n"
@@ -749,6 +749,172 @@ msgstr "同步（_S）"
 msgid "Synchronizing: %s"
 msgstr "同步中：%s"
 
+msgid "This Machine"
+msgstr "本机"
+
+msgid "Results"
+msgstr "结果"
+
+msgid "GPU"
+msgstr "GPU"
+
+msgid "Storage"
+msgstr "存储器"
+
+msgid "CPU Config"
+msgstr "CPU 配置"
+
+msgid "CPU"
+msgstr "CPU"
+
+#, c-format
+msgid "Benchmarking: <b>%s</b>."
+msgstr "基准测试：<b>%s</b>。"
+
+#, c-format
+msgid "Benchmarking: %s"
+msgstr "正在运行基准测试：%s"
+
+msgid "Stop"
+msgstr "停止"
+
+msgid ""
+"Please do not move your mouse\n"
+"or press any keys."
+msgstr "请不要移动鼠标或按任何键。"
+
+msgid "Benchmarks"
+msgstr "基准测试"
+
+msgid "Perform tasks and compare with other systems"
+msgstr "执行任务并和其他系统比较"
+
+msgid "Receive benchmark results"
+msgstr "接收基准测试结果"
+
+#. !/ Used for an unknown value. Having it in only one place cleans up the .po
+#. * line references
+msgid "(Unknown)"
+msgstr "（未知）"
+
+msgid "MHz"
+msgstr "MHz"
+
+#, c-format
+msgid "%d physical processor"
+msgid_plural "%d physical processors"
+msgstr[0] "%d 物理处理器"
+
+#, c-format
+msgid "%d core"
+msgid_plural "%d cores"
+msgstr[0] "%d 核心"
+
+#, c-format
+msgid "%d thread"
+msgid_plural "%d threads"
+msgstr[0] "%d 线程"
+
+#, c-format
+msgid "%d NUMA node"
+msgid_plural "%d NUMA nodes"
+msgstr[0] "%d NUMA 节点"
+
+#. !/NP procs; NC cores across NN nodes; NT threads
+#, c-format
+msgid "%s; %s across %s; %s"
+msgstr "%s; %s 跨 %s; %s"
+
+#. !/NP procs; NC cores; NT threads
+#, c-format
+msgid "%s; %s; %s"
+msgstr "%s; %s; %s"
+
+msgid "MiB"
+msgstr "MiB"
+
+msgid "kiB"
+msgstr "kiB"
+
+#, c-format
+msgid "%d-bit"
+msgstr "%d 位"
+
+msgid "Benchmark Result"
+msgstr "基准测试结果"
+
+msgid "Threads"
+msgstr "线程"
+
+msgid "Elapsed Time"
+msgstr "用时"
+
+msgid "seconds"
+msgstr "秒"
+
+msgid "Revision"
+msgstr "修订版本"
+
+msgid "Extra Information"
+msgstr "额外信息"
+
+msgid "Note"
+msgstr "注解"
+
+msgid ""
+"This result is from an old version of HardInfo. Results might not be "
+"comparable to current version. Some details are missing."
+msgstr ""
+"此结果来自旧版本的 HardInfo。结果可能与当前版本不可比较。某些细节缺失。"
+
+msgid "Machine"
+msgstr "机器"
+
+msgid "Board"
+msgstr "主板"
+
+msgid "Machine Type"
+msgstr "机器类型"
+
+msgid "CPU Name"
+msgstr "处理器名称"
+
+msgid "CPU Description"
+msgstr "处理器描述"
+
+msgid "Threads Available"
+msgstr "可用线程"
+
+msgid "OpenGL Renderer"
+msgstr "OpenGL 渲染器"
+
+msgid "Memory"
+msgstr "内存"
+
+msgid "Pointer Size"
+msgstr "指针大小"
+
+msgid "Result"
+msgstr "结果"
+
+msgid "Linux Kernel"
+msgstr "Linux 内核"
+
+msgid "Linux OS"
+msgstr "Linux 操作系统"
+
+msgid "Physical Memory"
+msgstr "物理内存"
+
+msgid "Handles"
+msgstr "句柄"
+
+msgid "mid"
+msgstr "机器 ID"
+
+msgid "cfg_val"
+msgstr "配置值"
+
 msgid "CPU Blowfish (Single-thread)"
 msgstr "CPU Blowfish 加解密（单线程）"
 
@@ -842,178 +1008,6 @@ msgstr "结果以“MB 每秒”为单位，越高越好。"
 
 msgid "Results in FPS. Higher is better."
 msgstr "结果以帧率为单位，越高越好。"
-
-#. !/ Used for an unknown value. Having it in only one place cleans up the .po
-#. * line references
-msgid "(Unknown)"
-msgstr "（未知）"
-
-msgid "MHz"
-msgstr "MHz"
-
-#, c-format
-msgid "%d physical processor"
-msgid_plural "%d physical processors"
-msgstr[0] "%d 物理处理器"
-
-#, c-format
-msgid "%d core"
-msgid_plural "%d cores"
-msgstr[0] "%d 核心"
-
-#, c-format
-msgid "%d thread"
-msgid_plural "%d threads"
-msgstr[0] "%d 线程"
-
-#, c-format
-msgid "%d NUMA node"
-msgid_plural "%d NUMA nodes"
-msgstr[0] "%d NUMA 节点"
-
-#. !/NP procs; NC cores across NN nodes; NT threads
-#, c-format
-msgid "%s; %s across %s; %s"
-msgstr "%s; %s 跨 %s; %s"
-
-#. !/NP procs; NC cores; NT threads
-#, c-format
-msgid "%s; %s; %s"
-msgstr "%s; %s; %s"
-
-msgid "MiB"
-msgstr "MiB"
-
-msgid "kiB"
-msgstr "kiB"
-
-#, c-format
-msgid "%d-bit"
-msgstr "%d 位"
-
-msgid "Benchmark Result"
-msgstr "基准测试结果"
-
-msgid "Threads"
-msgstr "线程"
-
-msgid "Elapsed Time"
-msgstr "用时"
-
-msgid "seconds"
-msgstr "秒"
-
-msgid "Revision"
-msgstr "修订版本"
-
-msgid "Extra Information"
-msgstr "额外信息"
-
-msgid "Note"
-msgstr "注解"
-
-msgid ""
-"This result is from an old version of HardInfo. Results might not be "
-"comparable to current version. Some details are missing."
-msgstr ""
-"此结果来自旧版本的 HardInfo。结果可能与当前版本不可比较。某些细节缺失。"
-
-msgid "Machine"
-msgstr "机器"
-
-msgid "Board"
-msgstr "主板"
-
-msgid "Machine Type"
-msgstr "机器类型"
-
-msgid "CPU Name"
-msgstr "处理器名称"
-
-msgid "CPU Description"
-msgstr "处理器描述"
-
-msgid "CPU Config"
-msgstr "CPU 配置"
-
-msgid "Threads Available"
-msgstr "可用线程"
-
-msgid "GPU"
-msgstr "GPU"
-
-msgid "OpenGL Renderer"
-msgstr "OpenGL 渲染器"
-
-msgid "Storage"
-msgstr "存储器"
-
-msgid "Memory"
-msgstr "内存"
-
-msgid "Pointer Size"
-msgstr "指针大小"
-
-msgid "Result"
-msgstr "结果"
-
-msgid "Linux Kernel"
-msgstr "Linux 内核"
-
-msgid "Linux OS"
-msgstr "Linux 操作系统"
-
-msgid "Physical Memory"
-msgstr "物理内存"
-
-msgid "Handles"
-msgstr "句柄"
-
-msgid "mid"
-msgstr "机器 ID"
-
-msgid "cfg_val"
-msgstr "配置值"
-
-msgid "This Machine"
-msgstr "本机"
-
-msgid "Results"
-msgstr "结果"
-
-msgid "CPU"
-msgstr "CPU"
-
-#, c-format
-msgid "Benchmarking: <b>%s</b>."
-msgstr "基准测试：<b>%s</b>。"
-
-#, c-format
-msgid "Benchmarking: %s"
-msgstr "正在运行基准测试：%s"
-
-msgid "Stop"
-msgstr "停止"
-
-msgid ""
-"Please do not move your mouse\n"
-"or press any keys."
-msgstr "请不要移动鼠标或按任何键。"
-
-msgid "Benchmarks"
-msgstr "基准测试"
-
-msgid "Perform tasks and compare with other systems"
-msgstr "执行任务并和其他系统比较"
-
-msgid "Receive benchmark results"
-msgstr "接收基准测试结果"
-
-msgid "Audio Devices"
-msgstr "音频设备"
-
-msgid "Audio Adapter"
-msgstr "音频适配器"
 
 msgid "Summary"
 msgstr "概要"
@@ -1239,6 +1233,9 @@ msgstr "显示适配器"
 
 msgid "Session Display Server"
 msgstr "会话显示服务器"
+
+msgid "Audio Devices"
+msgstr "音频设备"
 
 msgid "Input Devices"
 msgstr "输入设备"
@@ -1572,6 +1569,9 @@ msgstr "OpenGL 信息需要 Mesa 的 <i><b>glxinfo</b></i> 工具。"
 msgid ""
 "Vulkan's <i><b>vulkaninfo</b></i> utility is required for Vulkan information."
 msgstr "Vulkan 信息需要 Vulkan 的 <i><b>vulkaninfo</b></i> 工具。"
+
+msgid "Audio Adapter"
+msgstr "音频适配器"
 
 msgid "Variable"
 msgstr "变量"
@@ -1944,8 +1944,115 @@ msgstr "用户信息"
 msgid "Default Shell"
 msgstr "默认 Shell"
 
+msgid "Graphics Processors"
+msgstr "图形处理器"
+
+msgid "Monitors"
+msgstr "显示器"
+
+msgid "PCI Devices"
+msgstr "PCI 设备"
+
+msgid "USB Devices"
+msgstr "USB 设备"
+
+msgid "Firmware"
+msgstr "固件"
+
+msgid "Battery"
+msgstr "电池"
+
+msgid "Sensors"
+msgstr "传感器"
+
+msgid "System DMI"
+msgstr "系统 DMI"
+
+msgid "Memory Devices"
+msgstr "内存设备"
+
+msgid "Device Tree"
+msgstr "设备树"
+
+msgid "Resources"
+msgstr "资源"
+
+msgid "Released"
+msgstr "已发布"
+
+msgid "Release Date"
+msgstr "发布日期"
+
+msgid "Distro and CPU Supported Profiles"
+msgstr "发行版和 CPU 支持的配置文件"
+
+msgid "WSL2"
+msgstr "WSL2"
+
+msgid "Sensor"
+msgstr "传感器"
+
+msgid "Serial Number"
+msgstr "序列号"
+
 msgid "Model"
 msgstr "型号"
+
+msgid "Devices"
+msgstr "设备"
+
+msgid "Update CPU database"
+msgstr "更新 CPU 数据库"
+
+msgid "Update PCI ID listing"
+msgstr "更新 PCI ID 列表"
+
+msgid "Update USB ID listing"
+msgstr "更新 USB ID 列表"
+
+msgid "Update EDID vendor codes"
+msgstr "更新 EDID 供应商代码"
+
+msgid "Update IEEE OUI vendor codes"
+msgstr "更新 IEEE OUI 供应商代码"
+
+msgid "Update SD card manufacturer information"
+msgstr "更新 SD 卡制造商信息"
+
+msgid "Update CPU flags database"
+msgstr "更新 CPU 标志数据库"
+
+msgid "Gathers information about hardware devices"
+msgstr "收集硬件设备信息"
+
+msgid "A copy of <i><b>pci.ids</b></i> is not available on the system."
+msgstr "系统上没有<i><b>pci.ids</b></i>的副本。"
+
+msgid "A full <i><b>pci.ids</b></i> is not available on the system."
+msgstr "系统上没有完整的<i><b>pci.ids</b></i>。"
+
+msgid ""
+"Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2 "
+"--now (systemd distro)"
+msgstr ""
+"确保 hardinfo2 服务已启用并启动：sudo systemctl enable hardinfo2 --now （适用"
+"于 systemd 发行版）"
+
+msgid ""
+"Add yourself to hardinfo2 group:\n"
+"sudo usermod -a -G hardinfo2 $USER\n"
+"Logout/Reboot for groups to be updated..."
+msgstr ""
+"将您自己添加到 hardinfo2 组：\n"
+"sudo usermod -a -G hardinfo2 $USER\n"
+"注销/重启以更新组..."
+
+msgid ""
+"Any NVMe storage devices present are not listed.\n"
+"<b><i>udisks2</i></b> is required for NVMe devices."
+msgstr ""
+"存在的 NVMe 存储设备未列出。\n"
+"NVMe 设备需要 <b><i>udisks2</i></b>。"
 
 msgid "Platform String"
 msgstr "平台字符串"
@@ -2366,113 +2473,6 @@ msgid ""
 msgstr ""
 "[无电池]\n"
 "未在此系统上找到电池=\n"
-
-msgid "Graphics Processors"
-msgstr "图形处理器"
-
-msgid "Monitors"
-msgstr "显示器"
-
-msgid "PCI Devices"
-msgstr "PCI 设备"
-
-msgid "USB Devices"
-msgstr "USB 设备"
-
-msgid "Firmware"
-msgstr "固件"
-
-msgid "Battery"
-msgstr "电池"
-
-msgid "Sensors"
-msgstr "传感器"
-
-msgid "System DMI"
-msgstr "系统 DMI"
-
-msgid "Memory Devices"
-msgstr "内存设备"
-
-msgid "Device Tree"
-msgstr "设备树"
-
-msgid "Resources"
-msgstr "资源"
-
-msgid "Released"
-msgstr "已发布"
-
-msgid "Release Date"
-msgstr "发布日期"
-
-msgid "Distro and CPU Supported Profiles"
-msgstr "发行版和 CPU 支持的配置文件"
-
-msgid "WSL2"
-msgstr "WSL2"
-
-msgid "Sensor"
-msgstr "传感器"
-
-msgid "Serial Number"
-msgstr "序列号"
-
-msgid "Devices"
-msgstr "设备"
-
-msgid "Update CPU database"
-msgstr "更新 CPU 数据库"
-
-msgid "Update PCI ID listing"
-msgstr "更新 PCI ID 列表"
-
-msgid "Update USB ID listing"
-msgstr "更新 USB ID 列表"
-
-msgid "Update EDID vendor codes"
-msgstr "更新 EDID 供应商代码"
-
-msgid "Update IEEE OUI vendor codes"
-msgstr "更新 IEEE OUI 供应商代码"
-
-msgid "Update SD card manufacturer information"
-msgstr "更新 SD 卡制造商信息"
-
-msgid "Update CPU flags database"
-msgstr "更新 CPU 标志数据库"
-
-msgid "Gathers information about hardware devices"
-msgstr "收集硬件设备信息"
-
-msgid "A copy of <i><b>pci.ids</b></i> is not available on the system."
-msgstr "系统上没有<i><b>pci.ids</b></i>的副本。"
-
-msgid "A full <i><b>pci.ids</b></i> is not available on the system."
-msgstr "系统上没有完整的<i><b>pci.ids</b></i>。"
-
-msgid ""
-"Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2 "
-"--now (systemd distro)"
-msgstr ""
-"确保 hardinfo2 服务已启用并启动：sudo systemctl enable hardinfo2 --now （适用"
-"于 systemd 发行版）"
-
-msgid ""
-"Add yourself to hardinfo2 group:\n"
-"sudo usermod -a -G hardinfo2 $USER\n"
-"Logout/Reboot for groups to be updated..."
-msgstr ""
-"将您自己添加到 hardinfo2 组：\n"
-"sudo usermod -a -G hardinfo2 $USER\n"
-"注销/重启以更新组..."
-
-msgid ""
-"Any NVMe storage devices present are not listed.\n"
-"<b><i>udisks2</i></b> is required for NVMe devices."
-msgstr ""
-"存在的 NVMe 存储设备未列出。\n"
-"NVMe 设备需要 <b><i>udisks2</i></b>。"
 
 msgid "Compatible"
 msgstr "兼容"
@@ -5405,3 +5405,401 @@ msgstr "广播地址"
 
 msgid "RAM"
 msgstr "内存"
+
+msgid "VESA EDID"
+msgstr "VESA EDID"
+
+msgid "VESA E-EDID"
+msgstr "VESA 电子扩展显示数据（E-EDID）"
+
+msgid "EIA/CEA-861"
+msgstr "EIA/CEA-861"
+
+msgid "VESA DisplayID"
+msgstr "VESA 显示 ID"
+
+msgid "VESA DisplayID 2.0"
+msgstr "VESA 显示 ID 2.0"
+
+msgid "unknown"
+msgstr "未知"
+
+msgid "VESA EDID ETB"
+msgstr "VESA EDID ETB"
+
+msgid "VESA EDID STD"
+msgstr "VESA EDID 标准"
+
+msgid "VESA EDID DTD"
+msgstr "VESA EDID DTD"
+
+msgid "EIA/CEA-861 DTD"
+msgstr "EIA/CEA-861 DTD"
+
+msgid "EIA/CEA-861 SVD"
+msgstr "EIA/CEA-861 SVD"
+
+msgid "DisplayID Type I"
+msgstr "显示器 ID 类型 I"
+
+msgid "DisplayID Type VI"
+msgstr "显示器 ID 类型 VI"
+
+msgid "DisplayID Type VII"
+msgstr "显示器 ID 类型 VII"
+
+msgid "undefined"
+msgstr "未定义"
+
+msgid "DVI"
+msgstr "DVI"
+
+msgid "HDMIa"
+msgstr "HDMIa"
+
+msgid "HDMIb"
+msgstr "HDMIb"
+
+msgid "MDDI"
+msgstr "MDDI"
+
+msgid "DisplayPort"
+msgstr "显示端口"
+
+msgid "DVI - Single Link"
+msgstr "DVI - 单链路"
+
+msgid "DVI - Dual Link (Hi-Resolution)"
+msgstr "DVI - 双链路（高分辨率）"
+
+msgid "DVI - Dual Link (Hi-Color)"
+msgstr "DVI - 双链路（高色彩）"
+
+msgid "DVI for Consumer Electronics"
+msgstr "面向消费电子产品的 DVI 接口"
+
+msgid "PnD"
+msgstr "PnD"
+
+msgid "DFP"
+msgstr "DFP"
+
+msgid "OpenLDI - Single Link"
+msgstr "OpenLDI - 单链接"
+
+msgid "OpenLDI - Dual Link"
+msgstr "OpenLDI - 双链路"
+
+msgid "OpenLDI for Consumer Electronics"
+msgstr "面向消费电子产品的 OpenLDI"
+
+msgid "reserved"
+msgstr "已预订"
+
+msgid "LPCM"
+msgstr "线性脉冲编码调制"
+
+msgid "AC-3"
+msgstr "AC-3"
+
+msgid "MPEG1 (layers 1 and 2)"
+msgstr "MPEG1（第一层和第二层）"
+
+msgid "MPEG1 layer 3"
+msgstr "MPEG1 第三层"
+
+msgid "MPEG2"
+msgstr "MPEG2"
+
+msgid "AAC"
+msgstr "AAC"
+
+msgid "DTS"
+msgstr "DTS"
+
+msgid "ATRAC"
+msgstr "ATRAC"
+
+msgid "DSD"
+msgstr "DSD"
+
+msgid "DD+"
+msgstr "DD+"
+
+msgid "DTS-HD"
+msgstr "DTS-HD"
+
+msgid "MLP/Dolby TrueHD"
+msgstr "多声道线性脉冲编码/杜比真高清"
+
+msgid "DST Audio"
+msgstr "DST 音频"
+
+msgid "WMA Pro"
+msgstr "WMA Pro"
+
+msgid "unknown type"
+msgstr "未知类型"
+
+msgid "audio"
+msgstr "音频"
+
+msgid "video"
+msgstr "视频"
+
+msgid "vendor specific"
+msgstr "特定于供应商"
+
+msgid "speaker allocation"
+msgstr "演讲者分配"
+
+msgid "Product Identification (1.x)"
+msgstr "产品识别（1.x）"
+
+msgid "Display Parameters (1.x)"
+msgstr "显示参数（1.x）"
+
+msgid "Color Characteristics (1.x)"
+msgstr "色彩特性（1.x）"
+
+msgid "Type I Timing - Detailed (1.x)"
+msgstr "I 型时序——详细（1.x）"
+
+msgid "Type II Timing - Detailed (1.x)"
+msgstr "II 型计时 - 详细信息 （1.x）"
+
+msgid "Type III Timing - Short (1.x)"
+msgstr "第三类时序——短时（1.x）"
+
+msgid "Type IV Timing - DMT ID Code (1.x)"
+msgstr "第四类时序——DMT ID 码（1.x）"
+
+msgid "VESA Timing Standard (1.x)"
+msgstr "VESA 计时标准（1.x）"
+
+msgid "CEA Timing Standard (1.x)"
+msgstr "CEA 时序标准（1.x）"
+
+msgid "Video Timing Range (1.x)"
+msgstr "视频时序范围（1.x）"
+
+msgid "Product Serial Number (1.x)"
+msgstr "产品序列号（1.x）"
+
+msgid "General Purpose ASCII String (1.x)"
+msgstr "通用 ASCII 字符串 （1.x）"
+
+msgid "Display Device Data (1.x)"
+msgstr "显示设备数据（1.x）"
+
+msgid "Interface Power Sequencing (1.x)"
+msgstr "接口电源排序（1.x）"
+
+msgid "Transfer Characteristics (1.x)"
+msgstr "传输特性（1.x）"
+
+msgid "Display Interface Data (1.x)"
+msgstr "显示接口数据（1.x）"
+
+msgid "Stereo Display Interface (1.x)"
+msgstr "立体显示接口 （1.x）"
+
+msgid "Type V Timing - Short (1.x)"
+msgstr "V 型时序——短时（1.x）"
+
+msgid "Tiled Display Topology (1.x)"
+msgstr "平铺显示拓扑（1.x）"
+
+msgid "Type VI Timing - Detailed (1.x)"
+msgstr "VI 型时序——详细信息 （1.x）"
+
+msgid "Vendor specific (1.x)"
+msgstr "特定供应商（1.x）"
+
+msgid "Product Identification"
+msgstr "产品识别"
+
+msgid "Display Parameters"
+msgstr "显示参数"
+
+msgid "Type VII - Detailed Timing"
+msgstr "第七类——详细时序"
+
+msgid "Type VIII - Enumerated Timing Code"
+msgstr "第八类——枚举式计时码"
+
+msgid "Type IX - Formula-based Timing"
+msgstr "IX 型——基于公式的定时"
+
+msgid "Dynamic Video Timing Range Limits"
+msgstr "动态视频时间戳范围限制"
+
+msgid "Display Interface Features"
+msgstr "显示接口功能"
+
+msgid "Stereo Display Interface"
+msgstr "立体显示接口"
+
+msgid "Tiled Display Topology"
+msgstr "平铺式显示拓扑"
+
+msgid "ContainerID"
+msgstr "容器 ID"
+
+msgid "Vendor specific"
+msgstr "特定供应商"
+
+msgid "CTA DisplayID"
+msgstr "CTA 显示 ID"
+
+msgid "timing extension"
+msgstr "时间延长"
+
+msgid "EIA/CEA-861 extension (CEA-EXT)"
+msgstr "EIA/CEA-861 扩展（CEA-EXT）"
+
+msgid "Video Timing Block extension (VTB-EXT)"
+msgstr "视频时序块扩展 （VTB-EXT）"
+
+msgid "EDID 2.0 extension"
+msgstr "EDID 2.0 扩展"
+
+msgid "Display Information extension (DI-EXT)"
+msgstr "显示信息扩展 （DI-EXT）"
+
+msgid "Localized String extension (LS-EXT)"
+msgstr "本地化字符串扩展 （LS-EXT）"
+
+msgid "Digital Packet Video Link extension (DPVL-EXT)"
+msgstr "数字分组视频链路扩展 （DPVL-EXT）"
+
+msgid "DisplayID"
+msgstr "显示 ID"
+
+msgid "display transfer characteristics data block"
+msgstr "显示传输特性数据块"
+
+msgid "extension block map"
+msgstr "扩展块映射"
+
+msgid "manufacturer-defined extension/display device data block"
+msgstr "制造商定义的扩展/显示设备数据块"
+
+msgid "unknown block type"
+msgstr "未知区块类型"
+
+msgid "display serial number"
+msgstr "显示序列号"
+
+msgid "unspecified text"
+msgstr "未指定文本。"
+
+msgid "display range limits"
+msgstr "显示范围限制"
+
+msgid "display name"
+msgstr "显示名称"
+
+msgid "additional white point"
+msgstr "额外的白色点"
+
+msgid "additional standard timing identifiers"
+msgstr "额外的标准时间标识符"
+
+msgid "Display Color Management"
+msgstr "显示色彩管理"
+
+msgid "CVT 3-byte timing codes"
+msgstr "CVT 3 字节计时码"
+
+msgid "additional standard timing"
+msgstr "额外的标准时序"
+
+msgid "dummy"
+msgstr "示例"
+
+msgid "manufacturer reserved descriptor"
+msgstr "制造商保留的描述符"
+
+msgid "detailed timing descriptor"
+msgstr "详细的时间描述符"
+
+msgid "-bit"
+msgstr "-位"
+
+msgid "kbps"
+msgstr "千比特每秒"
+
+msgid "Front left and right"
+msgstr "前部左侧和右侧"
+
+msgid "Low-frequency effects"
+msgstr "低频效应"
+
+msgid "Front center"
+msgstr "正前方"
+
+msgid "Rear left and right"
+msgstr "后部左侧和右侧"
+
+msgid "Rear center"
+msgstr "后部中央"
+
+msgid "Hz"
+msgstr "赫兹"
+
+msgid "cm"
+msgstr "厘米"
+
+#, c-format
+msgid "model year %d"
+msgstr "车型年份 %d"
+
+#, c-format
+msgid "week %d of %d"
+msgstr "第 %d 周，共 %d 周"
+
+msgctxt "x86-flag"
+msgid "SSE-3 (Prescott New Instructions)"
+msgstr "SSE-3（普雷斯科特新指令集）"
+
+msgctxt "x86-flag"
+msgid "Secure virtual machine: AMD-V"
+msgstr "安全的虚拟机：AMD-V"
+
+msgctxt "x86-flag"
+msgid ""
+"indicates if a general-protection exception (#GP) is generated when some "
+"legacy SSE instructions operate on unaligned data. Also depends on CR0 and "
+"Alignment Checking bit"
+msgstr ""
+"指示在某些旧版 SSE 指令对未对齐的数据进行操作时，是否会生成常规保护异常"
+"（#GP）。此外，还取决于 CR0 寄存器和对齐检查位。"
+
+msgctxt "x86-flag"
+msgid "CPUID instruction"
+msgstr "CPUID 指令"
+
+msgctxt "x86-flag"
+msgid "AES instructions"
+msgstr "AES 指令"
+
+msgctxt "x86-flag"
+msgid "Indirect Branch Predictor Barrier"
+msgstr "间接分支预测器屏障"
+
+msgctxt "x86-flag"
+msgid "Single Thread Indirect Branch Predictor"
+msgstr "单线程间接分支预测器"
+
+msgctxt "x86-flag"
+msgid "Enhanced Indirect Branch Restructed Speculation"
+msgstr "增强型间接分支重构推测"
+
+msgctxt "x86-flag"
+msgid "Microarchitectural Data Sampling mitigation"
+msgstr "微架构数据采样缓解措施"
+
+msgctxt "x86-flag"
+msgid "Unconditional L1D flushing"
+msgstr "无条件 L1D 缓存刷新"

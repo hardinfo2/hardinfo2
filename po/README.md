@@ -20,22 +20,24 @@ Status
 This is an example of status of the different languages including your own after
 editing - use the ./updatepo.sh
 
-hardinfo2.pot now has 1399 strings (no change), with 71 c-format strings
 
-- [x] da.po : (0 / 1399 remain untranslated, needs work/fuzzy: 0)
-- [x] de.po : (0 / 1399 remain untranslated, needs work/fuzzy: 0)
-- [x] es.po : (0 / 1399 remain untranslated, needs work/fuzzy: 0)
-- [x] fr.po : (0 / 1399 remain untranslated, needs work/fuzzy: 0)
-- [x] hu.po : (0 / 1399 remain untranslated, needs work/fuzzy: 0)
-- [x] ka.po : (0 / 1399 remain untranslated, needs work/fuzzy: 0)
-- [x] ko.po : (0 / 1399 remain untranslated, needs work/fuzzy: 0)
-- [x] pt_BR.po : (0 / 1399 remain untranslated, needs work/fuzzy: 0)
-- [x] pt.po : (0 / 1399 remain untranslated, needs work/fuzzy: 0)
-- [x] ru.po : (0 / 1399 remain untranslated, needs work/fuzzy: 0)
-- [x] sv.po : (0 / 1399 remain untranslated, needs work/fuzzy: 0)
-- [x] tr.po : (0 / 1399 remain untranslated, needs work/fuzzy: 0)
-- [x] ua.po : (0 / 1399 remain untranslated, needs work/fuzzy: 0)
-- [x] zh_CN.po : (0 / 1399 remain untranslated, needs work/fuzzy: 0)
+hardinfo2.pot now has 1537 strings (no change), with 74 c-format strings
+
+- [x] da.po : (0 / 1537 remain untranslated, needs work/fuzzy: 0)
+- [x] de.po : (0 / 1537 remain untranslated, needs work/fuzzy: 0)
+- [x] es.po : (0 / 1537 remain untranslated, needs work/fuzzy: 0)
+- [x] fr.po : (0 / 1537 remain untranslated, needs work/fuzzy: 0)
+- [x] hu.po : (0 / 1537 remain untranslated, needs work/fuzzy: 0)
+- [x] ka.po : (0 / 1537 remain untranslated, needs work/fuzzy: 0)
+- [x] ko.po : (0 / 1537 remain untranslated, needs work/fuzzy: 0)
+- [x] pt_BR.po : (0 / 1537 remain untranslated, needs work/fuzzy: 0)
+- [x] pt.po : (0 / 1537 remain untranslated, needs work/fuzzy: 0)
+- [x] ru.po : (0 / 1537 remain untranslated, needs work/fuzzy: 0)
+- [x] sv.po : (0 / 1537 remain untranslated, needs work/fuzzy: 0)
+- [x] tr.po : (0 / 1537 remain untranslated, needs work/fuzzy: 0)
+- [x] uk_UA.po : (0 / 1537 remain untranslated, needs work/fuzzy: 0)
+- [x] zh_CN.po : (0 / 1537 remain untranslated, needs work/fuzzy: 0)
+- [x] zh_TW.po : (0 / 1537 remain untranslated, needs work/fuzzy: 0)
 
 Needs work/fuzzy typically has to do with spaces/periods at begin/end of translation.
 

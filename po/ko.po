@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: hardinfo2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-19 16:15+0200\n"
+"POT-Creation-Date: 2026-12-27 10:59+0100\n"
 "PO-Revision-Date: 2022-09-28\n"
 "Last-Translator: Yunji Lee<yunlisa96@gmail.com>\n"
 "Language-Team: \n"
@@ -749,6 +749,173 @@ msgstr "동기화（_S）"
 msgid "Synchronizing: %s"
 msgstr "동기화 중: %s"
 
+msgid "This Machine"
+msgstr "이 머신"
+
+msgid "Results"
+msgstr "결과"
+
+msgid "GPU"
+msgstr "GPU"
+
+msgid "Storage"
+msgstr "저장장치"
+
+msgid "CPU Config"
+msgstr "CPU 구성"
+
+msgid "CPU"
+msgstr "CPU"
+
+#, c-format
+msgid "Benchmarking: <b>%s</b>."
+msgstr "벤치마킹: <b>%s</b>."
+
+#, c-format
+msgid "Benchmarking: %s"
+msgstr "벤치마킹: %s"
+
+msgid "Stop"
+msgstr "멈춰"
+
+msgid ""
+"Please do not move your mouse\n"
+"or press any keys."
+msgstr "마우스 움직임이나 키 입력을 삼가 주십시오."
+
+msgid "Benchmarks"
+msgstr "벤치마크"
+
+msgid "Perform tasks and compare with other systems"
+msgstr "작업 수행 및 다른 시스템과 비교"
+
+msgid "Receive benchmark results"
+msgstr "벤치마크 결과 수신"
+
+#. !/ Used for an unknown value. Having it in only one place cleans up the .po
+#. * line references
+msgid "(Unknown)"
+msgstr "（알 수 없음）"
+
+msgid "MHz"
+msgstr "MHz"
+
+#, c-format
+msgid "%d physical processor"
+msgid_plural "%d physical processors"
+msgstr[0] "%d개의 물리적 프로세서"
+
+#, c-format
+msgid "%d core"
+msgid_plural "%d cores"
+msgstr[0] "%d 코어"
+
+#, c-format
+msgid "%d thread"
+msgid_plural "%d threads"
+msgstr[0] "%d 스레드"
+
+#, c-format
+msgid "%d NUMA node"
+msgid_plural "%d NUMA nodes"
+msgstr[0] "%d NUMA 노드"
+
+#. !/NP procs; NC cores across NN nodes; NT threads
+#, c-format
+msgid "%s; %s across %s; %s"
+msgstr "%s; %s에서 %s; %s"
+
+#. !/NP procs; NC cores; NT threads
+#, c-format
+msgid "%s; %s; %s"
+msgstr "%s; %s; %s"
+
+msgid "MiB"
+msgstr "MiB"
+
+msgid "kiB"
+msgstr "kiB"
+
+#, c-format
+msgid "%d-bit"
+msgstr "%d비트"
+
+msgid "Benchmark Result"
+msgstr "벤치마크 결과"
+
+msgid "Threads"
+msgstr "스레드"
+
+msgid "Elapsed Time"
+msgstr "경과 시간"
+
+msgid "seconds"
+msgstr "초"
+
+msgid "Revision"
+msgstr "개정"
+
+msgid "Extra Information"
+msgstr "추가 정보"
+
+msgid "Note"
+msgstr "메모"
+
+msgid ""
+"This result is from an old version of HardInfo. Results might not be "
+"comparable to current version. Some details are missing."
+msgstr ""
+"이 결과는 구 버전의 HardInfo에서 나온 것입니다. 결과가 최신 버전과 비교 불가"
+"능할 수 있습니다. 일부 세부 정보가 누락되었습니다."
+
+msgid "Machine"
+msgstr "머신"
+
+msgid "Board"
+msgstr "보드"
+
+msgid "Machine Type"
+msgstr "머신 유형"
+
+msgid "CPU Name"
+msgstr "CPU 이름"
+
+msgid "CPU Description"
+msgstr "CPU 설명"
+
+msgid "Threads Available"
+msgstr "사용 가능한 스레드"
+
+msgid "OpenGL Renderer"
+msgstr "OpenGL 렌더러"
+
+msgid "Memory"
+msgstr "메모리"
+
+msgid "Pointer Size"
+msgstr "포인터 크기"
+
+msgid "Result"
+msgstr "결과"
+
+msgid "Linux Kernel"
+msgstr "리눅스 커널"
+
+msgid "Linux OS"
+msgstr "리눅스 운영체제"
+
+msgid "Physical Memory"
+msgstr "물리적 메모리"
+
+msgid "Handles"
+msgstr "핸들"
+
+msgid "mid"
+msgstr "중반"
+
+msgid "cfg_val"
+msgstr "cfg_값"
+
 msgid "CPU Blowfish (Single-thread)"
 msgstr "CPU Blowfish （단일 스레드）"
 
@@ -842,179 +1009,6 @@ msgstr "결과는 MB/s 단위로 표시됩니다. 값이 클수록 좋습니다.
 
 msgid "Results in FPS. Higher is better."
 msgstr "결과는 FPS 단위로 표시됩니다. 값이 높을수록 좋습니다."
-
-#. !/ Used for an unknown value. Having it in only one place cleans up the .po
-#. * line references
-msgid "(Unknown)"
-msgstr "（알 수 없음）"
-
-msgid "MHz"
-msgstr "MHz"
-
-#, c-format
-msgid "%d physical processor"
-msgid_plural "%d physical processors"
-msgstr[0] "%d개의 물리적 프로세서"
-
-#, c-format
-msgid "%d core"
-msgid_plural "%d cores"
-msgstr[0] "%d 코어"
-
-#, c-format
-msgid "%d thread"
-msgid_plural "%d threads"
-msgstr[0] "%d 스레드"
-
-#, c-format
-msgid "%d NUMA node"
-msgid_plural "%d NUMA nodes"
-msgstr[0] "%d NUMA 노드"
-
-#. !/NP procs; NC cores across NN nodes; NT threads
-#, c-format
-msgid "%s; %s across %s; %s"
-msgstr "%s; %s에서 %s; %s"
-
-#. !/NP procs; NC cores; NT threads
-#, c-format
-msgid "%s; %s; %s"
-msgstr "%s; %s; %s"
-
-msgid "MiB"
-msgstr "MiB"
-
-msgid "kiB"
-msgstr "kiB"
-
-#, c-format
-msgid "%d-bit"
-msgstr "%d비트"
-
-msgid "Benchmark Result"
-msgstr "벤치마크 결과"
-
-msgid "Threads"
-msgstr "스레드"
-
-msgid "Elapsed Time"
-msgstr "경과 시간"
-
-msgid "seconds"
-msgstr "초"
-
-msgid "Revision"
-msgstr "개정"
-
-msgid "Extra Information"
-msgstr "추가 정보"
-
-msgid "Note"
-msgstr "메모"
-
-msgid ""
-"This result is from an old version of HardInfo. Results might not be "
-"comparable to current version. Some details are missing."
-msgstr ""
-"이 결과는 구 버전의 HardInfo에서 나온 것입니다. 결과가 최신 버전과 비교 불가"
-"능할 수 있습니다. 일부 세부 정보가 누락되었습니다."
-
-msgid "Machine"
-msgstr "머신"
-
-msgid "Board"
-msgstr "보드"
-
-msgid "Machine Type"
-msgstr "머신 유형"
-
-msgid "CPU Name"
-msgstr "CPU 이름"
-
-msgid "CPU Description"
-msgstr "CPU 설명"
-
-msgid "CPU Config"
-msgstr "CPU 구성"
-
-msgid "Threads Available"
-msgstr "사용 가능한 스레드"
-
-msgid "GPU"
-msgstr "GPU"
-
-msgid "OpenGL Renderer"
-msgstr "OpenGL 렌더러"
-
-msgid "Storage"
-msgstr "저장장치"
-
-msgid "Memory"
-msgstr "메모리"
-
-msgid "Pointer Size"
-msgstr "포인터 크기"
-
-msgid "Result"
-msgstr "결과"
-
-msgid "Linux Kernel"
-msgstr "리눅스 커널"
-
-msgid "Linux OS"
-msgstr "리눅스 운영체제"
-
-msgid "Physical Memory"
-msgstr "물리적 메모리"
-
-msgid "Handles"
-msgstr "핸들"
-
-msgid "mid"
-msgstr "중반"
-
-msgid "cfg_val"
-msgstr "cfg_값"
-
-msgid "This Machine"
-msgstr "이 머신"
-
-msgid "Results"
-msgstr "결과"
-
-msgid "CPU"
-msgstr "CPU"
-
-#, c-format
-msgid "Benchmarking: <b>%s</b>."
-msgstr "벤치마킹: <b>%s</b>."
-
-#, c-format
-msgid "Benchmarking: %s"
-msgstr "벤치마킹: %s"
-
-msgid "Stop"
-msgstr "멈춰"
-
-msgid ""
-"Please do not move your mouse\n"
-"or press any keys."
-msgstr "마우스 움직임이나 키 입력을 삼가 주십시오."
-
-msgid "Benchmarks"
-msgstr "벤치마크"
-
-msgid "Perform tasks and compare with other systems"
-msgstr "작업 수행 및 다른 시스템과 비교"
-
-msgid "Receive benchmark results"
-msgstr "벤치마크 결과 수신"
-
-msgid "Audio Devices"
-msgstr "오디오 장치"
-
-msgid "Audio Adapter"
-msgstr "오디오 어댑터"
 
 msgid "Summary"
 msgstr "요약"
@@ -1240,6 +1234,9 @@ msgstr "디스플레이 어댑터"
 
 msgid "Session Display Server"
 msgstr "세션 디스플레이 서버"
+
+msgid "Audio Devices"
+msgstr "오디오 장치"
 
 msgid "Input Devices"
 msgstr "입력 장치"
@@ -1576,6 +1573,9 @@ msgid ""
 "Vulkan's <i><b>vulkaninfo</b></i> utility is required for Vulkan information."
 msgstr ""
 "Vulkan 정보에는 Vulkan의 `<i><b>vulkaninfo</b></i>` 유틸리티가 필요합니다."
+
+msgid "Audio Adapter"
+msgstr "오디오 어댑터"
 
 msgid "Variable"
 msgstr "변수"
@@ -1955,8 +1955,115 @@ msgstr "사용자 정보"
 msgid "Default Shell"
 msgstr "기본 셸"
 
+msgid "Graphics Processors"
+msgstr "그래픽 프로세서"
+
+msgid "Monitors"
+msgstr "모니터"
+
+msgid "PCI Devices"
+msgstr "PCI 장치"
+
+msgid "USB Devices"
+msgstr "USB 장치"
+
+msgid "Firmware"
+msgstr "펌웨어"
+
+msgid "Battery"
+msgstr "배터리"
+
+msgid "Sensors"
+msgstr "센서"
+
+msgid "System DMI"
+msgstr "시스템 DMI"
+
+msgid "Memory Devices"
+msgstr "메모리 장치"
+
+msgid "Device Tree"
+msgstr "장치 트리"
+
+msgid "Resources"
+msgstr "자원"
+
+msgid "Released"
+msgstr "출시됨"
+
+msgid "Release Date"
+msgstr "출시일"
+
+msgid "Distro and CPU Supported Profiles"
+msgstr "지원되는 배포판 및 CPU 프로필"
+
+msgid "WSL2"
+msgstr "WSL2"
+
+msgid "Sensor"
+msgstr "센서"
+
+msgid "Serial Number"
+msgstr "시리얼넘버"
+
 msgid "Model"
 msgstr "모델"
+
+msgid "Devices"
+msgstr "장치"
+
+msgid "Update CPU database"
+msgstr "CPU 데이터베이스 업데이트"
+
+msgid "Update PCI ID listing"
+msgstr "PCI ID 목록 업데이트"
+
+msgid "Update USB ID listing"
+msgstr "USB ID 목록 업데이트"
+
+msgid "Update EDID vendor codes"
+msgstr "EDID 공급업체 코드 업데이트"
+
+msgid "Update IEEE OUI vendor codes"
+msgstr "IEEE OUI 공급업체 코드 업데이트"
+
+msgid "Update SD card manufacturer information"
+msgstr "SD 카드 제조업체 정보 업데이트"
+
+msgid "Update CPU flags database"
+msgstr "CPU 플래그 데이터베이스 업데이트"
+
+msgid "Gathers information about hardware devices"
+msgstr "하드웨어 장치에 대한 정보 수집"
+
+msgid "A copy of <i><b>pci.ids</b></i> is not available on the system."
+msgstr "시스템에서 <i><b>pci.ids</b></i> 사본을 사용할 수 없습니다."
+
+msgid "A full <i><b>pci.ids</b></i> is not available on the system."
+msgstr "전체 <i><b>pci.ids</b></i>는 시스템에서 사용할 수 없습니다."
+
+msgid ""
+"Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2 "
+"--now (systemd distro)"
+msgstr ""
+"hardinfo2 서비스가 활성화되고 실행 중인지 확인합니다: sudo systemctl enable "
+"hardinfo2 --now （systemd 배포판）"
+
+msgid ""
+"Add yourself to hardinfo2 group:\n"
+"sudo usermod -a -G hardinfo2 $USER\n"
+"Logout/Reboot for groups to be updated..."
+msgstr ""
+"hardinfo2 그룹에 사용자를 추가합니다.\n"
+"sudo usermod -a -G hardinfo2 $USER\n"
+"그룹 변경 사항을 적용하려면 로그아웃하거나 재부팅하세요."
+
+msgid ""
+"Any NVMe storage devices present are not listed.\n"
+"<b><i>udisks2</i></b> is required for NVMe devices."
+msgstr ""
+"현재 연결된 NVMe 저장 장치는 목록에 표시되지 않습니다. NVMe 장치를 사용하려"
+"면 <b><i>udisks2</i></b>가 필요합니다."
 
 msgid "Platform String"
 msgstr "플랫폼 문자열"
@@ -2380,113 +2487,6 @@ msgid ""
 msgstr ""
 "[배터리 없음]\n"
 "이 시스템에서 배터리를 찾을 수 없음=\n"
-
-msgid "Graphics Processors"
-msgstr "그래픽 프로세서"
-
-msgid "Monitors"
-msgstr "모니터"
-
-msgid "PCI Devices"
-msgstr "PCI 장치"
-
-msgid "USB Devices"
-msgstr "USB 장치"
-
-msgid "Firmware"
-msgstr "펌웨어"
-
-msgid "Battery"
-msgstr "배터리"
-
-msgid "Sensors"
-msgstr "센서"
-
-msgid "System DMI"
-msgstr "시스템 DMI"
-
-msgid "Memory Devices"
-msgstr "메모리 장치"
-
-msgid "Device Tree"
-msgstr "장치 트리"
-
-msgid "Resources"
-msgstr "자원"
-
-msgid "Released"
-msgstr "출시됨"
-
-msgid "Release Date"
-msgstr "출시일"
-
-msgid "Distro and CPU Supported Profiles"
-msgstr "지원되는 배포판 및 CPU 프로필"
-
-msgid "WSL2"
-msgstr "WSL2"
-
-msgid "Sensor"
-msgstr "센서"
-
-msgid "Serial Number"
-msgstr "시리얼넘버"
-
-msgid "Devices"
-msgstr "장치"
-
-msgid "Update CPU database"
-msgstr "CPU 데이터베이스 업데이트"
-
-msgid "Update PCI ID listing"
-msgstr "PCI ID 목록 업데이트"
-
-msgid "Update USB ID listing"
-msgstr "USB ID 목록 업데이트"
-
-msgid "Update EDID vendor codes"
-msgstr "EDID 공급업체 코드 업데이트"
-
-msgid "Update IEEE OUI vendor codes"
-msgstr "IEEE OUI 공급업체 코드 업데이트"
-
-msgid "Update SD card manufacturer information"
-msgstr "SD 카드 제조업체 정보 업데이트"
-
-msgid "Update CPU flags database"
-msgstr "CPU 플래그 데이터베이스 업데이트"
-
-msgid "Gathers information about hardware devices"
-msgstr "하드웨어 장치에 대한 정보 수집"
-
-msgid "A copy of <i><b>pci.ids</b></i> is not available on the system."
-msgstr "시스템에서 <i><b>pci.ids</b></i> 사본을 사용할 수 없습니다."
-
-msgid "A full <i><b>pci.ids</b></i> is not available on the system."
-msgstr "전체 <i><b>pci.ids</b></i>는 시스템에서 사용할 수 없습니다."
-
-msgid ""
-"Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2 "
-"--now (systemd distro)"
-msgstr ""
-"hardinfo2 서비스가 활성화되고 실행 중인지 확인합니다: sudo systemctl enable "
-"hardinfo2 --now （systemd 배포판）"
-
-msgid ""
-"Add yourself to hardinfo2 group:\n"
-"sudo usermod -a -G hardinfo2 $USER\n"
-"Logout/Reboot for groups to be updated..."
-msgstr ""
-"hardinfo2 그룹에 사용자를 추가합니다.\n"
-"sudo usermod -a -G hardinfo2 $USER\n"
-"그룹 변경 사항을 적용하려면 로그아웃하거나 재부팅하세요."
-
-msgid ""
-"Any NVMe storage devices present are not listed.\n"
-"<b><i>udisks2</i></b> is required for NVMe devices."
-msgstr ""
-"현재 연결된 NVMe 저장 장치는 목록에 표시되지 않습니다. NVMe 장치를 사용하려"
-"면 <b><i>udisks2</i></b>가 필요합니다."
 
 msgid "Compatible"
 msgstr "호환 가능"
@@ -5428,3 +5428,402 @@ msgstr "브로드캐스트 주소"
 
 msgid "RAM"
 msgstr "램"
+
+msgid "VESA EDID"
+msgstr "VESA EDID"
+
+msgid "VESA E-EDID"
+msgstr "VESA E-EDID"
+
+msgid "EIA/CEA-861"
+msgstr "EIA/CEA-861"
+
+msgid "VESA DisplayID"
+msgstr "VESA 디스플레이 ID"
+
+msgid "VESA DisplayID 2.0"
+msgstr "VESA 디스플레이ID 2.0"
+
+msgid "unknown"
+msgstr "알 수 없음"
+
+msgid "VESA EDID ETB"
+msgstr "VESA EDID ETB"
+
+msgid "VESA EDID STD"
+msgstr "VESA EDID 표준"
+
+msgid "VESA EDID DTD"
+msgstr "VESA EDID DTD"
+
+msgid "EIA/CEA-861 DTD"
+msgstr "EIA/CEA-861 DTD"
+
+msgid "EIA/CEA-861 SVD"
+msgstr "EIA/CEA-861 SVD"
+
+msgid "DisplayID Type I"
+msgstr "디스플레이 ID 유형 I"
+
+msgid "DisplayID Type VI"
+msgstr "디스플레이 ID 유형 VI"
+
+msgid "DisplayID Type VII"
+msgstr "디스플레이 ID 유형 VII"
+
+msgid "undefined"
+msgstr "정의되지 않음"
+
+msgid "DVI"
+msgstr "DVI"
+
+msgid "HDMIa"
+msgstr "HDMIa"
+
+msgid "HDMIb"
+msgstr "HDMIb"
+
+msgid "MDDI"
+msgstr "MDDI"
+
+msgid "DisplayPort"
+msgstr "디스플레이포트"
+
+msgid "DVI - Single Link"
+msgstr "DVI - 싱글 링크"
+
+msgid "DVI - Dual Link (Hi-Resolution)"
+msgstr "DVI - 듀얼 링크 （고해상도）"
+
+msgid "DVI - Dual Link (Hi-Color)"
+msgstr "DVI - 듀얼 링크 （고색상）"
+
+msgid "DVI for Consumer Electronics"
+msgstr "소비자용 전자 제품을 위한 DVI"
+
+msgid "PnD"
+msgstr "PnD"
+
+msgid "DFP"
+msgstr "DFP"
+
+msgid "OpenLDI - Single Link"
+msgstr "OpenLDI - 단일 링크"
+
+msgid "OpenLDI - Dual Link"
+msgstr "OpenLDI - 듀얼 링크"
+
+msgid "OpenLDI for Consumer Electronics"
+msgstr "소비자 가전 제품용 OpenLDI"
+
+msgid "reserved"
+msgstr "예약됨"
+
+msgid "LPCM"
+msgstr "LPCM"
+
+msgid "AC-3"
+msgstr "AC-3"
+
+msgid "MPEG1 (layers 1 and 2)"
+msgstr "MPEG1 （레이어 1 및 2）"
+
+msgid "MPEG1 layer 3"
+msgstr "MPEG1 레이어 3"
+
+msgid "MPEG2"
+msgstr "MPEG2"
+
+msgid "AAC"
+msgstr "AAC"
+
+msgid "DTS"
+msgstr "DTS"
+
+msgid "ATRAC"
+msgstr "ATRAC"
+
+msgid "DSD"
+msgstr "DSD"
+
+msgid "DD+"
+msgstr "DD+"
+
+msgid "DTS-HD"
+msgstr "DTS-HD"
+
+msgid "MLP/Dolby TrueHD"
+msgstr "MLP/돌비 트루HD"
+
+msgid "DST Audio"
+msgstr "DST 오디오"
+
+msgid "WMA Pro"
+msgstr "WMA 프로"
+
+msgid "unknown type"
+msgstr "알 수 없는 유형"
+
+msgid "audio"
+msgstr "오디오"
+
+msgid "video"
+msgstr "비디오"
+
+msgid "vendor specific"
+msgstr "특정 공급업체용"
+
+msgid "speaker allocation"
+msgstr "발표자 배정"
+
+msgid "Product Identification (1.x)"
+msgstr "제품 식별 （1.x）"
+
+msgid "Display Parameters (1.x)"
+msgstr "표시 매개변수（1.x）"
+
+msgid "Color Characteristics (1.x)"
+msgstr "색상 특성 （1.x）"
+
+msgid "Type I Timing - Detailed (1.x)"
+msgstr "타입 I 타이밍 - 상세 （1.x）"
+
+msgid "Type II Timing - Detailed (1.x)"
+msgstr "2단계 타이밍 - 상세 （1.x）"
+
+msgid "Type III Timing - Short (1.x)"
+msgstr "타입 III 타이밍 - 짧음 （1.x）"
+
+msgid "Type IV Timing - DMT ID Code (1.x)"
+msgstr "타입 IV 타이밍 - DMT ID 코드 （1.x）"
+
+msgid "VESA Timing Standard (1.x)"
+msgstr "VESA 타이밍 표준（1.x）"
+
+msgid "CEA Timing Standard (1.x)"
+msgstr "CEA 타이밍 표준（1.x）"
+
+msgid "Video Timing Range (1.x)"
+msgstr "비디오 타이밍 범위 （1.x）"
+
+msgid "Product Serial Number (1.x)"
+msgstr "제품 일련 번호 （1.x）"
+
+msgid "General Purpose ASCII String (1.x)"
+msgstr "범용 ASCII 문자열 （1.x）"
+
+msgid "Display Device Data (1.x)"
+msgstr "디스플레이 장치 데이터（1.x）"
+
+msgid "Interface Power Sequencing (1.x)"
+msgstr "인터페이스 전원 시퀀싱 （1.x）"
+
+msgid "Transfer Characteristics (1.x)"
+msgstr "전송 특성 （1.x）"
+
+msgid "Display Interface Data (1.x)"
+msgstr "디스플레이 인터페이스 데이터（1.x）"
+
+msgid "Stereo Display Interface (1.x)"
+msgstr "스테레오 디스플레이 인터페이스（1.x）"
+
+msgid "Type V Timing - Short (1.x)"
+msgstr "타입 V 타이밍 - 짧음 （1.x）"
+
+msgid "Tiled Display Topology (1.x)"
+msgstr "타일형 디스플레이 토폴로지（1.x）"
+
+msgid "Type VI Timing - Detailed (1.x)"
+msgstr "타입 VI 타이밍 - 상세 （1.x）"
+
+msgid "Vendor specific (1.x)"
+msgstr "특정 공급업체용（1.x）"
+
+msgid "Product Identification"
+msgstr "제품 식별"
+
+msgid "Display Parameters"
+msgstr "표시 매개변수"
+
+msgid "Type VII - Detailed Timing"
+msgstr "7단계 - 상세 타이밍"
+
+msgid "Type VIII - Enumerated Timing Code"
+msgstr "타입 VIII - 열거형 타이밍 코드"
+
+msgid "Type IX - Formula-based Timing"
+msgstr "타입 IX - 공식 기반 타이밍"
+
+msgid "Dynamic Video Timing Range Limits"
+msgstr "동적 비디오 타이밍 범위 제한"
+
+msgid "Display Interface Features"
+msgstr "디스플레이 인터페이스 기능"
+
+msgid "Stereo Display Interface"
+msgstr "스테레오 디스플레이 인터페이스"
+
+msgid "Tiled Display Topology"
+msgstr "타일형 디스플레이 토폴로지"
+
+msgid "ContainerID"
+msgstr "컨테이너 ID"
+
+msgid "Vendor specific"
+msgstr "공급업체별"
+
+msgid "CTA DisplayID"
+msgstr "CTA 표시 ID"
+
+msgid "timing extension"
+msgstr "타이밍 연장"
+
+msgid "EIA/CEA-861 extension (CEA-EXT)"
+msgstr "EIA/CEA-861 확장（CEA-EXT）"
+
+msgid "Video Timing Block extension (VTB-EXT)"
+msgstr "비디오 타이밍 블록 확장（VTB-EXT）"
+
+msgid "EDID 2.0 extension"
+msgstr "EDID 2.0 확장"
+
+msgid "Display Information extension (DI-EXT)"
+msgstr "디스플레이 정보 확장 기능（DI-EXT）"
+
+msgid "Localized String extension (LS-EXT)"
+msgstr "현지화 문자열 확장（LS-EXT）"
+
+msgid "Digital Packet Video Link extension (DPVL-EXT)"
+msgstr "디지털 패킷 비디오 링크 확장（DPVL-EXT）"
+
+msgid "DisplayID"
+msgstr "디스플레이 ID"
+
+msgid "display transfer characteristics data block"
+msgstr "전송 특성 데이터 블록 표시"
+
+msgid "extension block map"
+msgstr "확장 블록 맵"
+
+msgid "manufacturer-defined extension/display device data block"
+msgstr "제조사에서 정의한 확장/디스플레이 장치 데이터 블록"
+
+msgid "unknown block type"
+msgstr "알 수 없는 블록 유형"
+
+msgid "display serial number"
+msgstr "일련 번호 표시"
+
+msgid "unspecified text"
+msgstr "지정되지 않은 텍스트"
+
+msgid "display range limits"
+msgstr "표시 범위 제한"
+
+msgid "display name"
+msgstr "표시 이름"
+
+msgid "additional white point"
+msgstr "추가적인 흰색 기준점"
+
+msgid "additional standard timing identifiers"
+msgstr "추가 표준 타이밍 식별자"
+
+msgid "Display Color Management"
+msgstr "색상 관리"
+
+msgid "CVT 3-byte timing codes"
+msgstr "CVT 3바이트 타이밍 코드"
+
+msgid "additional standard timing"
+msgstr "추가 표준 타이밍"
+
+msgid "dummy"
+msgstr "가짜"
+
+msgid "manufacturer reserved descriptor"
+msgstr "제조업체에서 예약한 설명자"
+
+msgid "detailed timing descriptor"
+msgstr "자세한 타이밍 설명자"
+
+msgid "-bit"
+msgstr "-비트"
+
+msgid "kbps"
+msgstr "kbps"
+
+msgid "Front left and right"
+msgstr "정면 좌측 및 우측"
+
+msgid "Low-frequency effects"
+msgstr "저주파 효과"
+
+msgid "Front center"
+msgstr "정면 중앙"
+
+msgid "Rear left and right"
+msgstr "뒤쪽 왼쪽 및 오른쪽"
+
+msgid "Rear center"
+msgstr "후면 중앙"
+
+msgid "Hz"
+msgstr "헤르츠"
+
+msgid "cm"
+msgstr "cm"
+
+#, c-format
+msgid "model year %d"
+msgstr "제조 연도 %d"
+
+#, c-format
+msgid "week %d of %d"
+msgstr "%d 주차, 총 %d 주"
+
+msgctxt "x86-flag"
+msgid "SSE-3 (Prescott New Instructions)"
+msgstr "SSE-3 （프레스콧 새로운 명령어 세트）"
+
+msgctxt "x86-flag"
+msgid "Secure virtual machine: AMD-V"
+msgstr "안전한 가상 머신: AMD-V"
+
+msgctxt "x86-flag"
+msgid ""
+"indicates if a general-protection exception (#GP) is generated when some "
+"legacy SSE instructions operate on unaligned data. Also depends on CR0 and "
+"Alignment Checking bit"
+msgstr ""
+"일반 보호 예외（#GP）가 특정 레거시 SSE 명령이 정렬되지 않은 데이터에 대해 작"
+"동할 때 발생하는지 여부를 나타냅니다. 또한 CR0 및 정렬 확인 비트에 따라 달라"
+"집니다"
+
+msgctxt "x86-flag"
+msgid "CPUID instruction"
+msgstr "CPUID 명령어"
+
+msgctxt "x86-flag"
+msgid "AES instructions"
+msgstr "AES 명령어"
+
+msgctxt "x86-flag"
+msgid "Indirect Branch Predictor Barrier"
+msgstr "간접 분기 예측기 장벽"
+
+msgctxt "x86-flag"
+msgid "Single Thread Indirect Branch Predictor"
+msgstr "단일 스레드 간접 분기 예측기"
+
+msgctxt "x86-flag"
+msgid "Enhanced Indirect Branch Restructed Speculation"
+msgstr "개선된 간접 분기 재구성 추측"
+
+msgctxt "x86-flag"
+msgid "Microarchitectural Data Sampling mitigation"
+msgstr "마이크로 아키텍처 데이터 샘플링 완화"
+
+msgctxt "x86-flag"
+msgid "Unconditional L1D flushing"
+msgstr "조건 없는 L1D 캐시 비우기"

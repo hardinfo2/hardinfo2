@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-19 16:15+0200\n"
+"POT-Creation-Date: 2026-12-27 10:59+0100\n"
 "PO-Revision-Date: 2025-10-15 16:03+0200\n"
 "Last-Translator: Daniel Nylander <github@danielnylander.se>\n"
 "Language-Team: \n"
@@ -762,99 +762,50 @@ msgstr "_Synkronisera"
 msgid "Synchronizing: %s"
 msgstr "Synkroniserar: %s"
 
-msgid "CPU Blowfish (Single-thread)"
-msgstr "CPU Blowfish (enkel tråd)"
+msgid "This Machine"
+msgstr "Denna maskin"
 
-msgid "CPU Blowfish (Multi-thread)"
-msgstr "CPU Blowfish (flera trådar)"
+msgid "Results"
+msgstr "Resultat"
 
-msgid "CPU Blowfish (Multi-core)"
-msgstr "CPU Blowfish (flera kärnor)"
+msgid "GPU"
+msgstr "GPU"
 
-msgid "CPU Zlib"
-msgstr "CPU Zlib"
+msgid "Storage"
+msgstr "Lagring"
 
-msgid "CPU CryptoHash"
-msgstr "CPU CryptoHash"
+msgid "CPU Config"
+msgstr "CPU-konfiguration"
 
-msgid "CPU Fibonacci"
-msgstr "CPU Fibonacci"
+msgid "CPU"
+msgstr "CPU"
 
-msgid "CPU N-Queens"
-msgstr "CPU N-Queens"
+#, c-format
+msgid "Benchmarking: <b>%s</b>."
+msgstr "Benchmarking: <b>%s</b>."
 
-msgid "FPU FFT"
-msgstr "FPU FFT"
+#, c-format
+msgid "Benchmarking: %s"
+msgstr "Benchmarking: %s"
 
-msgid "FPU Raytracing (Single-thread)"
-msgstr "FPU strålspårning (enkel tråd)"
-
-msgid "Internal Network Speed"
-msgstr "Intern nätverkshastighet"
-
-msgid "SysBench CPU (Single-thread)"
-msgstr "SysBench CPU (enkel tråd)"
-
-msgid "SysBench CPU (Multi-thread)"
-msgstr "SysBench CPU (flera trådar)"
-
-msgid "SysBench CPU (Four threads)"
-msgstr "SysBench CPU (fyra trådar)"
-
-msgid "SysBench Memory (Single-thread)"
-msgstr "SysBench minne (en tråd)"
-
-msgid "SysBench Memory (Two threads)"
-msgstr "SysBench-minne (två trådar)"
-
-msgid "SysBench Memory (Quad threads)"
-msgstr "SysBench-minne (fyra trådar)"
-
-msgid "SysBench Memory (Multi-thread)"
-msgstr "SysBench minne (flera trådar)"
-
-msgid "GPU Drawing"
-msgstr "GPU-ritning"
-
-msgid "GPU OpenGL Drawing"
-msgstr "GPU OpenGL-ritning"
-
-msgid "GPU OpenGL Drawing2"
-msgstr "GPU OpenGL-rendering"
-
-msgid "GPU Vulkan Drawing"
-msgstr "GPU Vulkan-ritning"
-
-msgid "Storage R/W Speed"
-msgstr "Lagring R/W Hastighet"
-
-msgid "Cache/Memory"
-msgstr "Cache/minne"
-
-msgid "Results in events/second. Higher is better."
-msgstr "Resultat i händelser/sekund. Högre är bättre."
-
-msgid "Results in MiB/second. Higher is better."
-msgstr "Resultat i MiB/sekund. Högre är bättre."
-
-msgid "Results in Gbits/s. Higher is better."
-msgstr "Resultat i Gbits/s. Högre är bättre."
-
-msgid "Results in HIMarks. Higher is better."
-msgstr "Resultat i HIMarks. Högre är bättre."
+msgid "Stop"
+msgstr "Stoppa"
 
 msgid ""
-"Results in HIMarks. Higher is better.\n"
-"Many Desktop Environments only uses software."
+"Please do not move your mouse\n"
+"or press any keys."
 msgstr ""
-"Resultat i HIMarks. Högre är bättre.\n"
-"Många skrivbordsmiljöer använder bara programvara."
+"Vänligen flytta inte musen\n"
+"eller tryck på några tangenter."
 
-msgid "Results in MB/s. Higher is better."
-msgstr "Resultat i MB/s. Högre är bättre."
+msgid "Benchmarks"
+msgstr "Benchmarks"
 
-msgid "Results in FPS. Higher is better."
-msgstr "Resultat i FPS. Högre är bättre."
+msgid "Perform tasks and compare with other systems"
+msgstr "Utföra uppgifter och jämföra med andra system"
+
+msgid "Receive benchmark results"
+msgstr "Ta emot benchmarkresultat"
 
 #. !/ Used for an unknown value. Having it in only one place cleans up the .po
 #. * line references
@@ -951,20 +902,11 @@ msgstr "CPU-namn"
 msgid "CPU Description"
 msgstr "CPU-beskrivning"
 
-msgid "CPU Config"
-msgstr "CPU-konfiguration"
-
 msgid "Threads Available"
 msgstr "Trådar tillgängliga"
 
-msgid "GPU"
-msgstr "GPU"
-
 msgid "OpenGL Renderer"
 msgstr "OpenGL-renderare"
-
-msgid "Storage"
-msgstr "Lagring"
 
 msgid "Memory"
 msgstr "Minne"
@@ -993,47 +935,99 @@ msgstr "mitten"
 msgid "cfg_val"
 msgstr "cfg_val"
 
-msgid "This Machine"
-msgstr "Denna maskin"
+msgid "CPU Blowfish (Single-thread)"
+msgstr "CPU Blowfish (enkel tråd)"
 
-msgid "Results"
-msgstr "Resultat"
+msgid "CPU Blowfish (Multi-thread)"
+msgstr "CPU Blowfish (flera trådar)"
 
-msgid "CPU"
-msgstr "CPU"
+msgid "CPU Blowfish (Multi-core)"
+msgstr "CPU Blowfish (flera kärnor)"
 
-#, c-format
-msgid "Benchmarking: <b>%s</b>."
-msgstr "Benchmarking: <b>%s</b>."
+msgid "CPU Zlib"
+msgstr "CPU Zlib"
 
-#, c-format
-msgid "Benchmarking: %s"
-msgstr "Benchmarking: %s"
+msgid "CPU CryptoHash"
+msgstr "CPU CryptoHash"
 
-msgid "Stop"
-msgstr "Stoppa"
+msgid "CPU Fibonacci"
+msgstr "CPU Fibonacci"
+
+msgid "CPU N-Queens"
+msgstr "CPU N-Queens"
+
+msgid "FPU FFT"
+msgstr "FPU FFT"
+
+msgid "FPU Raytracing (Single-thread)"
+msgstr "FPU strålspårning (enkel tråd)"
+
+msgid "Internal Network Speed"
+msgstr "Intern nätverkshastighet"
+
+msgid "SysBench CPU (Single-thread)"
+msgstr "SysBench CPU (enkel tråd)"
+
+msgid "SysBench CPU (Multi-thread)"
+msgstr "SysBench CPU (flera trådar)"
+
+msgid "SysBench CPU (Four threads)"
+msgstr "SysBench CPU (fyra trådar)"
+
+msgid "SysBench Memory (Single-thread)"
+msgstr "SysBench minne (en tråd)"
+
+msgid "SysBench Memory (Two threads)"
+msgstr "SysBench-minne (två trådar)"
+
+msgid "SysBench Memory (Quad threads)"
+msgstr "SysBench-minne (fyra trådar)"
+
+msgid "SysBench Memory (Multi-thread)"
+msgstr "SysBench minne (flera trådar)"
+
+msgid "GPU Drawing"
+msgstr "GPU-ritning"
+
+msgid "GPU OpenGL Drawing"
+msgstr "GPU OpenGL-ritning"
+
+msgid "GPU OpenGL Drawing2"
+msgstr "GPU OpenGL-rendering"
+
+msgid "GPU Vulkan Drawing"
+msgstr "GPU Vulkan-ritning"
+
+msgid "Storage R/W Speed"
+msgstr "Lagring R/W Hastighet"
+
+msgid "Cache/Memory"
+msgstr "Cache/minne"
+
+msgid "Results in events/second. Higher is better."
+msgstr "Resultat i händelser/sekund. Högre är bättre."
+
+msgid "Results in MiB/second. Higher is better."
+msgstr "Resultat i MiB/sekund. Högre är bättre."
+
+msgid "Results in Gbits/s. Higher is better."
+msgstr "Resultat i Gbits/s. Högre är bättre."
+
+msgid "Results in HIMarks. Higher is better."
+msgstr "Resultat i HIMarks. Högre är bättre."
 
 msgid ""
-"Please do not move your mouse\n"
-"or press any keys."
+"Results in HIMarks. Higher is better.\n"
+"Many Desktop Environments only uses software."
 msgstr ""
-"Vänligen flytta inte musen\n"
-"eller tryck på några tangenter."
+"Resultat i HIMarks. Högre är bättre.\n"
+"Många skrivbordsmiljöer använder bara programvara."
 
-msgid "Benchmarks"
-msgstr "Benchmarks"
+msgid "Results in MB/s. Higher is better."
+msgstr "Resultat i MB/s. Högre är bättre."
 
-msgid "Perform tasks and compare with other systems"
-msgstr "Utföra uppgifter och jämföra med andra system"
-
-msgid "Receive benchmark results"
-msgstr "Ta emot benchmarkresultat"
-
-msgid "Audio Devices"
-msgstr "Ljudenheter"
-
-msgid "Audio Adapter"
-msgstr "Ljudadapter"
+msgid "Results in FPS. Higher is better."
+msgstr "Resultat i FPS. Högre är bättre."
 
 msgid "Summary"
 msgstr "Sammanfattning"
@@ -1259,6 +1253,9 @@ msgstr "Grafikkort"
 
 msgid "Session Display Server"
 msgstr "Server för visning av session"
+
+msgid "Audio Devices"
+msgstr "Ljudenheter"
 
 msgid "Input Devices"
 msgstr "Inmatningsenheter"
@@ -1594,6 +1591,9 @@ msgstr "Mesas <i><b>glxinfo</b></i> krävs för OpenGL-information."
 msgid ""
 "Vulkan's <i><b>vulkaninfo</b></i> utility is required for Vulkan information."
 msgstr "Vulkans <i><b>vulkaninfo</b></i> krävs för Vulkan-information."
+
+msgid "Audio Adapter"
+msgstr "Ljudadapter"
 
 msgid "Variable"
 msgstr "Variabel"
@@ -1970,8 +1970,116 @@ msgstr "Användarinformation"
 msgid "Default Shell"
 msgstr "Standardskal"
 
+msgid "Graphics Processors"
+msgstr "Grafikprocessorer"
+
+msgid "Monitors"
+msgstr "Skärmar"
+
+msgid "PCI Devices"
+msgstr "PCI-enheter"
+
+msgid "USB Devices"
+msgstr "USB-enheter"
+
+msgid "Firmware"
+msgstr "Fast programvara"
+
+msgid "Battery"
+msgstr "Batteri"
+
+msgid "Sensors"
+msgstr "Sensorer"
+
+msgid "System DMI"
+msgstr "System DMI"
+
+msgid "Memory Devices"
+msgstr "Minnesenheter"
+
+msgid "Device Tree"
+msgstr "Enhetsträd"
+
+msgid "Resources"
+msgstr "Resurser"
+
+msgid "Released"
+msgstr "Släppt"
+
+msgid "Release Date"
+msgstr "Släppdatum"
+
+msgid "Distro and CPU Supported Profiles"
+msgstr "Profiler med stöd för distro och CPU"
+
+msgid "WSL2"
+msgstr "WSL2"
+
+msgid "Sensor"
+msgstr "Sensor"
+
+msgid "Serial Number"
+msgstr "Serienummer"
+
 msgid "Model"
 msgstr "Modell"
+
+msgid "Devices"
+msgstr "Enheter"
+
+msgid "Update CPU database"
+msgstr "Uppdatera databasen för processorer"
+
+msgid "Update PCI ID listing"
+msgstr "Uppdatera PCI ID-listan"
+
+msgid "Update USB ID listing"
+msgstr "Uppdatera USB ID-listan"
+
+msgid "Update EDID vendor codes"
+msgstr "Uppdatera EDID-tillverkarkoder"
+
+msgid "Update IEEE OUI vendor codes"
+msgstr "Uppdatera IEEE OUI-tillverkarkoder"
+
+msgid "Update SD card manufacturer information"
+msgstr "Uppdatera tillverkarinformation för SD-kort"
+
+msgid "Update CPU flags database"
+msgstr "Uppdatera CPU-flaggdatabasen"
+
+msgid "Gathers information about hardware devices"
+msgstr "Samlar in information om hårdvaruenheter"
+
+msgid "A copy of <i><b>pci.ids</b></i> is not available on the system."
+msgstr "En kopia av <i><b>pci.ids</b></i> finns inte tillgänglig i systemet."
+
+msgid "A full <i><b>pci.ids</b></i> is not available on the system."
+msgstr ""
+"En fullständig <i><b>pci.ids</b></i> finns inte tillgänglig på systemet."
+
+msgid ""
+"Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2 "
+"--now (systemd distro)"
+msgstr ""
+"Se till att tjänsten hardinfo2 är aktiverad+startad: sudo systemctl enable "
+"hardinfo2 --now (systemd-distro)"
+
+msgid ""
+"Add yourself to hardinfo2 group:\n"
+"sudo usermod -a -G hardinfo2 $USER\n"
+"Logout/Reboot for groups to be updated..."
+msgstr ""
+"Lägg till dig själv i hardinfo2-gruppen:\n"
+"sudo usermod -a -G hardinfo2 $USER\n"
+"Samt logga ut/starta om för att grupperna ska uppdateras..."
+
+msgid ""
+"Any NVMe storage devices present are not listed.\n"
+"<b><i>udisks2</i></b> is required for NVMe devices."
+msgstr ""
+"Eventuella NVMe-lagringsenheter som finns visas inte i listan.\n"
+"<b><i>udisks2</i></b> krävs för NVMe-enheter."
 
 msgid "Platform String"
 msgstr "Plattform sträng"
@@ -2394,114 +2502,6 @@ msgid ""
 msgstr ""
 "[Inga batterier]\n"
 "Inga batterier hittades på detta system=\n"
-
-msgid "Graphics Processors"
-msgstr "Grafikprocessorer"
-
-msgid "Monitors"
-msgstr "Skärmar"
-
-msgid "PCI Devices"
-msgstr "PCI-enheter"
-
-msgid "USB Devices"
-msgstr "USB-enheter"
-
-msgid "Firmware"
-msgstr "Fast programvara"
-
-msgid "Battery"
-msgstr "Batteri"
-
-msgid "Sensors"
-msgstr "Sensorer"
-
-msgid "System DMI"
-msgstr "System DMI"
-
-msgid "Memory Devices"
-msgstr "Minnesenheter"
-
-msgid "Device Tree"
-msgstr "Enhetsträd"
-
-msgid "Resources"
-msgstr "Resurser"
-
-msgid "Released"
-msgstr "Släppt"
-
-msgid "Release Date"
-msgstr "Släppdatum"
-
-msgid "Distro and CPU Supported Profiles"
-msgstr "Profiler med stöd för distro och CPU"
-
-msgid "WSL2"
-msgstr "WSL2"
-
-msgid "Sensor"
-msgstr "Sensor"
-
-msgid "Serial Number"
-msgstr "Serienummer"
-
-msgid "Devices"
-msgstr "Enheter"
-
-msgid "Update CPU database"
-msgstr "Uppdatera databasen för processorer"
-
-msgid "Update PCI ID listing"
-msgstr "Uppdatera PCI ID-listan"
-
-msgid "Update USB ID listing"
-msgstr "Uppdatera USB ID-listan"
-
-msgid "Update EDID vendor codes"
-msgstr "Uppdatera EDID-tillverkarkoder"
-
-msgid "Update IEEE OUI vendor codes"
-msgstr "Uppdatera IEEE OUI-tillverkarkoder"
-
-msgid "Update SD card manufacturer information"
-msgstr "Uppdatera tillverkarinformation för SD-kort"
-
-msgid "Update CPU flags database"
-msgstr "Uppdatera CPU-flaggdatabasen"
-
-msgid "Gathers information about hardware devices"
-msgstr "Samlar in information om hårdvaruenheter"
-
-msgid "A copy of <i><b>pci.ids</b></i> is not available on the system."
-msgstr "En kopia av <i><b>pci.ids</b></i> finns inte tillgänglig i systemet."
-
-msgid "A full <i><b>pci.ids</b></i> is not available on the system."
-msgstr ""
-"En fullständig <i><b>pci.ids</b></i> finns inte tillgänglig på systemet."
-
-msgid ""
-"Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2 "
-"--now (systemd distro)"
-msgstr ""
-"Se till att tjänsten hardinfo2 är aktiverad+startad: sudo systemctl enable "
-"hardinfo2 --now (systemd-distro)"
-
-msgid ""
-"Add yourself to hardinfo2 group:\n"
-"sudo usermod -a -G hardinfo2 $USER\n"
-"Logout/Reboot for groups to be updated..."
-msgstr ""
-"Lägg till dig själv i hardinfo2-gruppen:\n"
-"sudo usermod -a -G hardinfo2 $USER\n"
-"Samt logga ut/starta om för att grupperna ska uppdateras..."
-
-msgid ""
-"Any NVMe storage devices present are not listed.\n"
-"<b><i>udisks2</i></b> is required for NVMe devices."
-msgstr ""
-"Eventuella NVMe-lagringsenheter som finns visas inte i listan.\n"
-"<b><i>udisks2</i></b> krävs för NVMe-enheter."
 
 msgid "Compatible"
 msgstr "Kompatibel"
@@ -5461,3 +5461,403 @@ msgstr "Broadcastadress"
 
 msgid "RAM"
 msgstr "RAM"
+
+msgid "VESA EDID"
+msgstr "VESA EDID"
+
+msgid "VESA E-EDID"
+msgstr "VESA E-EDID"
+
+msgid "EIA/CEA-861"
+msgstr "EIA/CEA-861"
+
+msgid "VESA DisplayID"
+msgstr "VESA DisplayID"
+
+msgid "VESA DisplayID 2.0"
+msgstr "VESA DisplayID 2.0"
+
+msgid "unknown"
+msgstr "okänt"
+
+msgid "VESA EDID ETB"
+msgstr "VESA EDID ETB"
+
+msgid "VESA EDID STD"
+msgstr "VESA EDID-standard"
+
+msgid "VESA EDID DTD"
+msgstr "VESA EDID DTD"
+
+msgid "EIA/CEA-861 DTD"
+msgstr "EIA/CEA-861 DTD"
+
+msgid "EIA/CEA-861 SVD"
+msgstr "EIA/CEA-861 SVD"
+
+msgid "DisplayID Type I"
+msgstr "DisplayID-typ I"
+
+msgid "DisplayID Type VI"
+msgstr "DisplayID-typ VI"
+
+msgid "DisplayID Type VII"
+msgstr "DisplayID-typ VII"
+
+msgid "undefined"
+msgstr "odefinerad"
+
+msgid "DVI"
+msgstr "DVI"
+
+msgid "HDMIa"
+msgstr "HDMIa"
+
+msgid "HDMIb"
+msgstr "HDMIb"
+
+msgid "MDDI"
+msgstr "MDDI"
+
+msgid "DisplayPort"
+msgstr "DisplayPort"
+
+msgid "DVI - Single Link"
+msgstr "DVI – enkel länk"
+
+msgid "DVI - Dual Link (Hi-Resolution)"
+msgstr "DVI – dubbellänk (hög upplösning)"
+
+msgid "DVI - Dual Link (Hi-Color)"
+msgstr "DVI – dubbellänk (hög färgkvalitet)"
+
+msgid "DVI for Consumer Electronics"
+msgstr "DVI för konsumentelektronik"
+
+msgid "PnD"
+msgstr "PnD"
+
+msgid "DFP"
+msgstr "DFP"
+
+msgid "OpenLDI - Single Link"
+msgstr "OpenLDI – Enkel länk"
+
+msgid "OpenLDI - Dual Link"
+msgstr "OpenLDI – Dubbellänk"
+
+msgid "OpenLDI for Consumer Electronics"
+msgstr "OpenLDI för konsumentelektronik"
+
+msgid "reserved"
+msgstr "reserverad"
+
+msgid "LPCM"
+msgstr "LPCM"
+
+msgid "AC-3"
+msgstr "AC-3"
+
+msgid "MPEG1 (layers 1 and 2)"
+msgstr "MPEG1 (lager 1 och 2)"
+
+msgid "MPEG1 layer 3"
+msgstr "MPEG1 lager 3"
+
+msgid "MPEG2"
+msgstr "MPEG2"
+
+msgid "AAC"
+msgstr "AAC"
+
+msgid "DTS"
+msgstr "DTS"
+
+msgid "ATRAC"
+msgstr "ATRAC"
+
+msgid "DSD"
+msgstr "DSD"
+
+msgid "DD+"
+msgstr "DD+"
+
+msgid "DTS-HD"
+msgstr "DTS-HD"
+
+msgid "MLP/Dolby TrueHD"
+msgstr "MLP/Dolby TrueHD"
+
+msgid "DST Audio"
+msgstr "DST Ljud"
+
+msgid "WMA Pro"
+msgstr "WMA Pro"
+
+msgid "unknown type"
+msgstr "okänd typ"
+
+msgid "audio"
+msgstr "ljud"
+
+msgid "video"
+msgstr "video"
+
+msgid "vendor specific"
+msgstr "leverantörsspecifikt"
+
+msgid "speaker allocation"
+msgstr "talartilldelning"
+
+msgid "Product Identification (1.x)"
+msgstr "Produktidentifiering (1.x)"
+
+msgid "Display Parameters (1.x)"
+msgstr "Visningsparametrar (1.x)"
+
+msgid "Color Characteristics (1.x)"
+msgstr "Färgegenskaper (1.x)"
+
+msgid "Type I Timing - Detailed (1.x)"
+msgstr "Typ I-timing – detaljerad (1.x)"
+
+msgid "Type II Timing - Detailed (1.x)"
+msgstr "Typ II-timing – detaljerad (1.x)"
+
+msgid "Type III Timing - Short (1.x)"
+msgstr "Typ III-timing – kort (1.x)"
+
+msgid "Type IV Timing - DMT ID Code (1.x)"
+msgstr "Typ IV-timing – DMT-ID-kod (1.x)"
+
+msgid "VESA Timing Standard (1.x)"
+msgstr "VESA-tidsstandard (1.x)"
+
+msgid "CEA Timing Standard (1.x)"
+msgstr "CEA-tidsstandard (1.x)"
+
+msgid "Video Timing Range (1.x)"
+msgstr "Videoavspelningens tidsintervall (1.x)"
+
+msgid "Product Serial Number (1.x)"
+msgstr "Produktens serienummer (1.x)"
+
+msgid "General Purpose ASCII String (1.x)"
+msgstr "Allmänt användbar ASCII-sträng (1.x)"
+
+msgid "Display Device Data (1.x)"
+msgstr "Visa enhetsdata för skärmen (1.x)"
+
+msgid "Interface Power Sequencing (1.x)"
+msgstr "Gränssnittets strömföljd (1.x)"
+
+msgid "Transfer Characteristics (1.x)"
+msgstr "Överföringsegenskaper (1.x)"
+
+msgid "Display Interface Data (1.x)"
+msgstr "Visa gränssnittsdata (1.x)"
+
+msgid "Stereo Display Interface (1.x)"
+msgstr "Stereodisplaysgränssnitt (1.x)"
+
+msgid "Type V Timing - Short (1.x)"
+msgstr "Typ V-timing – kort (1.x)"
+
+msgid "Tiled Display Topology (1.x)"
+msgstr "Kakelbaserad skärmtopologi (1.x)"
+
+msgid "Type VI Timing - Detailed (1.x)"
+msgstr "Typ VI-tidtagning – detaljerad (1.x)"
+
+msgid "Vendor specific (1.x)"
+msgstr "Leverantörsspecifik (1.x)"
+
+msgid "Product Identification"
+msgstr "Produktidentifiering"
+
+msgid "Display Parameters"
+msgstr "Visningsparametrar"
+
+msgid "Type VII - Detailed Timing"
+msgstr "Typ VII – Detaljerad tidtagning"
+
+msgid "Type VIII - Enumerated Timing Code"
+msgstr "Typ VIII – Numerisk tidskod"
+
+msgid "Type IX - Formula-based Timing"
+msgstr "Typ IX – Tidsstyrning baserad på formler"
+
+msgid "Dynamic Video Timing Range Limits"
+msgstr "Dynamiska gränser för videons tidsintervall"
+
+msgid "Display Interface Features"
+msgstr "Funktioner för displaygränssnittet"
+
+msgid "Stereo Display Interface"
+msgstr "Stereo-skärmgränssnitt"
+
+msgid "Tiled Display Topology"
+msgstr "Topologi för skärmar i kakelformat"
+
+msgid "ContainerID"
+msgstr "Container-ID"
+
+msgid "Vendor specific"
+msgstr "Leverantörsspecifikt"
+
+msgid "CTA DisplayID"
+msgstr "CTA-visnings-ID"
+
+msgid "timing extension"
+msgstr "tidsförlängning"
+
+msgid "EIA/CEA-861 extension (CEA-EXT)"
+msgstr "EIA/CEA-861-tillägget (CEA-EXT)"
+
+msgid "Video Timing Block extension (VTB-EXT)"
+msgstr "Tillägg för videotimningsblock (VTB-EXT)"
+
+msgid "EDID 2.0 extension"
+msgstr "EDID 2.0-tillägget"
+
+msgid "Display Information extension (DI-EXT)"
+msgstr "Tillägget för visning av information (DI-EXT)"
+
+msgid "Localized String extension (LS-EXT)"
+msgstr "Lokalanpassad strängutvidgning (LS-EXT)"
+
+msgid "Digital Packet Video Link extension (DPVL-EXT)"
+msgstr "Digital Packet Video Link-tillägget (DPVL-EXT)"
+
+msgid "DisplayID"
+msgstr "Visa-ID"
+
+msgid "display transfer characteristics data block"
+msgstr "visa data för överföringsegenskaper"
+
+msgid "extension block map"
+msgstr "utökningsblockkarta"
+
+msgid "manufacturer-defined extension/display device data block"
+msgstr "tillverkarspecifik datablokk för tilläggsfunktioner/visningsenhet"
+
+msgid "unknown block type"
+msgstr "okänd blocktyp"
+
+msgid "display serial number"
+msgstr "visa serienummer"
+
+msgid "unspecified text"
+msgstr "ospecificerad text"
+
+msgid "display range limits"
+msgstr "visa visningsområdets gränser"
+
+msgid "display name"
+msgstr "visningsnamn"
+
+msgid "additional white point"
+msgstr "ytterligare vitpunkt"
+
+msgid "additional standard timing identifiers"
+msgstr "ytterligare standardiserade tidsidentifierare"
+
+msgid "Display Color Management"
+msgstr "Färgkalibrering"
+
+msgid "CVT 3-byte timing codes"
+msgstr "CVT-tidskoder med 3 byte"
+
+msgid "additional standard timing"
+msgstr "ytterligare standardtidsangivelser"
+
+msgid "dummy"
+msgstr "fiktiv"
+
+msgid "manufacturer reserved descriptor"
+msgstr "tillverkaren förbehåller sig rätten att ändra beskrivningen"
+
+msgid "detailed timing descriptor"
+msgstr "detaljerad tidsbeskrivning"
+
+msgid "-bit"
+msgstr "-bit"
+
+msgid "kbps"
+msgstr "kbps"
+
+msgid "Front left and right"
+msgstr "Framför, vänster och höger"
+
+msgid "Low-frequency effects"
+msgstr "Effekter vid låga frekvenser"
+
+msgid "Front center"
+msgstr "Framför och i mitten"
+
+msgid "Rear left and right"
+msgstr "Bakre vänster och höger"
+
+msgid "Rear center"
+msgstr "Bakre mittpunkt"
+
+msgid "Hz"
+msgstr "Hz"
+
+msgid "cm"
+msgstr "cm"
+
+#, c-format
+msgid "model year %d"
+msgstr "modellår %d"
+
+#, c-format
+msgid "week %d of %d"
+msgstr "vecka %d av %d"
+
+msgctxt "x86-flag"
+msgid "SSE-3 (Prescott New Instructions)"
+msgstr "SSE-3 (Prescott – nya instruktioner)"
+
+msgctxt "x86-flag"
+msgid "Secure virtual machine: AMD-V"
+msgstr "Säker virtuell maskin: AMD-V"
+
+msgctxt "x86-flag"
+msgid ""
+"indicates if a general-protection exception (#GP) is generated when some "
+"legacy SSE instructions operate on unaligned data. Also depends on CR0 and "
+"Alignment Checking bit"
+msgstr ""
+"Indikerar om ett allmänt skyddsundantag (#GP) genereras när vissa äldre SSE-"
+"instruktioner arbetar med icke-justerad data. Beror också på CR0 och biten "
+"för justeringskontroll"
+
+msgctxt "x86-flag"
+msgid "CPUID instruction"
+msgstr "CPUID-instruktionen"
+
+msgctxt "x86-flag"
+msgid "AES instructions"
+msgstr "AES-instruktioner"
+
+msgctxt "x86-flag"
+msgid "Indirect Branch Predictor Barrier"
+msgstr "Indirekt barriär för grenprediktor"
+
+msgctxt "x86-flag"
+msgid "Single Thread Indirect Branch Predictor"
+msgstr "Enkeltrådig indirekt grenförutsägare"
+
+msgctxt "x86-flag"
+msgid "Enhanced Indirect Branch Restructed Speculation"
+msgstr "Förbättrad indirekt grenförutsägelse"
+
+msgctxt "x86-flag"
+msgid "Microarchitectural Data Sampling mitigation"
+msgstr ""
+"Åtgärd för att minska risken genom att samla in data på mikroarkitekturnivå"
+
+msgctxt "x86-flag"
+msgid "Unconditional L1D flushing"
+msgstr "Ovillkorlig rensning av L1D-cachen"

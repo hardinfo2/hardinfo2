@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: hardinfo2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-19 16:15+0200\n"
+"POT-Creation-Date: 2026-12-27 10:59+0100\n"
 "PO-Revision-Date: 2025-11-23 14:19+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <(nothing)>\n"
@@ -769,99 +769,48 @@ msgstr "_სინქრონიზაცია"
 msgid "Synchronizing: %s"
 msgstr "სინქრონიზაცია: %s"
 
-msgid "CPU Blowfish (Single-thread)"
-msgstr "CPU Blowfish (ერთი ნაკადით)"
+msgid "This Machine"
+msgstr "ეს მანქანა"
 
-msgid "CPU Blowfish (Multi-thread)"
-msgstr "CPU Blowfish (მრავალნაკადიანი)"
+msgid "Results"
+msgstr "შედეგები"
 
-msgid "CPU Blowfish (Multi-core)"
-msgstr "CPU Blowfish (მრავალბირთვიანი)"
+msgid "GPU"
+msgstr "GPU"
 
-msgid "CPU Zlib"
-msgstr "CPU Zlib"
+msgid "Storage"
+msgstr "საცავი"
 
-msgid "CPU CryptoHash"
-msgstr "CPU CryptoHash"
+msgid "CPU Config"
+msgstr "პროცესორის კონფიგურაცია"
 
-msgid "CPU Fibonacci"
-msgstr "CPU ფიბონაჩი"
+msgid "CPU"
+msgstr "პროცესორი"
 
-msgid "CPU N-Queens"
-msgstr "CPU N-Queens"
+#, c-format
+msgid "Benchmarking: <b>%s</b>."
+msgstr "წარმადობის შემოწმება: <b>%s</b>."
 
-msgid "FPU FFT"
-msgstr "FPU FFT"
+#, c-format
+msgid "Benchmarking: %s"
+msgstr "წარმადობის შემოწმება: %s"
 
-msgid "FPU Raytracing (Single-thread)"
-msgstr "FPU Raytracing (ერთნაკადიანი)"
-
-msgid "Internal Network Speed"
-msgstr "შიდა ქსელის სიჩქარე"
-
-msgid "SysBench CPU (Single-thread)"
-msgstr "SysBench CPU (ერთნაკადიანი)"
-
-msgid "SysBench CPU (Multi-thread)"
-msgstr "SysBench CPU (მრავალნაკადიანი)"
-
-msgid "SysBench CPU (Four threads)"
-msgstr "SysBench CPU (ოთხი ნაკადი)"
-
-msgid "SysBench Memory (Single-thread)"
-msgstr "SysBench მეხსიერება (ერთი ნაკადით)"
-
-msgid "SysBench Memory (Two threads)"
-msgstr "SysBench მეხსიერება (ორი ნაკადით)"
-
-msgid "SysBench Memory (Quad threads)"
-msgstr "SysBench მეხსიერება (ოთხი ნაკადით)"
-
-msgid "SysBench Memory (Multi-thread)"
-msgstr "SysBench მეხსიერება (ბევრი ნაკადით)"
-
-msgid "GPU Drawing"
-msgstr "GPU-ით ხატვა"
-
-msgid "GPU OpenGL Drawing"
-msgstr "GPU OpenGL-ით ხატვა"
-
-msgid "GPU OpenGL Drawing2"
-msgstr "GPU OpenGL-ის გამოყენებით გრაფიკის რენდერინგი"
-
-msgid "GPU Vulkan Drawing"
-msgstr "GPU Vulkan-ით ხატვა"
-
-msgid "Storage R/W Speed"
-msgstr "საცავის ჩაწერა/წაკითხვის სიჩქარე"
-
-msgid "Cache/Memory"
-msgstr "კეში/მეხსიერება"
-
-msgid "Results in events/second. Higher is better."
-msgstr "შედეგის ერთეულია მოვლენა/წმ. რაც მეტი, მით უკეთესი."
-
-msgid "Results in MiB/second. Higher is better."
-msgstr "შედეგის ერთეულია მიბ/წმ. რაც მეტი, მით უკეთესი."
-
-msgid "Results in Gbits/s. Higher is better."
-msgstr "შედეგის ერთეულია გბიტ/წმ. რაც მეტი, მით უკეთესი."
-
-msgid "Results in HIMarks. Higher is better."
-msgstr "შედეგის ერთეულია HiMark. რაც მეტი, მით უკეთესი."
+msgid "Stop"
+msgstr "გაჩერება"
 
 msgid ""
-"Results in HIMarks. Higher is better.\n"
-"Many Desktop Environments only uses software."
-msgstr ""
-"შედეგის ერთეულია HiMark. რაც მეტი, მით უკეთესი.\n"
-"ბევრი სამუშაო მაგიდის გარემო მხოლოდ პროგრამას იყენებს."
+"Please do not move your mouse\n"
+"or press any keys."
+msgstr "გთხოვთ, არ გადაადგილოთ თქვენი თაგვი და არ დააწკაპუნოთ არც ერთ ღილაზე."
 
-msgid "Results in MB/s. Higher is better."
-msgstr "შედეგის ერთეულია მბ/წმ. რაც მეტი, მით უკეთესი."
+msgid "Benchmarks"
+msgstr "წარმადობის შემოწმებები"
 
-msgid "Results in FPS. Higher is better."
-msgstr "შედეგის ერთეულია კადრი/წმ. რაც მეტი, მით უკეთესი."
+msgid "Perform tasks and compare with other systems"
+msgstr "შეასრულეთ ამოცანები და შეადარეთ სხვა სისტემებს"
+
+msgid "Receive benchmark results"
+msgstr "წარმადობის ტესტის შედეგების მიღება"
 
 #. !/ Used for an unknown value. Having it in only one place cleans up the .po
 #. * line references
@@ -958,20 +907,11 @@ msgstr "პროცესორის სახელი"
 msgid "CPU Description"
 msgstr "პროცესორის აღწერა"
 
-msgid "CPU Config"
-msgstr "პროცესორის კონფიგურაცია"
-
 msgid "Threads Available"
 msgstr "ხელმისაწვდომი ძაფები"
 
-msgid "GPU"
-msgstr "GPU"
-
 msgid "OpenGL Renderer"
 msgstr "OpenGL რენდერი"
-
-msgid "Storage"
-msgstr "საცავი"
 
 msgid "Memory"
 msgstr "მეხსიერება"
@@ -1000,45 +940,99 @@ msgstr "შუა"
 msgid "cfg_val"
 msgstr "cfg_val"
 
-msgid "This Machine"
-msgstr "ეს მანქანა"
+msgid "CPU Blowfish (Single-thread)"
+msgstr "CPU Blowfish (ერთი ნაკადით)"
 
-msgid "Results"
-msgstr "შედეგები"
+msgid "CPU Blowfish (Multi-thread)"
+msgstr "CPU Blowfish (მრავალნაკადიანი)"
 
-msgid "CPU"
-msgstr "პროცესორი"
+msgid "CPU Blowfish (Multi-core)"
+msgstr "CPU Blowfish (მრავალბირთვიანი)"
 
-#, c-format
-msgid "Benchmarking: <b>%s</b>."
-msgstr "წარმადობის შემოწმება: <b>%s</b>."
+msgid "CPU Zlib"
+msgstr "CPU Zlib"
 
-#, c-format
-msgid "Benchmarking: %s"
-msgstr "წარმადობის შემოწმება: %s"
+msgid "CPU CryptoHash"
+msgstr "CPU CryptoHash"
 
-msgid "Stop"
-msgstr "გაჩერება"
+msgid "CPU Fibonacci"
+msgstr "CPU ფიბონაჩი"
+
+msgid "CPU N-Queens"
+msgstr "CPU N-Queens"
+
+msgid "FPU FFT"
+msgstr "FPU FFT"
+
+msgid "FPU Raytracing (Single-thread)"
+msgstr "FPU Raytracing (ერთნაკადიანი)"
+
+msgid "Internal Network Speed"
+msgstr "შიდა ქსელის სიჩქარე"
+
+msgid "SysBench CPU (Single-thread)"
+msgstr "SysBench CPU (ერთნაკადიანი)"
+
+msgid "SysBench CPU (Multi-thread)"
+msgstr "SysBench CPU (მრავალნაკადიანი)"
+
+msgid "SysBench CPU (Four threads)"
+msgstr "SysBench CPU (ოთხი ნაკადი)"
+
+msgid "SysBench Memory (Single-thread)"
+msgstr "SysBench მეხსიერება (ერთი ნაკადით)"
+
+msgid "SysBench Memory (Two threads)"
+msgstr "SysBench მეხსიერება (ორი ნაკადით)"
+
+msgid "SysBench Memory (Quad threads)"
+msgstr "SysBench მეხსიერება (ოთხი ნაკადით)"
+
+msgid "SysBench Memory (Multi-thread)"
+msgstr "SysBench მეხსიერება (ბევრი ნაკადით)"
+
+msgid "GPU Drawing"
+msgstr "GPU-ით ხატვა"
+
+msgid "GPU OpenGL Drawing"
+msgstr "GPU OpenGL-ით ხატვა"
+
+msgid "GPU OpenGL Drawing2"
+msgstr "GPU OpenGL-ის გამოყენებით გრაფიკის რენდერინგი"
+
+msgid "GPU Vulkan Drawing"
+msgstr "GPU Vulkan-ით ხატვა"
+
+msgid "Storage R/W Speed"
+msgstr "საცავის ჩაწერა/წაკითხვის სიჩქარე"
+
+msgid "Cache/Memory"
+msgstr "კეში/მეხსიერება"
+
+msgid "Results in events/second. Higher is better."
+msgstr "შედეგის ერთეულია მოვლენა/წმ. რაც მეტი, მით უკეთესი."
+
+msgid "Results in MiB/second. Higher is better."
+msgstr "შედეგის ერთეულია მიბ/წმ. რაც მეტი, მით უკეთესი."
+
+msgid "Results in Gbits/s. Higher is better."
+msgstr "შედეგის ერთეულია გბიტ/წმ. რაც მეტი, მით უკეთესი."
+
+msgid "Results in HIMarks. Higher is better."
+msgstr "შედეგის ერთეულია HiMark. რაც მეტი, მით უკეთესი."
 
 msgid ""
-"Please do not move your mouse\n"
-"or press any keys."
-msgstr "გთხოვთ, არ გადაადგილოთ თქვენი თაგვი და არ დააწკაპუნოთ არც ერთ ღილაზე."
+"Results in HIMarks. Higher is better.\n"
+"Many Desktop Environments only uses software."
+msgstr ""
+"შედეგის ერთეულია HiMark. რაც მეტი, მით უკეთესი.\n"
+"ბევრი სამუშაო მაგიდის გარემო მხოლოდ პროგრამას იყენებს."
 
-msgid "Benchmarks"
-msgstr "წარმადობის შემოწმებები"
+msgid "Results in MB/s. Higher is better."
+msgstr "შედეგის ერთეულია მბ/წმ. რაც მეტი, მით უკეთესი."
 
-msgid "Perform tasks and compare with other systems"
-msgstr "შეასრულეთ ამოცანები და შეადარეთ სხვა სისტემებს"
-
-msgid "Receive benchmark results"
-msgstr "წარმადობის ტესტის შედეგების მიღება"
-
-msgid "Audio Devices"
-msgstr "აუდიიმოწყობილობები"
-
-msgid "Audio Adapter"
-msgstr "აუდიობარათი"
+msgid "Results in FPS. Higher is better."
+msgstr "შედეგის ერთეულია კადრი/წმ. რაც მეტი, მით უკეთესი."
 
 msgid "Summary"
 msgstr "შეჯამება"
@@ -1264,6 +1258,9 @@ msgstr "ვიდეობარათი"
 
 msgid "Session Display Server"
 msgstr "სესიის ჩვენების სერვერი"
+
+msgid "Audio Devices"
+msgstr "აუდიიმოწყობილობები"
 
 msgid "Input Devices"
 msgstr "შეტანის მოწყობილობები"
@@ -1603,6 +1600,9 @@ msgid ""
 msgstr ""
 "Vulkan-ის შესახებ ინფორმაციის მისაღებად საჭიროა Vulkan-ის <i><b>vulkaninfo</"
 "b></i> პროგრამა."
+
+msgid "Audio Adapter"
+msgstr "აუდიობარათი"
 
 msgid "Variable"
 msgstr "მერყევი"
@@ -2021,8 +2021,115 @@ msgstr "მომხმარებლის ინფორმაცია"
 msgid "Default Shell"
 msgstr "ნაგულისხმევი გარსი"
 
+msgid "Graphics Processors"
+msgstr "გრაფიკული პროცესორები"
+
+msgid "Monitors"
+msgstr "ეკრანები"
+
+msgid "PCI Devices"
+msgstr "PCI მოწყობილობები"
+
+msgid "USB Devices"
+msgstr "USB მოწყობილობები"
+
+msgid "Firmware"
+msgstr "მიკროკოდი"
+
+msgid "Battery"
+msgstr "ელემენტი"
+
+msgid "Sensors"
+msgstr "სენსორები"
+
+msgid "System DMI"
+msgstr "სისტემური DMI"
+
+msgid "Memory Devices"
+msgstr "მეხსიერების მოწყობილობები"
+
+msgid "Device Tree"
+msgstr "მოწყობილობების ხე"
+
+msgid "Resources"
+msgstr "რესურსები"
+
+msgid "Released"
+msgstr "გამოვიდა"
+
+msgid "Release Date"
+msgstr "გამოშვების თარიღი"
+
+msgid "Distro and CPU Supported Profiles"
+msgstr "დისტრიბუციისა და CPU-ს მხარდაჭერილი პროფილები"
+
+msgid "WSL2"
+msgstr "WSL2"
+
+msgid "Sensor"
+msgstr "სენსორი"
+
+msgid "Serial Number"
+msgstr "სერიული ნომერი"
+
 msgid "Model"
 msgstr "მოდელი"
+
+msgid "Devices"
+msgstr "მოწყობილობები"
+
+msgid "Update CPU database"
+msgstr "ცენტრალური პროცესორის მონაცემთა ბაზის განახლება"
+
+msgid "Update PCI ID listing"
+msgstr "PCI ID ჩამონათვლის განახლება"
+
+msgid "Update USB ID listing"
+msgstr "USB ID ჩამონათვლის განახლება"
+
+msgid "Update EDID vendor codes"
+msgstr "EDID მომწოდებლის კოდების განახლება"
+
+msgid "Update IEEE OUI vendor codes"
+msgstr "IEEE OUI მომწოდებლის კოდების განახლება"
+
+msgid "Update SD card manufacturer information"
+msgstr "SD ბარათის მწარმოებლის ინფორმაციის განახლება"
+
+msgid "Update CPU flags database"
+msgstr "CPU-ის ალმების მონაცემთა ბაზის განახლება"
+
+msgid "Gathers information about hardware devices"
+msgstr "აგროვებს ინფორმაციას აპარატურული მოწყობილობების შესახებ"
+
+msgid "A copy of <i><b>pci.ids</b></i> is not available on the system."
+msgstr "<i><b>pci.ids</b></i>-ის ასლი არ არის ხელმისაწვდომი სისტემაში."
+
+msgid "A full <i><b>pci.ids</b></i> is not available on the system."
+msgstr "სრულყოფილი <i><b>pci.ids</b></i> სისტემაში არ არის ხელმისაწვდომი."
+
+msgid ""
+"Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2 "
+"--now (systemd distro)"
+msgstr ""
+"დარწმუნდით, რომ hardinfo2 სერვისი ჩართულია და აქტიურია: sudo systemctl "
+"enable hardinfo2 --now (systemd-ზე დაფუძნებული დისტრიბუცია)"
+
+msgid ""
+"Add yourself to hardinfo2 group:\n"
+"sudo usermod -a -G hardinfo2 $USER\n"
+"Logout/Reboot for groups to be updated..."
+msgstr ""
+"დამატეთ თქვენი მომხმარებელი hardinfo2 ჯგუფში:\n"
+"sudo usermod -a -G hardinfo2 $USER\n"
+"გამოდით ან გადატვირთეთ სისტემა, რათა ჯგუფები განახლდეს..."
+
+msgid ""
+"Any NVMe storage devices present are not listed.\n"
+"<b><i>udisks2</i></b> is required for NVMe devices."
+msgstr ""
+"თუ NVMe ტიპის საცავი მოწყობილობა არსებობს, ის არ ჩანს სიაში. NVMe "
+"მოწყობილობებისთვის საჭიროა <b><i>udisks2</i></b>."
 
 msgid "Platform String"
 msgstr "პლატფორმის სტრიქონი"
@@ -2449,113 +2556,6 @@ msgid ""
 msgstr ""
 "[ელემენტები არ არის]\n"
 "ამ სისტემაში ელემენტები არ აღმოჩნდა\n"
-
-msgid "Graphics Processors"
-msgstr "გრაფიკული პროცესორები"
-
-msgid "Monitors"
-msgstr "ეკრანები"
-
-msgid "PCI Devices"
-msgstr "PCI მოწყობილობები"
-
-msgid "USB Devices"
-msgstr "USB მოწყობილობები"
-
-msgid "Firmware"
-msgstr "მიკროკოდი"
-
-msgid "Battery"
-msgstr "ელემენტი"
-
-msgid "Sensors"
-msgstr "სენსორები"
-
-msgid "System DMI"
-msgstr "სისტემური DMI"
-
-msgid "Memory Devices"
-msgstr "მეხსიერების მოწყობილობები"
-
-msgid "Device Tree"
-msgstr "მოწყობილობების ხე"
-
-msgid "Resources"
-msgstr "რესურსები"
-
-msgid "Released"
-msgstr "გამოვიდა"
-
-msgid "Release Date"
-msgstr "გამოშვების თარიღი"
-
-msgid "Distro and CPU Supported Profiles"
-msgstr "დისტრიბუციისა და CPU-ს მხარდაჭერილი პროფილები"
-
-msgid "WSL2"
-msgstr "WSL2"
-
-msgid "Sensor"
-msgstr "სენსორი"
-
-msgid "Serial Number"
-msgstr "სერიული ნომერი"
-
-msgid "Devices"
-msgstr "მოწყობილობები"
-
-msgid "Update CPU database"
-msgstr "ცენტრალური პროცესორის მონაცემთა ბაზის განახლება"
-
-msgid "Update PCI ID listing"
-msgstr "PCI ID ჩამონათვლის განახლება"
-
-msgid "Update USB ID listing"
-msgstr "USB ID ჩამონათვლის განახლება"
-
-msgid "Update EDID vendor codes"
-msgstr "EDID მომწოდებლის კოდების განახლება"
-
-msgid "Update IEEE OUI vendor codes"
-msgstr "IEEE OUI მომწოდებლის კოდების განახლება"
-
-msgid "Update SD card manufacturer information"
-msgstr "SD ბარათის მწარმოებლის ინფორმაციის განახლება"
-
-msgid "Update CPU flags database"
-msgstr "CPU-ის ალმების მონაცემთა ბაზის განახლება"
-
-msgid "Gathers information about hardware devices"
-msgstr "აგროვებს ინფორმაციას აპარატურული მოწყობილობების შესახებ"
-
-msgid "A copy of <i><b>pci.ids</b></i> is not available on the system."
-msgstr "<i><b>pci.ids</b></i>-ის ასლი არ არის ხელმისაწვდომი სისტემაში."
-
-msgid "A full <i><b>pci.ids</b></i> is not available on the system."
-msgstr "სრულყოფილი <i><b>pci.ids</b></i> სისტემაში არ არის ხელმისაწვდომი."
-
-msgid ""
-"Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2 "
-"--now (systemd distro)"
-msgstr ""
-"დარწმუნდით, რომ hardinfo2 სერვისი ჩართულია და აქტიურია: sudo systemctl "
-"enable hardinfo2 --now (systemd-ზე დაფუძნებული დისტრიბუცია)"
-
-msgid ""
-"Add yourself to hardinfo2 group:\n"
-"sudo usermod -a -G hardinfo2 $USER\n"
-"Logout/Reboot for groups to be updated..."
-msgstr ""
-"დამატეთ თქვენი მომხმარებელი hardinfo2 ჯგუფში:\n"
-"sudo usermod -a -G hardinfo2 $USER\n"
-"გამოდით ან გადატვირთეთ სისტემა, რათა ჯგუფები განახლდეს..."
-
-msgid ""
-"Any NVMe storage devices present are not listed.\n"
-"<b><i>udisks2</i></b> is required for NVMe devices."
-msgstr ""
-"თუ NVMe ტიპის საცავი მოწყობილობა არსებობს, ის არ ჩანს სიაში. NVMe "
-"მოწყობილობებისთვის საჭიროა <b><i>udisks2</i></b>."
 
 msgid "Compatible"
 msgstr "თავსებადია"
@@ -5552,3 +5552,404 @@ msgstr "ტრანსლირების მისამართი"
 
 msgid "RAM"
 msgstr "RAM"
+
+msgid "VESA EDID"
+msgstr "VESA EDID"
+
+msgid "VESA E-EDID"
+msgstr "VESA E-EDID"
+
+msgid "EIA/CEA-861"
+msgstr "EIA/CEA-861"
+
+msgid "VESA DisplayID"
+msgstr "VESA DisplayID"
+
+msgid "VESA DisplayID 2.0"
+msgstr "VESA DisplayID 2.0"
+
+msgid "unknown"
+msgstr "უცნობია"
+
+msgid "VESA EDID ETB"
+msgstr "VESA EDID ETB"
+
+msgid "VESA EDID STD"
+msgstr "VESA EDID სტანდარტი"
+
+msgid "VESA EDID DTD"
+msgstr "VESA EDID DTD"
+
+msgid "EIA/CEA-861 DTD"
+msgstr "EIA/CEA-861 DTD"
+
+msgid "EIA/CEA-861 SVD"
+msgstr "EIA/CEA-861 SVD"
+
+msgid "DisplayID Type I"
+msgstr "ეკრანის იდენტიფიკატორის ტიპი I"
+
+msgid "DisplayID Type VI"
+msgstr "ეკრანის იდენტიფიკატორის ტიპი VI"
+
+msgid "DisplayID Type VII"
+msgstr "ეკრანის იდენტიფიკატორი, ტიპი VII"
+
+msgid "undefined"
+msgstr "არ არის განსაზღვრული"
+
+msgid "DVI"
+msgstr "DVI"
+
+msgid "HDMIa"
+msgstr "HDMIa"
+
+msgid "HDMIb"
+msgstr "HDMIb"
+
+msgid "MDDI"
+msgstr "MDDI"
+
+msgid "DisplayPort"
+msgstr "DisplayPort"
+
+msgid "DVI - Single Link"
+msgstr "DVI - ერთი კავშირი"
+
+msgid "DVI - Dual Link (Hi-Resolution)"
+msgstr "DVI - ორმაგი კავშირი (მაღალი გარჩევადობა)"
+
+msgid "DVI - Dual Link (Hi-Color)"
+msgstr "DVI - ორმაგი კავშირი (მაღალი ხარისხი)"
+
+msgid "DVI for Consumer Electronics"
+msgstr "DVI, რომელიც განკუთვნილია მომხმარებლის ელექტრონიკისათვის"
+
+msgid "PnD"
+msgstr "პნდ"
+
+msgid "DFP"
+msgstr "DFP"
+
+msgid "OpenLDI - Single Link"
+msgstr "OpenLDI - ერთი ბმული"
+
+msgid "OpenLDI - Dual Link"
+msgstr "OpenLDI - ორმაგი კავშირი"
+
+msgid "OpenLDI for Consumer Electronics"
+msgstr "OpenLDI მომხმარებლის ელექტრონიკისათვის"
+
+msgid "reserved"
+msgstr "დარეზერვებულია"
+
+msgid "LPCM"
+msgstr "LPCM"
+
+msgid "AC-3"
+msgstr "AC-3"
+
+msgid "MPEG1 (layers 1 and 2)"
+msgstr "MPEG1 (პირველი და მეორე ფენები)"
+
+msgid "MPEG1 layer 3"
+msgstr "MPEG1-ის მესამე ფენა"
+
+msgid "MPEG2"
+msgstr "MPEG2"
+
+msgid "AAC"
+msgstr "ააჩ"
+
+msgid "DTS"
+msgstr "DTS"
+
+msgid "ATRAC"
+msgstr "ATRAC"
+
+msgid "DSD"
+msgstr "DSD"
+
+msgid "DD+"
+msgstr "DD+"
+
+msgid "DTS-HD"
+msgstr "DTS-HD"
+
+msgid "MLP/Dolby TrueHD"
+msgstr "MLP/Dolby TrueHD"
+
+msgid "DST Audio"
+msgstr "DST აუდიო"
+
+msgid "WMA Pro"
+msgstr "WMA პრო"
+
+msgid "unknown type"
+msgstr "უცნობი ტიპი"
+
+msgid "audio"
+msgstr "აუდიო"
+
+msgid "video"
+msgstr "ვიდეო"
+
+msgid "vendor specific"
+msgstr "მწარმოებლისთვის დამახასიათებელი"
+
+msgid "speaker allocation"
+msgstr "სპიკერების განაწილება"
+
+msgid "Product Identification (1.x)"
+msgstr "პროდუქტის იდენტიფიკაცია (1.x)"
+
+msgid "Display Parameters (1.x)"
+msgstr "ჩვენების პარამეტრები (1.x)"
+
+msgid "Color Characteristics (1.x)"
+msgstr "ფერების მახასიათებლები (1.x)"
+
+msgid "Type I Timing - Detailed (1.x)"
+msgstr "I ტიპის დრო - დეტალური (1.x)"
+
+msgid "Type II Timing - Detailed (1.x)"
+msgstr "II ტიპის დრო - დეტალური (1.x)"
+
+msgid "Type III Timing - Short (1.x)"
+msgstr "III ტიპის დრო - მოკლე (1.x)"
+
+msgid "Type IV Timing - DMT ID Code (1.x)"
+msgstr "ტიპი IV-ის დრო - DMT ID კოდი (1.x)"
+
+msgid "VESA Timing Standard (1.x)"
+msgstr "VESA-ს დროული სტანდარტი (1.x)"
+
+msgid "CEA Timing Standard (1.x)"
+msgstr "CEA-ს დროის სტანდარტი (1.x)"
+
+msgid "Video Timing Range (1.x)"
+msgstr "ვიდეოს დროის დიაპაზონი (1.x)"
+
+msgid "Product Serial Number (1.x)"
+msgstr "პროდუქტის სერიული ნომერი (1.x)"
+
+msgid "General Purpose ASCII String (1.x)"
+msgstr "ზოგადი დანიშნულების ASCII სტრინგი (1.x)"
+
+msgid "Display Device Data (1.x)"
+msgstr "ეკრანის მონაცემები (1.x)"
+
+msgid "Interface Power Sequencing (1.x)"
+msgstr "ინტერფეისის ენერგომომარაგების თანმიმდევრობა (1.x)"
+
+msgid "Transfer Characteristics (1.x)"
+msgstr "ტრანსფერის მახასიათებლები (1.x)"
+
+msgid "Display Interface Data (1.x)"
+msgstr "ინტერფეისის მონაცემების ჩვენება (1.x)"
+
+msgid "Stereo Display Interface (1.x)"
+msgstr "სტერეო დისპლეის ინტერფეისი (1.x)"
+
+msgid "Type V Timing - Short (1.x)"
+msgstr "V ტიპის დრო - მოკლე (1.x)"
+
+msgid "Tiled Display Topology (1.x)"
+msgstr "ფილაკებით მოწყობილი ეკრანის ტოპოლოგია (1.x)"
+
+msgid "Type VI Timing - Detailed (1.x)"
+msgstr "VI ტიპის დრო - დეტალური (1.x)"
+
+msgid "Vendor specific (1.x)"
+msgstr "მწარმოებლისთვის დამახასიათებელი (1.x)"
+
+msgid "Product Identification"
+msgstr "პროდუქტის იდენტიფიკაცია"
+
+msgid "Display Parameters"
+msgstr "ჩვენების პარამეტრები"
+
+msgid "Type VII - Detailed Timing"
+msgstr "ტიპი VII - დეტალური დროის განრიგი"
+
+msgid "Type VIII - Enumerated Timing Code"
+msgstr "ტიპი VIII - ჩამოთვლილი დროის კოდი"
+
+msgid "Type IX - Formula-based Timing"
+msgstr "ტიპი IX - ფორმულის საფუძველზე დადგენილი დრო"
+
+msgid "Dynamic Video Timing Range Limits"
+msgstr "დინამიკური ვიდეოს დროის ლიმიტები"
+
+msgid "Display Interface Features"
+msgstr "ეკრანის ინტერფეისის ფუნქციები"
+
+msgid "Stereo Display Interface"
+msgstr "სტერეო დისპლეის ინტერფეისი"
+
+msgid "Tiled Display Topology"
+msgstr "ფილებით მოწყობილი დისპლეის ტოპოლოგია"
+
+msgid "ContainerID"
+msgstr "კონტეინერის ID"
+
+msgid "Vendor specific"
+msgstr "მწარმოებლისთვის დამახასიათებელი"
+
+msgid "CTA DisplayID"
+msgstr "CTA DisplayID"
+
+msgid "timing extension"
+msgstr "ხანგრძლივობის გაზრდა"
+
+msgid "EIA/CEA-861 extension (CEA-EXT)"
+msgstr "EIA/CEA-861-ის გაფართოება (CEA-EXT)"
+
+msgid "Video Timing Block extension (VTB-EXT)"
+msgstr "ვიდეო ტაიმინგ ბლოკის გაფართოება (VTB-EXT)"
+
+msgid "EDID 2.0 extension"
+msgstr "EDID 2.0 დანამატი"
+
+msgid "Display Information extension (DI-EXT)"
+msgstr "ინფორმაციის ჩვენების დანამატი (DI-EXT)"
+
+msgid "Localized String extension (LS-EXT)"
+msgstr "ლოკალიზებული სტრიქონის დამატება (LS-EXT)"
+
+msgid "Digital Packet Video Link extension (DPVL-EXT)"
+msgstr "ციფრული პაკეტური ვიდეო კავშირის დამატება (DPVL-EXT)"
+
+msgid "DisplayID"
+msgstr "ჩვენების იდენტიფიკატორი"
+
+msgid "display transfer characteristics data block"
+msgstr "ჩვენიხეთ ტრანსფერის მახასიათებლების მონაცემების ბლოკი"
+
+msgid "extension block map"
+msgstr "გაფართოებული ბლოკის რუკა"
+
+msgid "manufacturer-defined extension/display device data block"
+msgstr ""
+"მწარმოებლის მიერ განსაზღვრული დამატებითი/ეკრანის მოწყობილობის მონაცემების "
+"ბლოკი"
+
+msgid "unknown block type"
+msgstr "უცნობი ტიპის ბლოკი"
+
+msgid "display serial number"
+msgstr "სერიული ნომრის ჩვენება"
+
+msgid "unspecified text"
+msgstr "უცნობი ტექსტი"
+
+msgid "display range limits"
+msgstr "მონიშნეთ დიაპაზონის ლიმიტები"
+
+msgid "display name"
+msgstr "ჩვენების სახელი"
+
+msgid "additional white point"
+msgstr "დამატებითი თეთრი წერტილი"
+
+msgid "additional standard timing identifiers"
+msgstr "დამატებითი სტანდარტული დროის იდენტიფიკატორები"
+
+msgid "Display Color Management"
+msgstr "ფერის მართვის ჩვენება"
+
+msgid "CVT 3-byte timing codes"
+msgstr "CVT 3-ბაიტიანი დროის კოდები"
+
+msgid "additional standard timing"
+msgstr "დამატებითი სტანდარტული დრო"
+
+msgid "dummy"
+msgstr "მაკეტი"
+
+msgid "manufacturer reserved descriptor"
+msgstr "მწარმოებელმა შეინარჩუნა აღწერილობა"
+
+msgid "detailed timing descriptor"
+msgstr "დეტალური დროის აღმწერი"
+
+msgid "-bit"
+msgstr "-ბიტი"
+
+msgid "kbps"
+msgstr "კბპს"
+
+msgid "Front left and right"
+msgstr "წინა მარცხენა და მარჯვენა"
+
+msgid "Low-frequency effects"
+msgstr "ხშირად დაბალი სიხშირის ეფექტები"
+
+msgid "Front center"
+msgstr "წინ, ცენტრში"
+
+msgid "Rear left and right"
+msgstr "უკანა მარცხენა და მარჯვენა"
+
+msgid "Rear center"
+msgstr "უკანა ცენტრი"
+
+msgid "Hz"
+msgstr "ჰც"
+
+msgid "cm"
+msgstr "სმ"
+
+#, c-format
+msgid "model year %d"
+msgstr "წლიური მოდელი %d"
+
+#, c-format
+msgid "week %d of %d"
+msgstr "კვირა %d, %d-დან"
+
+msgctxt "x86-flag"
+msgid "SSE-3 (Prescott New Instructions)"
+msgstr "SSE-3 (პრესკოტის ახალი ინსტრუქციები)"
+
+msgctxt "x86-flag"
+msgid "Secure virtual machine: AMD-V"
+msgstr "უსაფრთხო ვირტუალური მანქანა: AMD-V"
+
+msgctxt "x86-flag"
+msgid ""
+"indicates if a general-protection exception (#GP) is generated when some "
+"legacy SSE instructions operate on unaligned data. Also depends on CR0 and "
+"Alignment Checking bit"
+msgstr ""
+"აღნიშნავს, წარმოიქმნება თუ არა ზოგადი დაცვის გამონაკლისი (#GP), როდესაც "
+"ზოგიერთი ძველი SSE ინსტრუქცია არასწორად განლაგებულ მონაცემებზე მუშაობს. "
+"ასევე, დამოკიდებულია CR0-ზე და გასწორების შემოწმების ბიტზე"
+
+msgctxt "x86-flag"
+msgid "CPUID instruction"
+msgstr "CPUID ინსტრუქცია"
+
+msgctxt "x86-flag"
+msgid "AES instructions"
+msgstr "AES ინსტრუქციები"
+
+msgctxt "x86-flag"
+msgid "Indirect Branch Predictor Barrier"
+msgstr "უშუალო ფილიალის პროგნოზირების ბარიერი"
+
+msgctxt "x86-flag"
+msgid "Single Thread Indirect Branch Predictor"
+msgstr "ერთხაზიანი პროცესორის არაპირდაპირი გადახრის პროგნოზირების მექანიზმი"
+
+msgctxt "x86-flag"
+msgid "Enhanced Indirect Branch Restructed Speculation"
+msgstr "გაუმჯობესებული არაპირდაპირი ფილიალის რესტრუქტურირებული პროგნოზი"
+
+msgctxt "x86-flag"
+msgid "Microarchitectural Data Sampling mitigation"
+msgstr "მიკროარქიტექტურული მონაცემების შერჩევის რისკის შემცირება"
+
+msgctxt "x86-flag"
+msgid "Unconditional L1D flushing"
+msgstr "უპირობო L1D კეშის გაწმენდა"

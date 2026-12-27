@@ -1202,6 +1202,7 @@ static gboolean sync_one(gpointer data)
     send_request_for_net_action(sna);
 
 out:
+    g_clear_error(&sna->error);
     if (sync_pending_actions > 0) {
         sync_pending_actions--;
         if (sync_pending_actions == 0)

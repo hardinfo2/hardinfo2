@@ -224,6 +224,8 @@ int main(int argc, char **argv)
 	            *pos=0;
 		    poslen=strlen(pos+1);
 		    plen=strlen(p);
+		    // Compare UTF-8 lead bytes as unsigned, even when char is signed.
+		    gboolean is_heading = (guchar)*p > ' ' && *p != '-' && *p != '*';
 		    //stop before printing new header/module
 		    if((active==1) && (poslen>=2) && (((*(pos+1)=='*') && (*(pos+2)=='*'))) ) {active=-1;} //next is module
 		    if((active>=2) && (poslen>=2) && (((*(pos+1)=='-') && (*(pos+2)=='-')) || ((*(pos+1)=='*') && (*(pos+2)=='*'))) ) {if(active==2) active=-1; else active=0;} //next is heading/module
@@ -231,11 +233,11 @@ int main(int argc, char **argv)
 		    if(strcmp(params.topic,"getlist")==0) {
 		        if((*(p+0)==' ') && (*(p+3)=='-')) {active=4;}//subblock
 		        if((*(p+0)=='-') && (*(p+1)!='-')) {active=3;}//subheading
-		        if((*(p+0)!='-') && (*(p+0)>32) && (*(p+0)!='*')) {active=1;}//heading
+		        if(is_heading) {active=1;}//heading
 		        if(active) g_print("%s\n",p);
 		        active=0;
 		    } else {
-		        if((*(p+0)!='-') && (*(p+0)>32) && (*(p+0)!='*')) {if(header) g_free(header);header=g_strdup(p);}//heading
+		        if(is_heading) {if(header) g_free(header);header=g_strdup(p);}//heading
 		        //if((*(p+0)=='-') && (*(p+1)!='-')) {if(header) header=g_strconcat(header,p,NULL); else header=g_strdup(p);}//subheading
 		        //start
 			if((active==0) && (plen>=(4+strlen(params.topic))) && (g_ascii_strncasecmp(p+4,params.topic,strlen(params.topic))==0) ) {active=4;if(header) g_print("%s\n",header);}//subblock

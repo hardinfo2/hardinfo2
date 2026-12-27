@@ -18,12 +18,14 @@
   <name xml:lang="de">Hardinfo2</name>
   <name xml:lang="es">Hardinfo2</name>
   <name xml:lang="zh_CN">Hardinfo2</name>
+  <name xml:lang="zh_TW">Hardinfo2</name>
 
   <summary>System Information and Benchmark</summary>
   <summary xml:lang="fr">Informations système et analyse comparative</summary>
   <summary xml:lang="de">Systeminformationen und Benchmark</summary>
   <summary xml:lang="es">Información del sistema y punto de referencia</summary>
   <summary xml:lang="zh_CN">系统信息和基准</summary>
+  <summary xml:lang="zh_TW">系統資訊與效能測試</summary>
 
   <description>
     <p>Hardinfo2 offers System Information and Benchmark for Linux Systems. It is able to obtain information from both hardware and basic software. It can benchmark your system and compare to other machines online.</p>
@@ -41,6 +43,9 @@
     <p xml:lang="zh_CN">Hardinfo2 提供 Linux 系统的系统信息和基准测试。它能够从硬件和基础软件中获取信息。它可以对您的系统进行基准测试并与在线其他机器进行比较。</p>
     <p xml:lang="zh_CN">您可以找到以下信息：CPU 速度、GPU 和显卡速度、内部网络速度基准、加载的 Linux 硬件驱动程序和模块。 sysinfo 例如安装了哪些开发工具、内存 dmi 和 spd 信息、发行版/操作系统信息、有关 pcie 和 usb 等组件的 hwinfo。</p>
     <p xml:lang="zh_CN">而且它都是免费和开源软件（FOSS），因此我们可以一起更改和添加到程序中。请参阅下面的源代码链接，我们共同保证源代码的安全。</p>
+    <p xml:lang="zh_TW">Hardinfo2 為 Linux 系統提供系統資訊與效能測試功能。它能取得硬體與基礎軟體的各項資訊，並為您的系統進行效能測試，與線上的其他電腦比較。</p>
+    <p xml:lang="zh_TW">您可以查看多項資訊，包括 CPU 速度、GPU 與繪圖效能、本機網路速度效能測試，以及已載入的 Linux 硬體驅動程式與模組；也能檢視系統資訊，例如已安裝的開發工具、記憶體 DMI 與 SPD 資訊、發行版與作業系統資訊，以及 PCIe、USB 等元件的硬體資訊。</p>
+    <p xml:lang="zh_TW">此外，本程式完全是自由及開放原始碼軟體（FOSS），歡迎大家一起修改與新增功能。請參閱下方的原始碼連結，讓我們共同維護原始碼的安全可靠。</p>
   </description>
 
   <url type="homepage">https://hardinfo2.org</url>
@@ -87,5 +92,6 @@
     <lang>ru</lang>
     <lang>tr</lang>
     <lang>zh_CN</lang>
+    <lang>zh_TW</lang>
   </languages>
 </component>

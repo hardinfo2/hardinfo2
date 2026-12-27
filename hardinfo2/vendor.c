@@ -143,9 +143,9 @@ static int read_from_vendor_ids(const char *path) {
         else if (VEN_CHK("match_string_prefix_case "))
             mrule = VENDOR_MATCH_RULE_WORD_PREFIX_MATCH_CASE;
         else if (VEN_CHK("match_string_suffix "))
-            mrule = VENDOR_MATCH_RULE_WORD_PREFIX_IGNORE_CASE;
+            mrule = VENDOR_MATCH_RULE_WORD_SUFFIX_IGNORE_CASE;
         else if (VEN_CHK("match_string_suffix_case "))
-            mrule = VENDOR_MATCH_RULE_WORD_PREFIX_MATCH_CASE;
+            mrule = VENDOR_MATCH_RULE_WORD_SUFFIX_MATCH_CASE;
         else if (VEN_CHK("match_string_num_prefix "))
             mrule = VENDOR_MATCH_RULE_NUM_PREFIX_IGNORE_CASE;
         else if (VEN_CHK("match_string_num_prefix_case "))
@@ -557,12 +557,12 @@ vendor_list vendors_match_core(const gchar *str, int limit) {
                     standard_match_work(strcasestr_word_suffix);
                     break;
                 case VENDOR_MATCH_RULE_NUM_PREFIX_IGNORE_CASE:
-                    if ((m = strstr_word_prefix(passes[pass-1], v->match_string)))
+                    if ((m = strcasestr_word_prefix(passes[pass-1], v->match_string)))
                         if (isdigit(m[v->ms_length]))
                             standard_match_work_inner();
                     break;
                 case VENDOR_MATCH_RULE_NUM_PREFIX_MATCH_CASE:
-                    if ((m = strcasestr_word_prefix(passes[pass-1], v->match_string)))
+                    if ((m = strstr_word_prefix(passes[pass-1], v->match_string)))
                         if (isdigit(m[v->ms_length]))
                             standard_match_work_inner();
                     break;

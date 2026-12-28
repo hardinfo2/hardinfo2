@@ -108,7 +108,7 @@ int main(int argc, char **argv)
         g_print
             (_(/*!/ %d will be latest year of copyright*/ "Copyright (C) 2003-2023 L. A. F. Pereira. 2024-%d Hardinfo2 Project.\n\n"), RELEASE_YEAR );
 
-	g_print(N_("Compile-time options:\n"
+	g_print(_("Compile-time options:\n"
 		"  Release version:  %s (%s)\n"
 		"  LibSoup version:  %s\n"
 		"  OpenGL version :  %s\n"

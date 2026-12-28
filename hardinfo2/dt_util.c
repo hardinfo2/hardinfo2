@@ -576,7 +576,7 @@ char *dtr_list_byte(uint8_t *bytes, unsigned long count) {
     char *ret, *dest;
     uint32_t v;
     unsigned long i;
-    const size_t buf_size = count * 4 + 1;
+    const size_t buf_size = count * 4 + 3;
     dest = ret = g_malloc(buf_size);
     memset(ret, 0, buf_size);
     *dest++='[';
@@ -715,7 +715,7 @@ char *dtr_list_interrupts(dtr_obj *obj) {
     return ret;
 
 intr_err:
-    return dtr_list_hex(obj->data_int, obj->length);
+    return dtr_list_hex(obj->data_int, obj->length / 4);
 
 }
 

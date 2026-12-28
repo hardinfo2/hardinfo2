@@ -179,6 +179,7 @@ gboolean null_if_empty(gchar **str) {
                 return FALSE;
             p++;
         }
+        g_free(*str);
         *str = NULL;
     }
     return TRUE;
@@ -226,7 +227,7 @@ dmi_mem_socket *dmi_mem_socket_new(dmi_handle h) {
     g_free(ah_str);
     g_free(h_str);
 
-    if (!g_str_has_prefix(s->size_str, empty_mem_str)) {
+    if (!s->size_str || !g_str_has_prefix(s->size_str, empty_mem_str)) {
         s->populated = 1;
 
         s->form_factor = dmidecode_match("Form Factor", &dtm, &h);
@@ -295,6 +296,7 @@ dmi_mem_socket *dmi_mem_socket_new(dmi_handle h) {
                 s->mfgr = g_strdup(JEDEC_MFG_STR(s->mfgr_bank, s->mfgr_index));
             }
         }
+        g_free(mfgr_id_str);
 
         /*FIXME: Move to SPD
         if (s->mfgr && !s->has_jedec_mfg_id && strlen(s->mfgr) == 4) {

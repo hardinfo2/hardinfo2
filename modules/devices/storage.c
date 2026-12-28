@@ -280,7 +280,7 @@ gboolean __scan_udisks2_devices(void) {
             }
         }
         if (icon == NULL && disk->ejectable && g_strcmp0(disk->connection_bus, "usb") == 0) {
-	    if(strstr(disk->model,"CRW") || strstr(disk->model,"CARD") || strstr(disk->model,"SD/MMC"))
+	    if(disk->model && (strstr(disk->model,"CRW") || strstr(disk->model,"CARD") || strstr(disk->model,"SD/MMC")))
 	       icon = "media-sd";
 	    else
 	       icon = "media-usb";
@@ -348,7 +348,7 @@ gboolean __scan_udisks2_devices(void) {
         }
 
         if ( (strstr(disk->block_dev, "mmcblk")) ||
-	     (disk->connection_bus && strstr(disk->connection_bus, "usb") && (strstr(disk->model,"SD/MMC"))) ) { 
+	     (disk->connection_bus && strstr(disk->connection_bus, "usb") && disk->model && strstr(disk->model,"SD/MMC")) ) { 
 	    gchar *st=NULL, *p, *path=NULL;
 	    if(strstr(disk->block_dev, "mmcblk")) {
 	        path=g_strdup_printf("/run/hardinfo2/mmc%c_ios", disk->block_dev[6]);
@@ -357,9 +357,11 @@ gboolean __scan_udisks2_devices(void) {
 	        path=g_strdup_printf("/run/hardinfo2/mmc2_ios");
 		if(!g_file_get_contents( path, &st, NULL, NULL) || !st || !strlen(st)) {
 		    g_free(st);st=NULL;
+		    g_free(path);
 		    path=g_strdup_printf("/run/hardinfo2/mmc1_ios");
 		    if(!g_file_get_contents( path, &st, NULL, NULL) || !st || !strlen(st)) {
 		        g_free(st);st=NULL;
+		        g_free(path);
 		        path=g_strdup_printf("/run/hardinfo2/mmc0_ios");
 			g_file_get_contents( path, &st, NULL, NULL);
 		    }
@@ -420,20 +422,24 @@ gboolean __scan_udisks2_devices(void) {
 	    unsigned int sslc=0, smlc=0, seol=0;
 
 	    g_file_get_contents(path=g_strdup_printf("/sys/block/%s/device/date",disk->block_dev),&sdate,NULL,NULL);g_free(path);
-	    if(g_file_get_contents(path=g_strdup_printf("/sys/block/%s/device/life_time",disk->block_dev),&st,NULL,NULL))
-	        if(sscanf(st,"%x %x",&sslc,&smlc)==2) g_free(st);
+	    if(g_file_get_contents(path=g_strdup_printf("/sys/block/%s/device/life_time",disk->block_dev),&st,NULL,NULL)) {
+	        if(sscanf(st,"%x %x",&sslc,&smlc)!=2) { sslc=0; smlc=0; }
+	        g_free(st);
+	    }
 	    g_free(path);
-	    if(g_file_get_contents(path=g_strdup_printf("/sys/block/%s/device/pre_eol_info",disk->block_dev),&st,NULL,NULL))
-	        if(sscanf(st,"%x",&seol)==1) g_free(st);
+	    if(g_file_get_contents(path=g_strdup_printf("/sys/block/%s/device/pre_eol_info",disk->block_dev),&st,NULL,NULL)) {
+	        if(sscanf(st,"%x",&seol)!=1) seol=0;
+	        g_free(st);
+	    }
 	    g_free(path);
 
 	    if(sslc>=1 && sslc<11) ssslc=g_strdup_printf("%u%% - %u%% used", (sslc-1)*10, sslc*10);
-	    else if(sslc==11) ssslc=_("Lifetime exceeded");
-	    else ssslc=_("Unknown");
+	    else if(sslc==11) ssslc=g_strdup(_("Lifetime exceeded"));
+	    else ssslc=g_strdup(_("Unknown"));
 
 	    if(smlc>=1 && smlc<11) ssmlc=g_strdup_printf("%u%% - %u%% used", (smlc-1)*10, smlc*10);
-	    else if(smlc==11) ssmlc=_("Lifetime exceeded");
-	    else ssmlc=_("Unknown");
+	    else if(smlc==11) ssmlc=g_strdup(_("Lifetime exceeded"));
+	    else ssmlc=g_strdup(_("Unknown"));
 
 	    if(seol==1) sseol=_("Normal");
 	    else if(seol==2) sseol=_("Warning >80%% used");
@@ -452,6 +458,8 @@ gboolean __scan_udisks2_devices(void) {
 					      ssslc,ssmlc,sseol
 					  );
 	    g_free(sdate);
+	    g_free(ssslc);
+	    g_free(ssmlc);
 	    g_free(sseol);
 	}
 

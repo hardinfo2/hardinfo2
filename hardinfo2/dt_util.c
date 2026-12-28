@@ -411,8 +411,9 @@ char *dtr_get_prop_str(dtr *s, dtr_obj *node, const char *name) {
 
     ptmp = g_strdup_printf("%s/%s", (node == NULL) ? "" : node->path, name);
     prop = dtr_obj_read(s, ptmp);
-    if (prop != NULL && prop->data != NULL) {
-        ret = g_strdup(prop->data_str);
+    if (prop != NULL) {
+        if (prop->data != NULL)
+            ret = g_strdup(prop->data_str);
         dtr_obj_free(prop);
     }
     g_free(ptmp);
@@ -727,7 +728,13 @@ char *dtr_list_reg(dtr_obj *obj) {
 
     acells = dtr_inh_find(obj, "#address-cells", 2);
     scells = dtr_inh_find(obj, "#size-cells", 2);
-    tup_len = acells + scells;
+    uint64_t tup_cells = (uint64_t)acells + (uint64_t)scells;
+    if (tup_cells == 0 || tup_cells > UINT32_MAX / 4) {
+        dtr_msg(obj->dt, "Invalid tuple length (#address-cells:%u + #size-cells:%u) for %s\n",
+            acells, scells, obj->path);
+        return dtr_list_hex(obj->data, obj->length / 4);
+    }
+    tup_len = (uint32_t)tup_cells;
     extra = obj->length % (tup_len * 4);
     consumed = 0; /* bytes */
 
@@ -742,7 +749,7 @@ char *dtr_list_reg(dtr_obj *obj) {
 
     next = obj->data_int;
     consumed = 0;
-    while (consumed + (tup_len * 4) <= obj->length) {
+    while (obj->length - consumed >= (tup_len * 4)) {
         tup_str = dtr_list_hex(next, tup_len);
         ret = appfsp(ret, "<%s>", tup_str);
         g_free(tup_str);

@@ -570,7 +570,7 @@ static Distro parse_os_release(void)
     }
 
     //Based on Alpine Linux add to distro string
-    if(pretty_name && !g_str_equal(id, "alpine")  && g_file_get_contents("/etc/alpine-release", &contents , NULL, NULL) ) {
+    if(pretty_name && g_strcmp0(id, "alpine") != 0 && g_file_get_contents("/etc/alpine-release", &contents , NULL, NULL) ) {
         gchar *t,*p=contents;
         while(*p && ((*p>'9') || (*p<'0'))) p++;
 	strend(p,' ');
@@ -578,18 +578,18 @@ static Distro parse_os_release(void)
         g_free(contents);
     } else
     //Based on Fedora Linux add to distro string
-    if(pretty_name && !g_str_equal(id, "fedora")  && g_file_get_contents("/etc/fedora-release", &contents , NULL, NULL) ) {
+    if(pretty_name && g_strcmp0(id, "fedora") != 0 && g_file_get_contents("/etc/fedora-release", &contents , NULL, NULL) ) {
         gchar *t,*p=contents;
         while(*p && ((*p>'9') || (*p<'0'))) p++;
 	strend(p,' ');
-	if(g_str_equal(id,"altlinux")) {/*ALT Linux is not directly based on redhat/fedora anymore - was based on redhat*/}
+	if(g_strcmp0(id,"altlinux") == 0) {/*ALT Linux is not directly based on redhat/fedora anymore - was based on redhat*/}
         else {
 	  t=pretty_name; pretty_name=g_strdup_printf("%s - Fedora %s", t,p); g_free(t);
 	}
         g_free(contents);
     } else
     //Based on RedHat Linux add to distro string
-    if(pretty_name && !g_str_equal(id, "rhel") && !g_str_equal(id, "fedora") && g_file_get_contents("/etc/redhat-release", &contents , NULL, NULL) ) {
+    if(pretty_name && g_strcmp0(id, "rhel") != 0 && g_strcmp0(id, "fedora") != 0 && g_file_get_contents("/etc/redhat-release", &contents , NULL, NULL) ) {
         gchar *t,*p=contents;
         while(*p && ((*p>'9') || (*p<'0'))) p++;
 	strend(p,' ');
@@ -601,8 +601,8 @@ static Distro parse_os_release(void)
 	//RHEL8=>FC28
 	//RHEL9=>FC34
 	//RHEL10=>FC40
-	if(g_str_equal(id,"altlinux")) {/*ALT Linux is not directly based on redhat/fedora anymore - was based on redhat*/}
-        else if(g_str_equal(id,"openmandriva")) {/*Mandriva is not based on redhat/fedora anymore - was based on RH5.1*/}
+	if(g_strcmp0(id,"altlinux") == 0) {/*ALT Linux is not directly based on redhat/fedora anymore - was based on redhat*/}
+        else if(g_strcmp0(id,"openmandriva") == 0) {/*Mandriva is not based on redhat/fedora anymore - was based on RH5.1*/}
 	else if(atoi(p)>=19){//hmm, distro should have had fedora-release
             t=pretty_name; pretty_name=g_strdup_printf("%s - Fedora %s", t,p); g_free(t);
 	} else {
@@ -611,13 +611,13 @@ static Distro parse_os_release(void)
         g_free(contents);
     }
     //Based on Arch Linux add to distro string
-    if(pretty_name && !g_str_equal(id, "arch") && g_file_get_contents("/etc/arch-release", &contents , NULL, NULL) ) {
+    if(pretty_name && g_strcmp0(id, "arch") != 0 && g_file_get_contents("/etc/arch-release", &contents , NULL, NULL) ) {
        gchar *t;
        t=pretty_name; pretty_name=g_strdup_printf("%s - Arch Linux", t); g_free(t);
        g_free(contents);
     }
     //Based on Slackware add to distro string
-    if(pretty_name && !g_str_equal(id, "slackware") && g_file_get_contents("/etc/slackware-version", &contents , NULL, NULL) ) {
+    if(pretty_name && g_strcmp0(id, "slackware") != 0 && g_file_get_contents("/etc/slackware-version", &contents , NULL, NULL) ) {
        gchar *t;
        t=pretty_name; pretty_name=g_strdup_printf("%s - Slackware", t); g_free(t);
        g_free(contents);
@@ -639,7 +639,7 @@ static Distro parse_os_release(void)
        g_free(contents);
     }
     //use APT to find distro
-    if (pretty_name && (g_str_equal(id, "debian") ||g_str_equal(id, "ubuntu")) ) {
+    if (pretty_name && (g_strcmp0(id, "debian") == 0 || g_strcmp0(id, "ubuntu") == 0) ) {
       apt_flavors_scan(&pretty_name,&codename,&id,&orig_id,&orig_name);
     }
 

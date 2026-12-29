@@ -330,17 +330,21 @@ static void net_get_iface_type(gchar * name, gchar ** type, gchar ** icon, NetIn
 #ifdef HAS_LINUX_WE
 const char *wifi_bars(int signal, int noise)
 {
-    signal = -signal;
+    int quality = 0;
 
-    if (signal > 80)
+    /* Map -100 to -50 dBm to 0-100% before applying the bar thresholds. */
+    if (signal < 0)
+        quality = 2 * (CLAMP(signal, -100, -50) + 100);
+
+    if (quality > 80)
         return "▰▰▰▰▰";
-    if (signal > 55)
+    if (quality > 55)
         return "▰▰▰▰▱";
-    if (signal > 30)
+    if (quality > 30)
         return "▰▰▰▱▱";
-    if (signal > 15)
+    if (quality > 15)
         return "▰▰▱▱▱";
-    if (signal > 5)
+    if (quality > 5)
         return "▰▱▱▱▱";
     return "▱▱▱▱▱";
 }

@@ -47,9 +47,9 @@ static const gchar* get_module_icon(const char *modname, const char *path)
         if (*p == '_') *p = '-';
     }
     //printf("LOOKUP %s\n",modname_temp);
-    if(!json_object_has_member(icons, modname_temp)) return NULL;
-
-    const gchar *icon=json_object_get_string_member(icons, modname_temp);
+    const gchar *icon = NULL;
+    if (json_object_has_member(icons, modname_temp))
+        icon = json_object_get_string_member(icons, modname_temp);
     g_free(modname_temp);
     //if(icon) printf("Found %s\n",(gchar *)icon); else printf("\n");
     return icon;
@@ -90,11 +90,14 @@ void scan_modules_do(void) {
     gchar *module_icons;
     GList *list=NULL,*a;
     const gchar *icon;
-    gchar *icon_json=NULL;
+    gchar *icon_json;
     JsonNode *root=NULL;
 
-    if(parser) g_object_unref(parser);
-    if(icon_json) g_free(icon_json);
+    if (parser) {
+        icons = NULL;
+        g_object_unref(parser);
+        parser = NULL;
+    }
 
     icon_json = g_build_filename(g_get_user_config_dir(),"hardinfo2", "kernel-module-icons.json",NULL);
     if (!g_file_test(icon_json, G_FILE_TEST_EXISTS)){
@@ -105,11 +108,12 @@ void scan_modules_do(void) {
       parser = json_parser_new();
       if (json_parser_load_from_file(parser, icon_json, NULL)){
 	root = json_parser_get_root(parser);
-	if (json_node_get_node_type(root) == JSON_NODE_OBJECT){
+	if (root && json_node_get_node_type(root) == JSON_NODE_OBJECT){
 	  icons = json_node_get_object(root);
 	}
       }
     }
+    g_free(icon_json);
 
     if (!_module_hash_table) { _module_hash_table = g_hash_table_new(g_str_hash, g_str_equal); }
 

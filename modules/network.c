@@ -352,13 +352,19 @@ void scan_route(gboolean reload)
 			  g_strfreev(sv);
 		       }
 		    } else {
-		        __routing_table = h_strdup_cprintf("%s / %s=%s|%s|/%s\n",
+		        const gchar *mask = strchr(v[0], '/');
+		        if (!mask) {
+		            struct in_addr addr;
+		            /* ip route omits /32 for IPv4 host routes. */
+		            mask = inet_pton(AF_INET, v[0], &addr) == 1 ? "/32" : "/0";
+		        }
+		        __routing_table = h_strdup_cprintf("%s / %s=%s|%s|%s\n",
                                              __routing_table,
 					     v[0],//dest
 					     v[2],//gateway
 					     v[4],//interface
 					     "",//flags
-					     "0");//mask
+					     mask);
 		    }
 	        }
 	    }

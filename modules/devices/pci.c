@@ -80,6 +80,16 @@ static const gchar *find_icon_for_class(uint32_t class)
     return "pci.svg";
 }
 
+/* escape text for Pango markup when the output is displayed as markup
+ * (GUI and HTML report); plain text output keeps the original text */
+static gchar *markup_escape_or_dup(const gchar *str) {
+    if (!str)
+        return NULL;
+    if (params.markup_ok)
+        return g_markup_escape_text(str, -1);
+    return g_strdup(str);
+}
+
 static gchar *_pci_dev(const pcid *p, gchar *icons) {
     gchar *str;
     const gchar *class, *vendor, *svendor, *product, *sproduct, *lproduct;
@@ -95,19 +105,30 @@ static gchar *_pci_dev(const pcid *p, gchar *icons) {
     lproduct = p->device_id_str ? p->device_id_str : p->class_str;
     lproduct = UNKIFNULL_AC(lproduct);
 
+    /* device and vendor names from pci.ids may contain markup characters */
+    gchar *eclass = markup_escape_or_dup(class);
+    gchar *evendor = markup_escape_or_dup(vendor);
+    gchar *esvendor = markup_escape_or_dup(svendor);
+    gchar *eproduct = markup_escape_or_dup(product);
+    gchar *esproduct = markup_escape_or_dup(sproduct);
+
+    /* lproduct and vendor are plain text; vendor_match_tag() returns markup
+     * when params.fmt_opts has FMT_OPT_PANGO, so only the plain parts are escaped */
+    gchar *elproduct = markup_escape_or_dup(lproduct);
     gchar *ven_tag = vendor_match_tag(p->vendor_id_str, params.fmt_opts);
     gchar *sven_tag = vendor_match_tag(p->sub_vendor_id_str, params.fmt_opts);
     if (ven_tag) {
         if (sven_tag && p->vendor_id != p->sub_vendor_id) {
-            name = g_strdup_printf("%s %s %s", sven_tag, ven_tag, lproduct);
+            name = g_strdup_printf("%s %s %s", sven_tag, ven_tag, elproduct);
         } else {
-            name = g_strdup_printf("%s %s", ven_tag, lproduct);
+            name = g_strdup_printf("%s %s", ven_tag, elproduct);
         }
     } else {
-        name = g_strdup_printf("%s %s", vendor, lproduct);
+        name = g_strdup_printf("%s %s", evendor, elproduct);
     }
     g_free(ven_tag);
     g_free(sven_tag);
+    g_free(elproduct);
 
     key = g_strdup_printf("PCI%04x:%02x:%02x.%01x", p->domain, p->bus, p->device, p->function);
 
@@ -119,18 +140,18 @@ static gchar *_pci_dev(const pcid *p, gchar *icons) {
         vendor_device_str = g_strdup_printf(
                      /* Vendor */     "$^$%s=[%04x] %s\n"
                      /* Device */     "%s=[%04x] %s\n",
-                    _("Vendor"), p->vendor_id, vendor,
-                    _("Device"), p->device_id, product);
+                    _("Vendor"), p->vendor_id, evendor,
+                    _("Device"), p->device_id, eproduct);
     } else {
         vendor_device_str = g_strdup_printf(
                      /* Vendor */     "$^$%s=[%04x] %s\n"
                      /* Device */     "%s=[%04x] %s\n"
                      /* Sub-device vendor */  "$^$%s=[%04x] %s\n"
                      /* Sub-device */     "%s=[%04x] %s\n",
-                    _("Vendor"), p->vendor_id, vendor,
-                    _("Device"), p->device_id, product,
-                    _("SVendor"), p->sub_vendor_id, svendor,
-                    _("SDevice"), p->sub_device_id, sproduct);
+                    _("Vendor"), p->vendor_id, evendor,
+                    _("Device"), p->device_id, eproduct,
+                    _("SVendor"), p->sub_vendor_id, esvendor,
+                    _("SDevice"), p->sub_device_id, esproduct);
     }
 
     gchar *pcie_str;
@@ -148,6 +169,9 @@ static gchar *_pci_dev(const pcid *p, gchar *icons) {
     } else
         pcie_str = g_strdup("");
 
+    gchar *edriver = markup_escape_or_dup((p->driver) ? p->driver : _("(Unknown)"));
+    gchar *edriver_list = markup_escape_or_dup((p->driver_list) ? p->driver_list : _("(Unknown)"));
+
     str = g_strdup_printf("[%s]\n"
              /* Class */     "%s=[%04x] %s\n"
                              "%s"
@@ -162,13 +186,13 @@ static gchar *_pci_dev(const pcid *p, gchar *icons) {
             /* Device */     "%s=%02x\n"
             /* Function */   "%s=%01x\n",
                 _("Device Information"),
-                _("Class"), p->class, class,
+                _("Class"), p->class, eclass,
                 vendor_device_str,
                 _("Revision"), p->revision,
                 pcie_str,
                 _("Driver"),
-                _("In Use"), (p->driver) ? p->driver : _("(Unknown)"),
-                _("Kernel Modules"), (p->driver_list) ? p->driver_list : _("(Unknown)"),
+                _("In Use"), edriver,
+                _("Kernel Modules"), edriver_list,
                 _("Connection"),
                 _("Domain"), p->domain,
                 _("Bus"), p->bus,
@@ -180,7 +204,14 @@ static gchar *_pci_dev(const pcid *p, gchar *icons) {
 
     moreinfo_add_with_prefix("DEV", key, str); /* str now owned by morinfo */
 
+    g_free(edriver_list);
+    g_free(edriver);
     g_free(vendor_device_str);
+    g_free(esproduct);
+    g_free(eproduct);
+    g_free(esvendor);
+    g_free(evendor);
+    g_free(eclass);
     g_free(name);
     g_free(key);
 

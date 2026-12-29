@@ -185,7 +185,7 @@ GSList *math_string_to_infix(gchar * string)
 	    expr--;
 	    *v = '\0';
 	    
-	    sscanf(value, "%f", &floatval);
+	    floatval = (gfloat)g_ascii_strtod(value, NULL);
 
 	    infix = g_slist_append(infix, new_value(floatval));
 	} else if (!isspace(*expr)) {

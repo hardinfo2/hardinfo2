@@ -60,8 +60,7 @@ void scan_filesystems(void)
     fslines=g_strsplit(buf,"\n",0);
     g_free(buf);
 
-    gint i=0; while(fslines && fslines[i] && strlen(fslines[i])) fs=g_list_append(fs, g_strdup(fslines[i++]));
-    g_strfreev(fslines);
+    gint i=0; while(fslines && fslines[i] && strlen(fslines[i])) fs=g_list_append(fs, fslines[i++]);
 
     fs=g_list_sort(fs,(GCompareFunc)filesystem_sort);
     p=fs;
@@ -87,6 +86,7 @@ void scan_filesystems(void)
                 used = size - avail;
 
                 if (size == 0.0f) {
+                    g_strfreev(tmp);
 		    p=p->next;
                     continue;
                 }
@@ -136,4 +136,5 @@ void scan_filesystems(void)
 	p=p->next;
     }
     g_list_free(fs);
+    g_strfreev(fslines);
 }

@@ -34,29 +34,22 @@ void scan_env_var(gboolean reload)
     g_free(_env);
     _env = NULL;
 
-    //read environment to GList
-    for (i = 0, envlist = g_listenv(); envlist[i]; i++) {
-        st=strwrap(g_strdup(g_getenv(envlist[i])),80,':');
+    /* Sort by variable name before adding the numeric row tags. */
+    for (i = 0, envlist = g_listenv(); envlist[i]; i++)
+        list = g_list_prepend(list, envlist[i]);
+    list=g_list_sort(list,(GCompareFunc)comparEnv);
+
+    for (i = 0, a = list; a; a = a->next, i++) {
+        const gchar *name = a->data;
+        st=strwrap(g_strdup(g_getenv(name)),80,':');
 	//remove curly braces
 	st=strreplace(st,"{","");
 	st=strreplace(st,"}","");
-        list = g_list_prepend(list, g_strdup_printf("$%d$%s=%s\n", i, envlist[i], st));
+        _env = h_strdup_cprintf("$%d$%s=%s\n", _env, i, name, st);
         g_free(st);
     }
+    g_list_free(list);
     g_strfreev(envlist);
-
-    //sort
-    list=g_list_sort(list,(GCompareFunc)comparEnv);
-
-    while(list){
-        _env = h_strdup_cprintf("%s", _env, (char *)list->data);
-
-        //next and free
-        a=list;
-        list=list->next;
-        g_free(a->data);
-        g_list_free_1(a);
-    }
 
     SCAN_END();
 }

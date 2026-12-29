@@ -567,7 +567,7 @@ GSList *processor_scan(void)
         processor->cputopo = cputopo_new(processor->id);
 
         if (processor->cpufreq->cpukhz_max)
-            processor->cpu_mhz = processor->cpufreq->cpukhz_max / 1000;
+            processor->cpu_mhz = processor->cpufreq->cpukhz_max / 1000.0f;
 
         nice_name_x86_cpuid_model_string(processor->model_name);
     }

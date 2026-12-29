@@ -71,7 +71,8 @@ void scan_memory_do(void)
 	    tmp_label = newkeys[0];
 
         if (strstr(newkeys[1], "kB")) {
-            trans_val = g_strdup_printf("%d %s", atoi(newkeys[1]), _("KiB") );
+            trans_val = g_strdup_printf("%" G_GUINT64_FORMAT " %s",
+                                        g_ascii_strtoull(newkeys[1], NULL, 10), _("KiB"));
         } else {
             trans_val = g_strdup(newkeys[1]);
         }

@@ -294,8 +294,8 @@ gboolean _sysfs_bus_pci_read_hex(uint32_t dom, uint32_t bus, uint32_t dev, uint3
 /* https://www.kernel.org/doc/Documentation/ABI/testing/sysfs-bus-pci */
 static gboolean pci_get_device_sysfs(uint32_t dom, uint32_t bus, uint32_t dev, uint32_t func, pcid *s) {
     char *tmp = NULL;
-    int ec = 0;
-    float tf;
+    char *end;
+    double speed;
     s->domain = dom;
     s->bus = bus;
     s->device = dev;
@@ -312,14 +312,14 @@ static gboolean pci_get_device_sysfs(uint32_t dom, uint32_t bus, uint32_t dev, u
 
     tmp = _sysfs_bus_pci(dom, bus, dev, func, "max_link_speed");
     if (tmp) {
-        ec = sscanf(tmp, "%f GT/s", &tf);
-        if (ec==1) s->pcie_speed_max = tf;
+        speed = g_ascii_strtod(tmp, &end);
+        if (end != tmp) s->pcie_speed_max = (float)speed;
         g_free(tmp);
     }
     tmp = _sysfs_bus_pci(dom, bus, dev, func, "current_link_speed");
     if (tmp) {
-        ec = sscanf(tmp, "%f GT/s", &tf);
-        if (ec==1) s->pcie_speed_curr = tf;
+        speed = g_ascii_strtod(tmp, &end);
+        if (end != tmp) s->pcie_speed_curr = (float)speed;
         g_free(tmp);
     }
     tmp = _sysfs_bus_pci(dom, bus, dev, func, "max_link_width");

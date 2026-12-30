@@ -69,7 +69,8 @@ void scan_filesystems(void)
         gchar **tmp=NULL;
 
         tmp = g_strsplit((gchar *)p->data, " ", 0);
-        if(tmp && tmp[1]) if (!statfs(tmp[1], &sfs)) {
+        if(tmp && tmp[0] && tmp[0][0] && tmp[1] && tmp[1][0] &&
+           tmp[2] && tmp[3] && !statfs(tmp[1], &sfs)) {
                 gfloat use_ratio;
 
 		//support subvolumes like btrfs

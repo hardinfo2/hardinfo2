@@ -433,13 +433,15 @@ __scan_battery_apm(void)
                &ac_bat, trash, trash, &percentage);
         fclose(procapm);
 	if(c!=7) return;
+        if (ac_bat < 0 || ac_bat >= (int)G_N_ELEMENTS(ac_status))
+            ac_bat = 0;
         
         if (last_time == 0) {
             last_time = time(NULL);
             sremaining = stotal = NULL;
         }
 
-        if (old_percentage - percentage > 0) {
+        if (percentage > 0 && old_percentage - percentage > 0) {
             if (sremaining && stotal) {
                 g_free(sremaining);
                 g_free(stotal);

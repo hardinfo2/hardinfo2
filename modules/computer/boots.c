@@ -27,7 +27,7 @@ void scan_boots_real(void)
 {
     gchar **tmp;
     gboolean spawned;
-    gchar *out, *err, *p, *s, *next_nl;
+    gchar *out, *err, *p, *s, *dst, *next_nl;
     int cnt;
     cnt=0;
 
@@ -43,20 +43,20 @@ void scan_boots_real(void)
         while((next_nl = strchr(p, '\n'))) {
             strend(p, '\n');
             if (strstr(p, "system boot") && (!params.create_report || params.force_all_details || (cnt++<25))) {
-                s = p;
-                while (*s) {
-                  if (*s == ' ' && *(s + 1) == ' ') {
-                    memmove(s, s + 1, strlen(s) + 1);
-                    s--;
-                  } else {
-                    s++;
-                  }
+                dst = p;
+                for (s = p; *s; s++) {
+                  if (*s == ' ' && *(s + 1) == ' ')
+                    continue;
+                  *dst++ = *s;
                 }
+                *dst = '\0';
                 tmp = g_strsplit(p, " ", 0);
-                computer->os->boots =
-                  h_strdup_cprintf("\n%s %s %s %s %s=%s",
-				   computer->os->boots,
-				   tmp[4], tmp[5], tmp[6], tmp[7], tmp[8], tmp[3]);
+                if (tmp && g_strv_length(tmp) >= 9) {
+                  computer->os->boots =
+                    h_strdup_cprintf("\n%s %s %s %s %s=%s",
+				     computer->os->boots,
+				     tmp[4], tmp[5], tmp[6], tmp[7], tmp[8], tmp[3]);
+                }
                 g_strfreev(tmp);
 	    }
             p = next_nl + 1;

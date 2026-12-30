@@ -132,7 +132,11 @@ void scan_modules_do(void) {
     }
 
     char *c=fgets(buffer, 1024, lsmod); /* Discards the first line */
-    if(!c) return;
+    if(!c) {
+        pclose(lsmod);
+        g_free(lsmod_path);
+        return;
+    }
     //Sort modules
     while (fgets(buffer, 1024, lsmod)) {
         list=g_list_prepend(list,g_strdup(buffer));
@@ -166,16 +170,17 @@ void scan_modules_do(void) {
 		continue;
 	    }
 
-	    if (!author && strstr(tmp[0], "author")) author = g_markup_escape_text(g_strstrip(tmp[1]), strlen(tmp[1]));
-	    else if (!description && strstr(tmp[0], "description")) description = g_markup_escape_text(g_strstrip(tmp[1]), strlen(tmp[1]));
-	    else if (!license && strstr(tmp[0], "license")) license = g_markup_escape_text(g_strstrip(tmp[1]), strlen(tmp[1]));
-	    else if (!deps && strstr(tmp[0], "depends")) deps = g_markup_escape_text(g_strstrip(tmp[1]), strlen(tmp[1]));
-	    else if (!vermagic && strstr(tmp[0], "vermagic")) vermagic = g_markup_escape_text(g_strstrip(tmp[1]), strlen(tmp[1]));
-	    else if (!filename && strstr(tmp[0], "filename")) filename = g_markup_escape_text(g_strstrip(tmp[1]), strlen(tmp[1]));
-	    else if (!srcversion && strstr(tmp[0], "srcversion")) srcversion = g_markup_escape_text(g_strstrip(tmp[1]), strlen(tmp[1]));
-	    else if (!version && strstr(tmp[0], "version")) version = g_markup_escape_text(g_strstrip(tmp[1]), strlen(tmp[1]));
-	    else if (!retpoline && strstr(tmp[0], "retpoline")) retpoline = g_markup_escape_text(g_strstrip(tmp[1]), strlen(tmp[1]));
-	    else if (!intree && strstr(tmp[0], "intree")) intree = g_markup_escape_text(g_strstrip(tmp[1]), strlen(tmp[1]));
+	    tmp[1] = g_strstrip(tmp[1]);
+	    if (!author && strstr(tmp[0], "author")) author = g_markup_escape_text(tmp[1], -1);
+	    else if (!description && strstr(tmp[0], "description")) description = g_markup_escape_text(tmp[1], -1);
+	    else if (!license && strstr(tmp[0], "license")) license = g_markup_escape_text(tmp[1], -1);
+	    else if (!deps && strstr(tmp[0], "depends")) deps = g_markup_escape_text(tmp[1], -1);
+	    else if (!vermagic && strstr(tmp[0], "vermagic")) vermagic = g_markup_escape_text(tmp[1], -1);
+	    else if (!filename && strstr(tmp[0], "filename")) filename = g_markup_escape_text(tmp[1], -1);
+	    else if (!srcversion && strstr(tmp[0], "srcversion")) srcversion = g_markup_escape_text(tmp[1], -1);
+	    else if (!version && strstr(tmp[0], "version")) version = g_markup_escape_text(tmp[1], -1);
+	    else if (!retpoline && strstr(tmp[0], "retpoline")) retpoline = g_markup_escape_text(tmp[1], -1);
+	    else if (!intree && strstr(tmp[0], "intree")) intree = g_markup_escape_text(tmp[1], -1);
 
             g_strfreev(tmp);
         }

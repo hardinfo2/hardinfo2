@@ -487,7 +487,7 @@ gchar *get_storage_devices_simple(void)
     GRegex *regex;
     regex = g_regex_new ("<.*?>", 0, 0, NULL);
     for (i = 0; i < info->groups->len; i++) {
-        group = &g_array_index(info->groups, struct InfoGroup, info->groups->len - 1);
+        group = &g_array_index(info->groups, struct InfoGroup, i);
         if (!group)
             continue;
 
@@ -626,7 +626,7 @@ gchar *get_storage_devices_models(void)
     GRegex *regex;
     regex = g_regex_new ("<.*?>", 0, 0, NULL);
     for (i = 0; i < info->groups->len; i++) {
-        group = &g_array_index(info->groups, struct InfoGroup, info->groups->len - 1);
+        group = &g_array_index(info->groups, struct InfoGroup, i);
         if (!group)
             continue;
 

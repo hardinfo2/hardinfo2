@@ -70,42 +70,37 @@ static ModuleEntry entries[] = {
 
 gchar** strsplit_multi(const gchar *string, const gchar *delimiter, gint max_tokens)
 {
-    const char *s;
-    const gchar *remainder;
-    gchar **string_list;
-    //GPtrArray *string_list;
-    int c=0;
+    const gchar *remainder, *s;
+    gsize delimiter_len;
+    gint max_parts;
+    GPtrArray *string_list;
 
     g_return_val_if_fail (string != NULL, NULL);
     g_return_val_if_fail (delimiter != NULL, NULL);
     g_return_val_if_fail (delimiter[0] != '\0', NULL);
 
-    if (max_tokens < 1) {
-        max_tokens = G_MAXINT;
-	//string_list = g_ptr_array_new ();
-    } //else {
-      //string_list = g_ptr_array_new_full (max_tokens + 1, NULL);
-    //}
-    string_list=g_malloc((max_tokens+1)*sizeof(char*));
+    delimiter_len = strlen(delimiter);
+    max_parts = max_tokens > 0 ? max_tokens : G_MAXINT;
+    string_list = g_ptr_array_new();
 
     remainder = string;
-    while(strstr(remainder, delimiter)==remainder) {remainder++;}//Skip next - multi
-    s = strstr(remainder, delimiter);
-    if (s) {
-        gsize delimiter_len = strlen (delimiter);
-        while (--max_tokens && s)
-        {
-            gsize len;
-	    len = s - remainder;
-	    string_list[c++]=g_strndup (remainder, len); //g_ptr_array_add (string_list, g_strndup (remainder, len));
-	    remainder = s + delimiter_len;
-	    while(strstr(remainder, delimiter)==remainder) {remainder++;}//Skip next - multi
-	    s = strstr (remainder, delimiter);
-        }
+    while (*remainder && strncmp(remainder, delimiter, delimiter_len) == 0)
+        remainder += delimiter_len;
+
+    while (string_list->len + 1 < (guint)max_parts) {
+        s = strstr(remainder, delimiter);
+        if (!s)
+            break;
+        g_ptr_array_add(string_list, g_strndup(remainder, s - remainder));
+        remainder = s + delimiter_len;
+        while (*remainder && strncmp(remainder, delimiter, delimiter_len) == 0)
+            remainder += delimiter_len;
     }
-    if (*string) string_list[c++]=g_strdup (remainder); //g_ptr_array_add (string_list, g_strdup (remainder));
-    string_list[c++]=NULL; //g_ptr_array_add (string_list, NULL);
-    return string_list;//(char **) g_ptr_array_free (string_list, FALSE);
+
+    if (*string)
+        g_ptr_array_add(string_list, g_strdup(remainder));
+    g_ptr_array_add(string_list, NULL);
+    return (gchar **) g_ptr_array_free(string_list, FALSE);
 }
 
 
@@ -230,21 +225,27 @@ void scan_dns(gboolean reload)
 	    if(np) *np=0;
 	    if(strstr(p,"DNS Servers:")){
 		struct sockaddr_in sa;
-		sa.sin_family = AF_INET;
 		char hbuf[NI_MAXHOST];
-	        ip=strstr(p,":")+2;
-		while(ip && *ip){
-                    gchar *np1=strchr(ip,' ');
-		    if(np1) *np1=0;
-		    inet_pton(AF_INET,ip,&sa.sin_addr.s_addr);
-		    if (getnameinfo((struct sockaddr *)&sa, sizeof(sa), hbuf, sizeof(hbuf), NULL, 0, NI_NAMEREQD)) {
-		        __nameservers = h_strdup_cprintf("%s=\n", __nameservers, ip);
-		    } else {
-		        __nameservers = h_strdup_cprintf("%s=%s\n", __nameservers, ip, hbuf);
+		gchar *colon = strchr(p, ':');
+		if (colon) {
+		    ip = colon + 1;
+		    while (*ip && isspace((unsigned char)*ip)) ip++;
+		    while(ip && *ip){
+			gchar *np1=strchr(ip,' ');
+			if(np1) *np1=0;
+			memset(&sa, 0, sizeof(sa));
+			sa.sin_family = AF_INET;
+			gboolean valid = inet_pton(AF_INET, ip, &sa.sin_addr) == 1;
+			if (!valid || getnameinfo((struct sockaddr *)&sa, sizeof(sa), hbuf, sizeof(hbuf), NULL, 0, NI_NAMEREQD)) {
+			    __nameservers = h_strdup_cprintf("%s=\n", __nameservers, ip);
+			} else {
+			    __nameservers = h_strdup_cprintf("%s=%s\n", __nameservers, ip, hbuf);
+			}
+			if(np1) *np1=' ';
+			ip=strstr(ip," ");
+			if(ip && *ip) ip++;
+			while (ip && *ip && isspace((unsigned char)*ip)) ip++;
 		    }
-		    if(np1) *np1=' ';
-		    ip=strstr(ip," ");
-		    if(ip && *ip) ip++;
 		}
 	    }
 	    if(np) *np='\n';
@@ -263,11 +264,14 @@ void scan_dns(gboolean reload)
 	    if (g_str_has_prefix(buffer, "nameserver")) {
 	        struct sockaddr_in sa;
 		char hbuf[NI_MAXHOST];
-		ip = g_strstrip(buffer + sizeof("nameserver"));
+		ip = g_strstrip(buffer + strlen("nameserver"));
+		if (*ip == '\0')
+		    continue;
+		memset(&sa, 0, sizeof(sa));
 		sa.sin_family = AF_INET;
-		inet_pton(AF_INET,ip,&sa.sin_addr.s_addr);
+		gboolean valid = inet_pton(AF_INET, ip, &sa.sin_addr) == 1;
 
-		if (getnameinfo((struct sockaddr *)&sa, sizeof(sa), hbuf, sizeof(hbuf), NULL, 0, NI_NAMEREQD)) {
+		if (!valid || getnameinfo((struct sockaddr *)&sa, sizeof(sa), hbuf, sizeof(hbuf), NULL, 0, NI_NAMEREQD)) {
 		    __nameservers = h_strdup_cprintf("%s=\n", __nameservers, ip);
 		} else {
 		    __nameservers = h_strdup_cprintf("%s=%s\n", __nameservers, ip, hbuf);
@@ -319,10 +323,12 @@ void scan_route(gboolean reload)
 	    gchar *np=strchr(p,'\n');
 	    if(np) *np=0;
 	    gchar **v=strsplit_multi(p," ",10);
+	    guint vc = v ? g_strv_length(v) : 0;
 
-	    if(v) {
+	    if(v && vc > 0) {
 	        if(!ip){
-	            __routing_table = h_strdup_cprintf("%s / %s=%s|%s|%s\n",
+	            if (vc >= 8)
+	                __routing_table = h_strdup_cprintf("%s / %s=%s|%s|%s\n",
                                              __routing_table,
 					     v[0],//dest
 					     v[1],//gateway
@@ -332,16 +338,18 @@ void scan_route(gboolean reload)
 	        } else {
 		  if(!strstr(p,"via")){
 		      if(strstr(p,"src")){
-			  gchar **sv=g_strsplit(v[0],"/",2);
-			  __routing_table = h_strdup_cprintf("%s / %s=%s|%s|/%s\n",
+			  if (vc >= 9) {
+			      gchar **sv=g_strsplit(v[0],"/",2);
+			      __routing_table = h_strdup_cprintf("%s / %s=%s|%s|/%s\n",
 					     __routing_table,
 					     sv[0],//dest
 					     v[8],//gateway
 					     v[2],//interface
 					     "",//flags
 					     sv[1] ? sv[1] : "");//mask
-			  g_strfreev(sv);
-		       } else {
+			      g_strfreev(sv);
+			  }
+		       } else if (vc >= 3) {
 			  gchar **sv=g_strsplit(v[0],"/",2);
 			  __routing_table = h_strdup_cprintf("%s=%s|%s|/%s\n",
 					     __routing_table,
@@ -352,19 +360,21 @@ void scan_route(gboolean reload)
 			  g_strfreev(sv);
 		       }
 		    } else {
-		        const gchar *mask = strchr(v[0], '/');
-		        if (!mask) {
-		            struct in_addr addr;
-		            /* ip route omits /32 for IPv4 host routes. */
-		            mask = inet_pton(AF_INET, v[0], &addr) == 1 ? "/32" : "/0";
-		        }
-		        __routing_table = h_strdup_cprintf("%s / %s=%s|%s|%s\n",
+		        if (vc >= 5) {
+			    const gchar *mask = strchr(v[0], '/');
+			    if (!mask) {
+			        struct in_addr addr;
+			        /* ip route omits /32 for IPv4 host routes. */
+			        mask = inet_pton(AF_INET, v[0], &addr) == 1 ? "/32" : "/0";
+			    }
+			    __routing_table = h_strdup_cprintf("%s / %s=%s|%s|%s\n",
                                              __routing_table,
 					     v[0],//dest
 					     v[2],//gateway
 					     v[4],//interface
 					     "",//flags
 					     mask);
+			}
 		    }
 	        }
 	    }
@@ -441,8 +451,9 @@ void scan_connections(gboolean reload)
 	    gchar *np=strchr(p,'\n');
 	    if(np) *np=0;
 	    gchar **v=strsplit_multi(p," ",6);
+	    guint vc = v ? g_strv_length(v) : 0;
 
-	    if (v && (g_str_has_prefix(p, "tcp") || g_str_has_prefix(p, "udp"))) {
+	    if (v && vc >= 6 && (g_str_has_prefix(p, "tcp") || g_str_has_prefix(p, "udp"))) {
 	        if(strstr(command_line,"netstat")){
 	            __connections = h_strdup_cprintf("%s=%s|%s|%s\n",
                                              __connections,

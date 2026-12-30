@@ -70,8 +70,11 @@ void scan_memory_do(void)
         else
 	    tmp_label = newkeys[0];
 
-        if (strstr(newkeys[1], "kB")) {
-            trans_val = g_strdup_printf("%d %s", atoi(newkeys[1]), _("KiB") );
+	char *t=strstr(newkeys[1], "kB");
+        if (t) {
+	    *t=0;
+            trans_val = g_strconcat(newkeys[1], _("KiB"), NULL );
+	    *t='k';
         } else {
             trans_val = g_strdup(newkeys[1]);
         }

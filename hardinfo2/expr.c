@@ -80,6 +80,7 @@ static inline gint priority(char operation)
 GSList *math_infix_to_postfix(GSList * infix)
 {
     MathToken *stack[500];
+    GSList *stack_nodes[500];
     gint t_sp = 0;
 
     GSList *postfix = NULL, *p;
@@ -93,12 +94,19 @@ GSList *math_infix_to_postfix(GSList * infix)
 		return NULL;
 	    }
 	    stack[++t_sp] = t;
+	    stack_nodes[t_sp] = p;
 	} else if (t->type == TOKEN_OPERATOR && t->val.op == ')') {
 	    while (t_sp > 0 && stack[t_sp]->val.op != '(') {
 		postfix = g_slist_append(postfix, stack[t_sp--]);
 	    }
-	    if (t_sp > 0)
+	    if (t_sp > 0) {
+		g_free(stack[t_sp]);
+		if (stack_nodes[t_sp])
+		    stack_nodes[t_sp]->data = NULL;
 		t_sp--;
+	    }
+	    g_free(t);
+	    p->data = NULL;
 	} else if (t->type != TOKEN_OPERATOR) {
 	    postfix = g_slist_append(postfix, t);
 	} else {
@@ -110,6 +118,7 @@ GSList *math_infix_to_postfix(GSList * infix)
 		return NULL;
 	    }
 	    stack[++t_sp] = t;
+	    stack_nodes[t_sp] = p;
 	}
     }
 
@@ -143,18 +152,30 @@ gfloat math_postfix_eval(GSList * postfix, gfloat at_value)
     gfloat stack[500];
     gint sp = 0;
 
-    memset(stack, 0, sizeof(gfloat) * 500);
+    if (!postfix)
+        return 0.0f;
+
+    memset(stack, 0, sizeof(stack));
 
     for (p = postfix; p; p = p->next) {
 	MathToken *t = (MathToken *) p->data;
 
+	if (!t)
+	    return 0.0f;
+
 	if (t->type == TOKEN_VARIABLE) {
+	    if (sp >= (gint)G_N_ELEMENTS(stack) - 1)
+		return 0.0f;
 	    stack[++sp] = at_value;
 	} else if (t->type == TOKEN_VALUE) {
+	    if (sp >= (gint)G_N_ELEMENTS(stack) - 1)
+		return 0.0f;
 	    stack[++sp] = t->val.value;
 	} else {
 	    gfloat op1, op2;
 
+	    if (sp < 2)
+		return 0.0f;
 	    op2 = stack[sp--];
 	    op1 = stack[sp];
 	    
@@ -162,14 +183,16 @@ gfloat math_postfix_eval(GSList * postfix, gfloat at_value)
 	}
     }
     
-    return stack[sp];
+    return sp == 1 ? stack[sp] : 0.0f;
 }
 
 GSList *math_string_to_infix(gchar * string)
 {
     GSList *infix = NULL;
     gchar *expr = string;
-    
+
+    if (!expr)
+        return NULL;
     for (; *expr; expr++) {
 	if (strchr("+-/*^()", *expr)) {
 	    infix = g_slist_append(infix, new_operator(*expr));
@@ -180,6 +203,10 @@ GSList *math_string_to_infix(gchar * string)
 	    gfloat floatval;
 	    
 	    do {
+	      if (v >= value + sizeof(value) - 1) {
+		  math_infix_free(infix, TRUE);
+		  return NULL;
+	      }
 	      *v++ = *expr++;
 	    } while (*expr && strchr("-.1234567890", *expr));
 	    expr--;
@@ -221,7 +248,7 @@ GSList *math_string_to_postfix(gchar * string)
 	return NULL;
 
     postfix = math_infix_to_postfix(infix);
-    math_infix_free(infix, FALSE);
+    math_infix_free(infix, postfix == NULL);
 
     return postfix;
 }

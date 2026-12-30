@@ -230,6 +230,7 @@ init_vk(const char *wsi_extension)
       error("Invalid device");
 
    physical_device = physical_devices[device_index];
+   free(physical_devices);
 
    vkGetPhysicalDeviceMemoryProperties(physical_device, &mem_props);
 

@@ -455,11 +455,11 @@ GSList *processor_scan(void)
     FILE *cpuinfo;
     gchar *buffer;
 
-    buffer = g_malloc(PROC_SCAN_READ_BUFFER_SIZE);
     cpuinfo = fopen(PROC_CPUINFO, "r");
     if (!cpuinfo)
         return NULL;
 
+    buffer = g_malloc(PROC_SCAN_READ_BUFFER_SIZE);
     while (fgets(buffer, PROC_SCAN_READ_BUFFER_SIZE, cpuinfo)) {
         int rlen = strlen(buffer);
         if (rlen >= PROC_SCAN_READ_BUFFER_SIZE - 1) {

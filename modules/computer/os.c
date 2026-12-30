@@ -110,9 +110,11 @@ void apt_flavors_scan(gchar **pretty_name, gchar **codename, gchar **id, gchar *
         if (f && f->filename && (strlen(f->filename)>1) && g_file_get_contents(f->filename, &contents, NULL, NULL)){
 	    split = g_strsplit(contents, "\n", 0);
 	    if (split) for (line = split; *line; line++) {
-		if (!f->versiontext ||
-		    (!strlen(f->versiontext) || !strncmp(*line, f->versiontext, strlen(f->versiontext))) ) {
-		  if(strlen(f->versiontext)==0)
+		if (!f->versiontext || strlen(f->versiontext) == 0 ||
+		    !strncmp(*line, f->versiontext, strlen(f->versiontext))) {
+		  g_free(version);
+		  version = NULL;
+		  if(!f->versiontext || strlen(f->versiontext)==0)
 		      version=g_strdup(contents);
 		  else
 		      version = g_strdup(*line + strlen(f->versiontext));
@@ -128,6 +130,7 @@ void apt_flavors_scan(gchar **pretty_name, gchar **codename, gchar **id, gchar *
 	if(version){
 	    st=*pretty_name; *pretty_name=g_strdup_printf("%s %s - %s", f->name, version, st); g_free(st);
 	    g_free(version);
+	    version = NULL;
 	} else {
 	    st=*pretty_name; *pretty_name=g_strdup_printf("%s - %s", f->name, st); g_free(st);
 	}
@@ -138,12 +141,17 @@ void apt_flavors_scan(gchar **pretty_name, gchar **codename, gchar **id, gchar *
     }
     //use from os-release if not found and not native debian
     if(!found && *orig_id && !g_str_equal(*orig_id,"debian")){
+	g_free(*id);
 	*id=*orig_id;
+	*orig_id=NULL;
 	if(*pretty_name && *orig_name){
             st=*pretty_name; *pretty_name=g_strdup_printf("%s - %s", *orig_name, st); g_free(st);
 	}
-        if(*orig_name) g_free(*orig_name);
     }
+    g_free(*orig_id);
+    *orig_id = NULL;
+    g_free(*orig_name);
+    *orig_name = NULL;
 }
 
 
@@ -490,7 +498,10 @@ static Distro parse_os_release(void)
             return (Distro) {};
 
     //force /etc/os-release for some distros
-    if (!g_file_get_contents("/etc/os-release", &content2, NULL, NULL)) return (Distro) {};
+    if (!g_file_get_contents("/etc/os-release", &content2, NULL, NULL)) {
+        g_free(contents);
+        return (Distro) {};
+    }
     if(content2 && strstr(content2,"CachyOS")) {
         g_free(contents);
 	contents=content2;
@@ -498,6 +509,7 @@ static Distro parse_os_release(void)
 
     split = g_strsplit(contents, "\n", 0);
     g_free(contents);
+    contents = NULL;
     if (!split)
         return (Distro) {};
 
@@ -544,6 +556,8 @@ static Distro parse_os_release(void)
         version=strreplace(version,"\n","");
         if(strlen(version)<1) {g_free(version);version=NULL;}
     }
+    g_free(version);
+    version = NULL;
 
     //remove codename from pretty name
     if(pretty_name && codename){
@@ -697,7 +711,7 @@ static Distro detect_distro(void)
     Distro distro;
     gchar *contents,*t;
     int i;
-    gchar *version=NULL, **split, **line;
+    gchar *version=NULL, **split = NULL, **line;
 
     distro = parse_os_release();
     if (distro.distro) return distro;
@@ -723,6 +737,8 @@ static Distro detect_distro(void)
             if (split) for (line = split; *line; line++) {
                 if (!distro_db[i].versiontext ||
 		  (!strlen(distro_db[i].versiontext) || !strncmp(*line, distro_db[i].versiontext, strlen(distro_db[i].versiontext)))) {
+		    g_free(version);
+		    version = NULL;
 		    if(strlen(distro_db[i].versiontext)==0)
 		        version=g_strdup(contents);
 		    else
@@ -738,8 +754,14 @@ static Distro detect_distro(void)
             //add version
 	    if(version){
 	       t=distro.distro;
-               distro.distro = g_strdup_printf("%s %s", t, contents),
+               distro.distro = g_strdup_printf("%s %s", t, version);
 	       g_free(t);
+	       g_free(version);
+	       version = NULL;
+	    }
+	    if(split) {
+	        g_strfreev(split);
+	        split = NULL;
 	    }
 	}
         g_free(contents);

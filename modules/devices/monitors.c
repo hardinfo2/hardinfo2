@@ -89,6 +89,7 @@ monitor *monitor_new_from_sysfs(const gchar *sysfs_edid_file) {
     g_file_get_contents(sysfs_edid_file, &edid_bin, &edid_len, NULL);
     if (edid_len)
         m->e = edid_new(edid_bin, edid_len);
+    g_free(edid_bin);
     g_free(drm_enabled_file);
     g_free(drm_status_file);
     return m;
@@ -305,6 +306,7 @@ g_free(desc);
         for(i = 0; i < e->cea_block_count; i++) {
             char *desc = edid_cea_block_describe(&e->cea_blocks[i]);
             cea_list = appfnl(cea_list, "cea_block%d = %s", i, desc);
+            g_free(desc);
         }
         if (!cea_list) cea_list = g_strdup_printf("%s=\n", _("(Empty List)"));
 

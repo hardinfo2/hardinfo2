@@ -144,8 +144,9 @@ gchar *util_escape_markup(gchar *v, gboolean replacing) {
 void util_strstrip_double_quotes_dumb(gchar *str) {
     if (!str) return;
     g_strstrip(str);
-    gchar *front = str, *back = str + strlen(str) - 1;
-    if (back <= front) return;
+    size_t len = strlen(str);
+    if (len < 2) return;
+    gchar *front = str, *back = str + len - 1;
     while(*front == '"') { *front = 'X'; front++; }
     while(*back == '"') { *back = 0; back--; }
     int nl = strlen(front);
@@ -161,12 +162,14 @@ gchar *util_strchomp_float(gchar* str_float) {
     char *comma = strchr(str_float, ',');
     char *p = NULL, *dec = NULL, *src = NULL, *target = NULL;
     if (!dot && !comma) return str_float;
-    if (dot > comma)
+    if (!dot)
+        dec = comma;
+    else if (!comma)
         dec = dot;
     else
-        dec = comma;
+        dec = (dot > comma) ? dot : comma;
     p = dec + 1;
-    while(isdigit(*p)) p++;
+    while (isdigit((unsigned char)*p)) p++;
     target = src = p;
     p--;
     while(*p == '0') { target = p; p--; };

@@ -73,7 +73,7 @@ unsigned int cpubits_count(guint64 *base){
        if(*(base+i)) {
 	   int t=0;
 	   while(t<64) {
-	       if(*(base+i) & (1UL<<t)) count++;
+	       if(*(base+i) & ((guint64)1 << t)) count++;
 	       t++;
 	   }
        }
@@ -125,11 +125,11 @@ int cpu_procs_cores_threads_nodes(int *p, int *c, int *t, int *n)
     for (i = 0; i < *t; i++) {
         pack_id = get_cpu_int("topology/physical_package_id", i, CPU_TOPO_NULL);
         if (pack_id < 0 || pack_id>=MAX_BITS) pack_id = 0;
-        *(packs+(pack_id>>6)) |= (1L<<(pack_id%64));
+        *(packs+(pack_id>>6)) |= ((guint64)1 << (pack_id%64));
         core_id = pack_id*MAX_CORES_PER_PACK + get_cpu_int("topology/core_id", i, CPU_TOPO_NULL);
 	//printf("Thread=%3d PACKID=%3d COREID=%5d\n",i,pack_id,core_id);
         if (core_id < 0 || core_id>=MAX_BITS) core_id = 0;
-	*(cores+(core_id>>6)) |= (1L<<(core_id%64));
+	*(cores+(core_id>>6)) |= ((guint64)1 << (core_id%64));
     }
 
     *c = cpubits_count(cores);

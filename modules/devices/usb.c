@@ -144,7 +144,7 @@ static void _usb_dev(const usbd *u) {
     }
 
     if (u->speed_mbs > 0){
-        speed = g_strdup_printf("%d %s", u->speed_mbs, _("Mb/s"));
+        speed = g_strdup_printf("%g %s", u->speed_mbs, _("Mb/s"));
     }
     else{
         speed = g_strdup(_("Unknown"));

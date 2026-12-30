@@ -41,7 +41,7 @@ typedef struct usbd {
 
     int max_curr_ma;
 
-    int speed_mbs;
+    double speed_mbs;
 
     vendor_list vendors;
 

@@ -385,7 +385,11 @@ static gboolean usb_get_device_sysfs(int bus, int dev, const char* sysfspath, us
     s->dev_class = h_sysfs_read_hex(sysfspath, "bDeviceClass");
     s->dev_subclass = h_sysfs_read_hex(sysfspath, "bDeviceSubClass");
     s->dev_protocol = h_sysfs_read_hex(sysfspath, "bDeviceProtocol");
-    s->speed_mbs = h_sysfs_read_int(sysfspath, "speed");
+    gchar *speed_str = h_sysfs_read_string(sysfspath, "speed");
+    if (speed_str) {
+        s->speed_mbs = g_ascii_strtod(speed_str, NULL);
+        g_free(speed_str);
+    }
 
     if (s->product == NULL && s->vendor == NULL) {
         qpath = g_strdup_printf("%04x/%04x", s->vendor_id, s->product_id);

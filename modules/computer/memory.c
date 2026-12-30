@@ -42,16 +42,16 @@ computer_get_memory(void)
         tmp[0] = g_strstrip(tmp[0]);
         tmp[1] = g_strstrip(tmp[1]);
 
-        if (g_str_has_prefix(tmp[0], "MemTotal")) mi->total = strtol(tmp[1], NULL, 10);
-        else if (g_str_has_prefix(tmp[0], "MemFree")) mi->free = strtol(tmp[1], NULL, 10);
-        else if (g_str_has_prefix(tmp[0], "Cached")) mi->cached = strtol(tmp[1], NULL, 10);
-        else if (g_str_has_prefix(tmp[0], "Zswapped")) mi->zswapped = strtol(tmp[1], NULL, 10);
+        if (g_str_has_prefix(tmp[0], "MemTotal")) mi->total = g_ascii_strtoull(tmp[1], NULL, 10);
+        else if (g_str_has_prefix(tmp[0], "MemFree")) mi->free = g_ascii_strtoull(tmp[1], NULL, 10);
+        else if (g_str_has_prefix(tmp[0], "Cached")) mi->cached = g_ascii_strtoull(tmp[1], NULL, 10);
+        else if (g_str_has_prefix(tmp[0], "Zswapped")) mi->zswapped = g_ascii_strtoull(tmp[1], NULL, 10);
 
         g_strfreev(tmp);
     }
     fclose(procmem);
 
-    mi->used = mi->total - mi->free;
+    mi->used = mi->total > mi->free ? mi->total - mi->free : 0;
 
     mi->total    /= 1000;
     mi->cached   /= 1000;
@@ -59,8 +59,8 @@ computer_get_memory(void)
     mi->free     /= 1000;
     mi->zswapped /= 1000;
 
-    mi->used -= mi->cached;
-    mi->ratio = 1 - (gdouble) mi->used / mi->total;
+    mi->used = mi->used > mi->cached ? mi->used - mi->cached : 0;
+    mi->ratio = mi->total > 0 ? 1.0f - (gdouble) mi->used / mi->total : 0.0f;
 
     return mi;
 }

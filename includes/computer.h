@@ -129,7 +129,7 @@ struct _OperatingSystem {
 };
 
 struct _MemoryInfo {
-    gint total, used, free, cached, zswapped;
+    guint64 total, used, free, cached, zswapped;
     gfloat ratio;
 };
 

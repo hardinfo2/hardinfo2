@@ -139,10 +139,18 @@ gchar *hi_get_field(gchar * field)
 
     if (g_str_equal0(label, _("Memory"))) {
         MemoryInfo *mi = computer_get_memory();
-	if (mi->zswapped || computer->os->zram.enabled) {
-	  tmp = g_strdup_printf(_("%dMB (%dMB used, %dMB compressed)"), mi->total, mi->used, mi->zswapped + (int)(computer->os->zram.datasize>>20));
+        if (!mi) {
+            tmp = g_strdup(_("(Not Available)"));
+        } else if (mi->zswapped || computer->os->zram.enabled) {
+            guint64 compressed = mi->zswapped + (guint64)(computer->os->zram.datasize >> 20);
+            tmp = g_strdup_printf(_("%lluMB (%lluMB used, %lluMB compressed)"),
+                                  (unsigned long long)mi->total,
+                                  (unsigned long long)mi->used,
+                                  (unsigned long long)compressed);
         } else {
-            tmp = g_strdup_printf(_("%dMB (%dMB used)"), mi->total, mi->used);
+            tmp = g_strdup_printf(_("%lluMB (%lluMB used)"),
+                                  (unsigned long long)mi->total,
+                                  (unsigned long long)mi->used);
         }
         g_free(mi);
     } else if (g_str_equal0(label, _("Uptime"))) {

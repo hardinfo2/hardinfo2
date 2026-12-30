@@ -798,7 +798,7 @@ void __scan_ide_devices(void)
 
 	         media = g_strdup(buf);
 	    }
-	    if (g_str_equal(media, "cdrom")) {
+	    if (g_strcmp0(media, "cdrom") == 0) {
 		/* obtain cd-rom drive information from cdrecord */
 		GTimer *timer;
 		gchar *tmp = g_strdup_printf("cdrecord dev=/dev/hd%c -prcap 2>/dev/stdout", iface);
@@ -848,7 +848,9 @@ void __scan_ide_devices(void)
 			    speed =
 				g_strconcat(speed ? speed : "", strreplace_chr(g_strstrip(buf), ':', '='), "\n", NULL);
 			} else if (strstr(buf, "Device seems to be")) {
-			    driver = g_strdup_printf(_("Driver=%s\n"), strchr(buf, ':') + 1);
+			    gchar *colon = strchr(buf, ':');
+			    if (colon)
+			        driver = g_strdup_printf(_("Driver=%s\n"), colon + 1);
 			}
 		    }
 
@@ -911,7 +913,7 @@ void __scan_ide_devices(void)
             ide_storage_list = h_strdup_cprintf("$%s$hd%c=%s|%s|%s\n", ide_storage_list, devid, iface, _("Unknown")/*FIXME size*/, ""/*FIXMEserial"*/, /*ven_tag ? ven_tag : "",*/ model);
 	    storage_icons =
 		h_strdup_cprintf("Icon$%s$%s=%s.svg\n", storage_icons,
-				 devid, model, g_str_equal(media, "cdrom") ? "cdrom" : "hdd");
+				 devid, model, g_strcmp0(media, "cdrom") == 0 ? "cdrom" : "hdd");
 
 	    gchar *strhash = g_strdup_printf(_("[Device Information]\n" "Model=%s\n"),
 					     model);

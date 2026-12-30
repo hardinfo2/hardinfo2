@@ -190,39 +190,73 @@ GSList *math_string_to_infix(gchar * string)
 {
     GSList *infix = NULL;
     gchar *expr = string;
+    enum { EXPR_START, EXPECT_OPERAND, EXPECT_OPERATOR } state = EXPR_START;
+    gint depth = 0;
 
     if (!expr)
         return NULL;
+
     for (; *expr; expr++) {
-	if (strchr("+-/*^()", *expr)) {
+	if (*expr == '(') {
+	    if (state == EXPECT_OPERATOR)
+		goto invalid;
+	    depth++;
+	    state = EXPR_START;
 	    infix = g_slist_append(infix, new_operator(*expr));
-	} else if (strchr("@", *expr)) {
+	} else if (*expr == ')') {
+	    if (!depth || state != EXPECT_OPERATOR)
+		goto invalid;
+	    depth--;
+	    infix = g_slist_append(infix, new_operator(*expr));
+	} else if (strchr("+-/*^", *expr)) {
+	    /* Give a leading sign an explicit left operand. */
+	    if (state == EXPR_START && (*expr == '-' || *expr == '+'))
+		infix = g_slist_append(infix, new_value(0));
+	    else if (state != EXPECT_OPERATOR)
+		goto invalid;
+	    infix = g_slist_append(infix, new_operator(*expr));
+	    state = EXPECT_OPERAND;
+	} else if (*expr == '@') {
+	    if (state == EXPECT_OPERATOR)
+		goto invalid;
 	    infix = g_slist_append(infix, new_variable(*expr));
-	} else if (strchr("-.1234567890", *expr)) {
+	    state = EXPECT_OPERATOR;
+	} else if (g_ascii_isdigit((unsigned char)*expr) ||
+		   (*expr == '.' && g_ascii_isdigit((unsigned char)expr[1]))) {
 	    gchar value[32], *v = value;
-	    gfloat floatval;
-	    
+	    gfloat floatval = 0;
+	    gboolean decimal = FALSE;
+
+	    if (state == EXPECT_OPERATOR)
+		goto invalid;
 	    do {
-	      if (v >= value + sizeof(value) - 1) {
-		  math_infix_free(infix, TRUE);
-		  return NULL;
-	      }
-	      *v++ = *expr++;
-	    } while (*expr && strchr("-.1234567890", *expr));
+		if (v >= value + sizeof(value) - 1)
+		    goto invalid;
+		if (*expr == '.')
+		    decimal = TRUE;
+		*v++ = *expr++;
+	    } while (g_ascii_isdigit((unsigned char)*expr) ||
+		     (*expr == '.' && !decimal));
 	    expr--;
 	    *v = '\0';
-	    
+
 	    floatval = (gfloat)g_ascii_strtod(value, NULL);
 
 	    infix = g_slist_append(infix, new_value(floatval));
-	} else if (!isspace(*expr)) {
+	    state = EXPECT_OPERATOR;
+	} else if (!g_ascii_isspace((unsigned char)*expr)) {
 	    g_print("Invalid token: [%c][%d]\n", *expr, *expr);
-	    math_infix_free(infix, TRUE);
-	    return NULL;
+	    goto invalid;
 	}
     }
 
+    if (depth || state != EXPECT_OPERATOR)
+	goto invalid;
     return infix;
+
+invalid:
+    math_infix_free(infix, TRUE);
+    return NULL;
 }
 
 void math_infix_free(GSList * infix, gboolean free_tokens)

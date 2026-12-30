@@ -29,6 +29,9 @@
 #include "expr.h"
 #include "config.h"
 
+#define UNARY_MINUS_OP '~'
+#define UNARY_PLUS_OP  '!'
+
 static MathToken *new_operator(gchar op)
 {
     MathToken *t = g_new0(MathToken, 1);
@@ -59,9 +62,17 @@ static MathToken *new_value(gfloat value)
     return t;
 }
 
+static inline gboolean is_unary_operator(gchar operation)
+{
+    return operation == UNARY_MINUS_OP || operation == UNARY_PLUS_OP;
+}
+
 static inline gint priority(char operation)
 {
     switch (operation) {
+    case UNARY_MINUS_OP:
+    case UNARY_PLUS_OP:
+	return 4;
     case '^':
 	return 3;
     case '*':
@@ -110,8 +121,10 @@ GSList *math_infix_to_postfix(GSList * infix)
 	} else if (t->type != TOKEN_OPERATOR) {
 	    postfix = g_slist_append(postfix, t);
 	} else {
-	    while (t_sp > 0
-		   && priority(t->val.op) <= priority(stack[t_sp]->val.op))
+	    while (t_sp > 0 && stack[t_sp]->val.op != '(' &&
+		   (priority(t->val.op) < priority(stack[t_sp]->val.op) ||
+		    (priority(t->val.op) == priority(stack[t_sp]->val.op) &&
+		     !is_unary_operator(t->val.op))))
 		postfix = g_slist_append(postfix, stack[t_sp--]);
 	    if (t_sp >= (gint)G_N_ELEMENTS(stack) - 1) {
 		g_slist_free(postfix);
@@ -171,6 +184,11 @@ gfloat math_postfix_eval(GSList * postfix, gfloat at_value)
 	    if (sp >= (gint)G_N_ELEMENTS(stack) - 1)
 		return 0.0f;
 	    stack[++sp] = t->val.value;
+	} else if (is_unary_operator(t->val.op)) {
+	    if (sp < 1)
+		return 0.0f;
+	    if (t->val.op == UNARY_MINUS_OP)
+		stack[sp] = -stack[sp];
 	} else {
 	    gfloat op1, op2;
 
@@ -209,12 +227,15 @@ GSList *math_string_to_infix(gchar * string)
 	    depth--;
 	    infix = g_slist_append(infix, new_operator(*expr));
 	} else if (strchr("+-/*^", *expr)) {
-	    /* Give a leading sign an explicit left operand. */
-	    if (state == EXPR_START && (*expr == '-' || *expr == '+'))
-		infix = g_slist_append(infix, new_value(0));
-	    else if (state != EXPECT_OPERATOR)
+	    if ((*expr == '-' || *expr == '+') && state != EXPECT_OPERATOR) {
+		/* Unary signs bind tighter than binary operators. */
+		infix = g_slist_append(infix,
+		    new_operator(*expr == '-' ? UNARY_MINUS_OP : UNARY_PLUS_OP));
+	    } else if (state != EXPECT_OPERATOR) {
 		goto invalid;
-	    infix = g_slist_append(infix, new_operator(*expr));
+	    } else {
+		infix = g_slist_append(infix, new_operator(*expr));
+	    }
 	    state = EXPECT_OPERAND;
 	} else if (*expr == '@') {
 	    if (state == EXPECT_OPERATOR)

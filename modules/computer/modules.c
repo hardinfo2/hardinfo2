@@ -115,7 +115,12 @@ void scan_modules_do(void) {
     }
     g_free(icon_json);
 
-    if (!_module_hash_table) { _module_hash_table = g_hash_table_new(g_str_hash, g_str_equal); }
+    if (!_module_hash_table) {
+        _module_hash_table = g_hash_table_new_full(g_str_hash, g_str_equal,
+                                                   g_free, g_free);
+    } else {
+        g_hash_table_remove_all(_module_hash_table);
+    }
 
     g_free(module_list);
 

@@ -203,6 +203,11 @@ static gchar *get_sensor_label_from_conf(gchar *key) {
     return NULL;
 }
 
+static void sensor_compute_value_free(gpointer value) {
+    if (value)
+        math_postfix_free((GSList *)value, TRUE);
+}
+
 static float adjust_sensor(gchar *key, float value) {
     GSList *postfix;
 
@@ -900,7 +905,8 @@ void sensor_init(void) {
 
     sensor_labels =
         g_hash_table_new_full(g_str_hash, g_str_equal, g_free, g_free);
-    sensor_compute = g_hash_table_new(g_str_hash, g_str_equal);
+    sensor_compute = g_hash_table_new_full(g_str_hash, g_str_equal,
+                                           g_free, sensor_compute_value_free);
 }
 
 void sensor_shutdown(void) {

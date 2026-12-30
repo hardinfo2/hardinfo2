@@ -82,8 +82,13 @@ static void read_sensor_labels(gchar *devname) {
                 }
             }
 
-            remove_quotes(value);
-            g_hash_table_insert(sensor_labels, key, g_strstrip(value));
+            if (key && value) {
+                remove_quotes(value);
+                g_hash_table_insert(sensor_labels, key, g_strstrip(value));
+            } else {
+                g_free(key);
+                g_free(value);
+            }
 
             g_strfreev(names);
         } else if (lock && strstr(line, "ignore")) { /* ignore lines */
@@ -93,7 +98,9 @@ static void read_sensor_labels(gchar *devname) {
 
             while (*p == ' ')
                 p++;
-            g_hash_table_insert(sensor_labels, g_strdup_printf("%s/%s", devname, p), "ignore");
+            if (*p == '\0')
+                continue;
+            g_hash_table_insert(sensor_labels, g_strdup_printf("%s/%s", devname, p), g_strdup("ignore"));
         } else if (lock && strstr(line, "compute")) { /* compute lines */
             strend(line, ',');
             gchar **formulas = g_strsplit(strstr(line, "compute") + 7, " ", 0);
@@ -115,8 +122,16 @@ static void read_sensor_labels(gchar *devname) {
             }
 
             g_strfreev(formulas);
-            g_hash_table_insert(sensor_compute, key,
-                                math_string_to_postfix(formula));
+            if (key && formula) {
+                GSList *postfix = math_string_to_postfix(formula);
+                if (postfix)
+                    g_hash_table_insert(sensor_compute, key, postfix);
+                else
+                    g_free(key);
+            } else {
+                g_free(key);
+            }
+            g_free(formula);
         } else if (g_str_has_prefix(line,
                                     "chip")) { /* chip lines (delimiter) */
             if (lock == FALSE) {
@@ -125,7 +140,7 @@ static void read_sensor_labels(gchar *devname) {
                 for (i = 1; chips[i]; i++) {
                     strend(chips[i], '*');
 
-                    if (g_str_has_prefix(chips[i] + 1, devname)) {
+                    if (chips[i][0] && g_str_has_prefix(chips[i] + 1, devname)) {
                         lock = TRUE;
                         break;
                     }
@@ -356,8 +371,12 @@ static void read_sensors_hwmon(void) {
             }
 
             dir = g_dir_open(path_hwmon, 0, NULL);
-            if (!dir)
+            if (!dir) {
+                g_free(path_hwmon);
+                g_free(devname);
+                path_hwmon = get_sensor_path(++hwmon, *prefix);
                 continue;
+            }
 
             for (sensor = hwmon_sensors; sensor->friendly_name; sensor++) {
                 DEBUG("current sensor type=%s", sensor->friendly_name);
@@ -581,43 +600,49 @@ static void read_sensors_sys_thermal(void) {
 
 static void read_sensors_cpufreq(void) {
     const gchar *path = "/proc/cpuinfo";
-    gchar *contents,*cpupath;
-    int cpuid=0;
+    gchar *contents, *cpupath;
+    int cpuid = 0, added = 0;
 
-    cpupath=g_strdup_printf("/sys/devices/system/cpu/cpu%d/cpufreq/scaling_cur_freq",cpuid);
-    while(g_file_get_contents(cpupath, &contents, NULL, NULL)) {
+    cpupath = g_strdup_printf("/sys/devices/system/cpu/cpu%d/cpufreq/scaling_cur_freq", cpuid);
+    while (g_file_get_contents(cpupath, &contents, NULL, NULL)) {
         int freq;
-	gchar *cpuid_str;
-	if(contents && (sscanf(contents, "%d", &freq)==1)) {
-            cpuid_str=g_strdup_printf("cpu%d",cpuid);
+        if (contents && (sscanf(contents, "%d", &freq) == 1)) {
+            gchar *cpuid_str = g_strdup_printf("cpu%d", cpuid);
 
-	    add_sensor("CPU Frequency", cpuid_str, "cpufreq", (float)freq/1000, " MHz", "processor");
+            add_sensor("CPU Frequency", cpuid_str, "cpufreq", (float)freq / 1000, " MHz", "processor");
 
-	    cpuid++;
-	    g_free(cpuid_str);
-	}
-	g_free(contents);
-	g_free(cpupath);
-	cpupath=g_strdup_printf("/sys/devices/system/cpu/cpu%d/cpufreq/scaling_cur_freq",cpuid);
+            added++;
+            g_free(cpuid_str);
+        }
+        g_free(contents);
+        g_free(cpupath);
+        cpuid++;
+        cpupath = g_strdup_printf("/sys/devices/system/cpu/cpu%d/cpufreq/scaling_cur_freq", cpuid);
     }
     g_free(cpupath);
 
-    if (!cpuid && g_file_get_contents(path, &contents, NULL, NULL)) {
-        float freq;
-	gchar *p,*cpuid_str;
+    if (!added && g_file_get_contents(path, &contents, NULL, NULL)) {
+        gchar *p = contents;
 
-	p=strstr(contents,"cpu MHz");
+        cpuid = 0;
+        while ((p = strstr(p, "cpu MHz")) != NULL) {
+            gchar *eol = strchr(p, '\n');
+            gchar *colon = strchr(p, ':');
+            if (colon && (!eol || colon < eol)) {
+                gchar *end = NULL;
+                gdouble freq = g_ascii_strtod(colon + 1, &end);
 
-	while(p && (sscanf(p, "cpu MHz%*[ \t]: %f", &freq)==1)) {
-            cpuid_str=g_strdup_printf("cpu%d",cpuid);
+                if (end != colon + 1) {
+                    gchar *cpuid_str = g_strdup_printf("cpu%d", cpuid);
 
-	    add_sensor("CPU Frequency", cpuid_str, "core", freq, " MHz", "processor");
-
-	    cpuid++;
-	    g_free(cpuid_str);
-	    p=strstr(p+7,"cpu MHz");
-	}
-	g_free(contents);
+                    add_sensor("CPU Frequency", cpuid_str, "core", (float)freq, " MHz", "processor");
+                    cpuid++;
+                    g_free(cpuid_str);
+                }
+            }
+            p += 7;
+        }
+        g_free(contents);
     }
 }
 
@@ -645,12 +670,22 @@ gchar *add_ipmi_sensors(gchar *line){
     if(!line || strlen(line)<10 || strstr(line,"ID")) return NULL;
 
     gchar **v=g_strsplit(line," | ", -1);
-    float f=atof(v[3]);
-    if(strstr(v[4],"C"))   {add_sensor("Temperature", g_strstrip(v[1]), "ipmi", f, "\302\260C", "therm");}
-    if(strstr(v[4],"RPM")) {add_sensor("Fan Speed", g_strstrip(v[1]), "ipmi", f, " RPM", "fan");}
-    if(strstr(v[4],"A"))   {add_sensor("Current", g_strstrip(v[1]), "ipmi", f, " A", "bolt");}
-    if(strstr(v[4],"V"))   {add_sensor("Voltage", g_strstrip(v[1]), "ipmi", f, " V", "bolt");}
-    if(strstr(v[4],"W"))   {add_sensor("Power", g_strstrip(v[1]), "ipmi", f, " W", "bolt");}
+    if(!v || g_strv_length(v)<5) {
+        g_strfreev(v);
+        return NULL;
+    }
+    gchar *label=g_strstrip(v[1]);
+    gchar *unit=g_strstrip(v[4]);
+    if(*label == '\0' || *unit == '\0') {
+        g_strfreev(v);
+        return NULL;
+    }
+    float f=(float)g_ascii_strtod(v[3], NULL);
+    if(strstr(unit,"C"))   {add_sensor("Temperature", label, "ipmi", f, "\302\260C", "therm");}
+    if(strstr(unit,"RPM")) {add_sensor("Fan Speed", label, "ipmi", f, " RPM", "fan");}
+    if(strstr(unit,"A"))   {add_sensor("Current", label, "ipmi", f, " A", "bolt");}
+    if(strstr(unit,"V"))   {add_sensor("Voltage", label, "ipmi", f, " V", "bolt");}
+    if(strstr(unit,"W"))   {add_sensor("Power", label, "ipmi", f, " W", "bolt");}
     g_strfreev(v);
     return NULL;
 }

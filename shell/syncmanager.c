@@ -1263,6 +1263,8 @@ void sync_manager_update_on_startup(int send_benchmark)//0:normal only get, 1:se
 		 (!action->entry->generate_contents_for_upload)) && (!send_benchmark)) ){
             loop = g_main_loop_ref(loop);
 	    sync_one(action);
+	    } else {
+		g_free(action);
 	    }
 	}
     }
